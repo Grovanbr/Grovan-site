@@ -118,7 +118,7 @@
             <div class="calc-form-ok" id="ok" hidden>
               <h2 style="margin:0">Pronto! 🎉</h2>
               <p style="margin:0;line-height:1.6">O download começou. Se não começar sozinho, clique no botão abaixo.</p>
-              <a class="calc-botao" style="text-align:center;text-decoration:none" href="#" id="baixar" target="_blank" rel="noopener">Baixar o Raio-X Fiscal</a>
+              <a class="calc-botao" style="text-align:center;text-decoration:none" href="#" id="baixar">Baixar o Raio-X Fiscal</a>
               <p style="margin:0;font-size:.9rem;line-height:1.5">Se o Windows mostrar "O Windows protegeu o computador", clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</p>
               <a href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Quero%20tirar%20uma%20d%C3%BAvida%20sobre%20o%20Raio-X%20Fiscal%20antes%20de%20testar." target="_blank" rel="noopener" style="color:var(--verde-texto);font-weight:600">Precisa de ajuda para instalar? Fale no WhatsApp →</a>
             </div>
@@ -170,7 +170,7 @@
   (function(){
     /* Link do Google Drive: troque COLE_AQUI_O_ID pelo ID do arquivo (a parte entre /d/ e /view no link de compartilhamento) */
     const DRIVE_ID="1LF_ARFV7a-p1jDL9_Iag3qxQH3YW2J_h";
-    const LINK=DRIVE_ID.startsWith("COLE")?"https://wa.me/5511945426510?text="+encodeURIComponent("Olá! Quero baixar o teste grátis do Raio-X Fiscal."):"https://drive.google.com/uc?export=download&id="+DRIVE_ID;
+    const LINK=DRIVE_ID.startsWith("COLE")?"https://wa.me/5511945426510?text="+encodeURIComponent("Olá! Quero baixar o teste grátis do Raio-X Fiscal."):"https://drive.usercontent.google.com/download?id="+DRIVE_ID+"&export=download&confirm=t";
     document.getElementById("baixar").href=LINK;
     const f=document.getElementById("f"),erro=document.getElementById("erro"),bt=document.getElementById("enviar");
     f.addEventListener("submit",async e=>{

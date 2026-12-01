@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-11-29 22:24",
+ "geradoEm": "2026-11-30 21:06",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -60,14 +60,13 @@
    "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
    "link": "https://meli.la/2Mg6D1e",
    "loja": "Mercado Livre",
-   "precoAtual": 14.82,
+   "precoAtual": 16.54,
    "conferencia": {
     "status": "subiu",
-    "preco": 16.54,
-    "precoAntigo": 26.99,
+    "preco": 33.27,
+    "precoAntigo": 47.1,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
-    "aplicado": true,
-    "precoAnterior": 14.82
+    "revisar": true
    },
    "alternativas": []
   },
@@ -77,8 +76,12 @@
    "loja": "Shopee",
    "precoAtual": 69.99,
    "conferencia": {
-    "status": "igual",
-    "preco": 69.99
+    "status": "subiu",
+    "preco": 79.98,
+    "precoAntigo": 99.97,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
+    "aplicado": true,
+    "precoAnterior": 69.99
    },
    "alternativas": []
   }
@@ -86,9 +89,9 @@
  "avisos": [],
  "precosAtualizados": [
   {
-   "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
-   "de": 14.82,
-   "para": 16.54
+   "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
+   "de": 69.99,
+   "para": 79.98
   }
  ],
  "trocasAutomaticas": []

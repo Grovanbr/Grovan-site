@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-11-30 21:06",
+ "geradoEm": "2026-12-02 06:03",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -18,8 +18,12 @@
    "loja": "Mercado Livre",
    "precoAtual": 42.84,
    "conferencia": {
-    "status": "igual",
-    "preco": 42.84
+    "status": "baixou",
+    "preco": 26.89,
+    "precoAntigo": 42.84,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_683755-MLB112552959736_062026-F.webp",
+    "aplicado": true,
+    "precoAnterior": 42.84
    },
    "alternativas": []
   },
@@ -51,8 +55,12 @@
    "loja": "Mercado Livre",
    "precoAtual": 107.31,
    "conferencia": {
-    "status": "igual",
-    "preco": 107.31
+    "status": "subiu",
+    "preco": 114.66,
+    "precoAntigo": 147.0,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_609209-MLA94364515810_102025-F.webp",
+    "aplicado": true,
+    "precoAnterior": 107.31
    },
    "alternativas": []
   },
@@ -63,8 +71,8 @@
    "precoAtual": 16.54,
    "conferencia": {
     "status": "subiu",
-    "preco": 33.27,
-    "precoAntigo": 47.1,
+    "preco": 39.69,
+    "precoAntigo": null,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
     "revisar": true
    },
@@ -74,24 +82,51 @@
    "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
    "link": "https://s.shopee.com.br/80EWj2fWSp",
    "loja": "Shopee",
-   "precoAtual": 69.99,
+   "precoAtual": 79.98,
    "conferencia": {
-    "status": "subiu",
-    "preco": 79.98,
-    "precoAntigo": 99.97,
+    "status": "baixou",
+    "preco": 69.99,
+    "precoAntigo": 99.99,
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
     "aplicado": true,
-    "precoAnterior": 69.99
+    "precoAnterior": 79.98
    },
-   "alternativas": []
+   "alternativas": [
+    {
+     "loja": "Shopee",
+     "shopee": "640104920.46868561309",
+     "nome": "Kit 100 Bolas Natal Com Estrela Brinde Ponteira Flor Enfeite  Decoração Árvore Mista OU KIT Com 50 Bolinhas",
+     "preco": 69.99,
+     "precoAntigo": null,
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
+     "link": "https://s.shopee.com.br/5AuRPsNGqC",
+     "linkProduto": "https://shopee.com.br/product/640104920/46868561309",
+     "afiliado": true,
+     "vendedor": "",
+     "comissao": 0.0,
+     "vendas": 0,
+     "semelhanca": 100,
+     "economia": 9.99
+    }
+   ]
   }
  ],
  "avisos": [],
  "precosAtualizados": [
   {
+   "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
+   "de": 42.84,
+   "para": 26.89
+  },
+  {
+   "nome": "Principia Kit Limpeza E Hidratação Ch-01 + Ol-01 + Gl-02 Todo Tipo De Pele Dia/noite",
+   "de": 107.31,
+   "para": 114.66
+  },
+  {
    "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
-   "de": 69.99,
-   "para": 79.98
+   "de": 79.98,
+   "para": 69.99
   }
  ],
  "trocasAutomaticas": []

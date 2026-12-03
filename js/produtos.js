@@ -62,7 +62,7 @@ const produtos = [
     categoria: "Artigos de Festa",
     link: "https://s.shopee.com.br/3VlwBnHRA7",
     imagem: "https://cf.shopee.com.br/file/sg-11134201-8257t-mvfeehgl1dl4e1",
-    preco: 76.33,
+    preco: 77.33,
     precoAntigo: 0.00,
     destaque: true,
     shopee: "280716196.58272875543"
@@ -83,7 +83,7 @@ const produtos = [
     categoria: "Beleza",
     link: "https://meli.la/2Mg6D1e",
     imagem: "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
-    preco: 16.54,
+    preco: 20.49,
     precoAntigo: 26.99,
     destaque: false
   },

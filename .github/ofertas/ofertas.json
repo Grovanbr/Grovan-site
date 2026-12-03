@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-02 06:03",
+ "geradoEm": "2026-12-03 10:27",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -16,14 +16,10 @@
    "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
    "link": "https://meli.la/1uWXStd",
    "loja": "Mercado Livre",
-   "precoAtual": 42.84,
+   "precoAtual": 26.89,
    "conferencia": {
-    "status": "baixou",
-    "preco": 26.89,
-    "precoAntigo": 42.84,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_683755-MLB112552959736_062026-F.webp",
-    "aplicado": true,
-    "precoAnterior": 42.84
+    "status": "igual",
+    "preco": 26.89
    },
    "alternativas": []
   },
@@ -44,8 +40,12 @@
    "loja": "Shopee",
    "precoAtual": 76.33,
    "conferencia": {
-    "status": "igual",
-    "preco": 76.33
+    "status": "subiu",
+    "preco": 77.33,
+    "precoAntigo": null,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257t-mvfeehgl1dl4e1",
+    "aplicado": true,
+    "precoAnterior": 76.33
    },
    "alternativas": []
   },
@@ -53,14 +53,10 @@
    "nome": "Principia Kit Limpeza E Hidratação Ch-01 + Ol-01 + Gl-02 Todo Tipo De Pele Dia/noite",
    "link": "https://meli.la/1ikSs3S",
    "loja": "Mercado Livre",
-   "precoAtual": 107.31,
+   "precoAtual": 114.66,
    "conferencia": {
-    "status": "subiu",
-    "preco": 114.66,
-    "precoAntigo": 147.0,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_609209-MLA94364515810_102025-F.webp",
-    "aplicado": true,
-    "precoAnterior": 107.31
+    "status": "igual",
+    "preco": 114.66
    },
    "alternativas": []
   },
@@ -71,10 +67,11 @@
    "precoAtual": 16.54,
    "conferencia": {
     "status": "subiu",
-    "preco": 39.69,
-    "precoAntigo": null,
+    "preco": 20.49,
+    "precoAntigo": 26.99,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
-    "revisar": true
+    "aplicado": true,
+    "precoAnterior": 16.54
    },
    "alternativas": []
   },
@@ -82,51 +79,25 @@
    "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
    "link": "https://s.shopee.com.br/80EWj2fWSp",
    "loja": "Shopee",
-   "precoAtual": 79.98,
+   "precoAtual": 69.99,
    "conferencia": {
-    "status": "baixou",
-    "preco": 69.99,
-    "precoAntigo": 99.99,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
-    "aplicado": true,
-    "precoAnterior": 79.98
+    "status": "igual",
+    "preco": 69.99
    },
-   "alternativas": [
-    {
-     "loja": "Shopee",
-     "shopee": "640104920.46868561309",
-     "nome": "Kit 100 Bolas Natal Com Estrela Brinde Ponteira Flor Enfeite  Decoração Árvore Mista OU KIT Com 50 Bolinhas",
-     "preco": 69.99,
-     "precoAntigo": null,
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
-     "link": "https://s.shopee.com.br/5AuRPsNGqC",
-     "linkProduto": "https://shopee.com.br/product/640104920/46868561309",
-     "afiliado": true,
-     "vendedor": "",
-     "comissao": 0.0,
-     "vendas": 0,
-     "semelhanca": 100,
-     "economia": 9.99
-    }
-   ]
+   "alternativas": []
   }
  ],
  "avisos": [],
  "precosAtualizados": [
   {
-   "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
-   "de": 42.84,
-   "para": 26.89
+   "nome": "Árvore de Natal 1,50cm 400 Galhos Pinheiro Verde Resistente Desmontável Pé de Ferro e Plástico",
+   "de": 76.33,
+   "para": 77.33
   },
   {
-   "nome": "Principia Kit Limpeza E Hidratação Ch-01 + Ol-01 + Gl-02 Todo Tipo De Pele Dia/noite",
-   "de": 107.31,
-   "para": 114.66
-  },
-  {
-   "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
-   "de": 79.98,
-   "para": 69.99
+   "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
+   "de": 16.54,
+   "para": 20.49
   }
  ],
  "trocasAutomaticas": []

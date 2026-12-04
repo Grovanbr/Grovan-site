@@ -1,0 +1,35 @@
+{
+  "kit": "oficina",
+  "nome": "P & H Mecânica Automotiva",
+  "nome_curto": "P & H Mecânica",
+  "subtitulo": "Mecânica automotiva",
+  "cidade": "Rio Verde - GO",
+  "cor": "#D92D20",
+  "itens": [
+    {
+      "nome": "Troca de óleo",
+      "preco": 150,
+      "preco_max": 220
+    },
+    {
+      "nome": "Freios",
+      "preco": 220,
+      "preco_max": 650
+    },
+    {
+      "nome": "Embreagem",
+      "preco": 600,
+      "preco_max": 1500
+    },
+    {
+      "nome": "Injeção eletrônica",
+      "preco": 180,
+      "preco_max": 450
+    },
+    {
+      "nome": "Diagnóstico",
+      "preco": 120,
+      "preco_max": 120
+    }
+  ]
+}

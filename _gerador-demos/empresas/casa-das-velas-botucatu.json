@@ -1,0 +1,78 @@
+{
+  "kit": "loja",
+  "nome": "Casa das Velas",
+  "cidade": "Botucatu - SP",
+  "cor": "#8A5A3B",
+  "chamada": "Feitas à mão em Botucatu",
+  "titulo": "Velas e aromas para deixar a casa aconchegante",
+  "texto": "Velas aromáticas, difusores e sabonetes, com entrega na cidade e envio para todo o Brasil.",
+  "aviso": "Entrega em Botucatu · Envio para todo o Brasil",
+  "foto_capa": "vela3",
+  "itens": [
+    {
+      "cat": "Velas",
+      "nome": "Vela aromática 180 g",
+      "preco": 59.9,
+      "desc": "Cera vegetal e pavio de algodão.",
+      "foto": "vela2",
+      "opcoes": [
+        "180 g",
+        "300 g"
+      ],
+      "tag": "Mais vendido"
+    },
+    {
+      "cat": "Velas",
+      "nome": "Vela em pote de vidro",
+      "preco": 69.9,
+      "desc": "Pote reutilizável, várias fragrâncias.",
+      "foto": "vela4",
+      "opcoes": [
+        "Lavanda",
+        "Baunilha",
+        "Alecrim"
+      ]
+    },
+    {
+      "cat": "Velas",
+      "nome": "Vela decorativa",
+      "preco": 39.9,
+      "desc": "Para mesa posta e presentes.",
+      "foto": "vela1"
+    },
+    {
+      "cat": "Difusores",
+      "nome": "Difusor de varetas 250 ml",
+      "preco": 79.9,
+      "desc": "Dura de 60 a 90 dias.",
+      "foto": "dif1"
+    },
+    {
+      "cat": "Difusores",
+      "nome": "Difusor 500 ml",
+      "preco": 119.9,
+      "desc": "Para salas grandes.",
+      "foto": "dif3"
+    },
+    {
+      "cat": "Sabonetes",
+      "nome": "Sabonete artesanal",
+      "preco": 19.9,
+      "desc": "Base vegetal, 100 g.",
+      "foto": "sab1",
+      "opcoes": [
+        "Unidade",
+        "Trio"
+      ]
+    },
+    {
+      "cat": "Presentes",
+      "nome": "Kit presente",
+      "preco": 149.9,
+      "de": 169.7,
+      "desc": "Vela, difusor e sabonete em caixa.",
+      "foto": "presente1",
+      "tag": "Presente"
+    }
+  ]
+}

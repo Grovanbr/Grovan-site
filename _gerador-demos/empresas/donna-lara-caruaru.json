@@ -1,0 +1,67 @@
+{
+  "kit": "loja",
+  "nome": "Donna Lara Moda Feminina",
+  "nome_curto": "Donna Lara",
+  "cidade": "Caruaru - PE",
+  "cor": "#9C3D54",
+  "chamada": "Atacado e varejo em Caruaru",
+  "titulo": "Moda feminina direto de Caruaru para você",
+  "texto": "Vestidos, conjuntos e blusas no atacado e no varejo, com envio para todo o Brasil.",
+  "aviso": "Atacado e varejo · Envio para todo o Brasil",
+  "itens": [
+    {
+      "cat": "Vestidos",
+      "nome": "Vestido midi",
+      "preco": 129.9,
+      "desc": "Tecido leve, várias cores.",
+      "opcoes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "tag": "Novo"
+    },
+    {
+      "cat": "Vestidos",
+      "nome": "Vestido longo",
+      "preco": 159.9,
+      "desc": "Ideal para eventos.",
+      "opcoes": [
+        "P",
+        "M",
+        "G"
+      ]
+    },
+    {
+      "cat": "Conjuntos",
+      "nome": "Conjunto cropped e saia",
+      "preco": 139.9,
+      "desc": "Linho com elastano.",
+      "opcoes": [
+        "P",
+        "M",
+        "G"
+      ]
+    },
+    {
+      "cat": "Blusas",
+      "nome": "Blusa de alça",
+      "preco": 59.9,
+      "desc": "Básica e versátil.",
+      "opcoes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ]
+    },
+    {
+      "cat": "Atacado",
+      "nome": "Pacote atacado (6 peças)",
+      "preco": 420,
+      "desc": "Grade sortida. Preço por pacote.",
+      "tag": "Atacado"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "kit": "loja",
+  "nome": "Estephany Art's & Presentes",
+  "nome_curto": "Estephany Art's",
+  "cidade": "Juazeiro do Norte - CE",
+  "cor": "#C2575A",
+  "chamada": "Presentes e artesanato",
+  "titulo": "Presentes feitos com carinho em Juazeiro do Norte",
+  "texto": "Peças artesanais, lembrancinhas e presentes personalizados para toda ocasião.",
+  "aviso": "Personalizamos com nome e data · Entrega em Juazeiro",
+  "itens": [
+    {
+      "cat": "Personalizados",
+      "nome": "Caneca personalizada",
+      "preco": 39.9,
+      "desc": "Com nome ou foto.",
+      "tag": "Mais vendido"
+    },
+    {
+      "cat": "Personalizados",
+      "nome": "Quadro decorativo",
+      "preco": 69.9,
+      "desc": "Frase ou nome à escolha."
+    },
+    {
+      "cat": "Lembrancinhas",
+      "nome": "Lembrancinha (10 unidades)",
+      "preco": 80,
+      "desc": "Para festas e eventos."
+    },
+    {
+      "cat": "Cestas",
+      "nome": "Cesta de presente",
+      "preco": 149.9,
+      "desc": "Montada com itens à escolha.",
+      "tag": "Presente"
+    }
+  ]
+}

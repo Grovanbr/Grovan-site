@@ -1,0 +1,50 @@
+{
+  "kit": "loja",
+  "nome": "Lívia Goulart Doceria Artesanal",
+  "nome_curto": "Lívia Goulart Doceria",
+  "cidade": "Varginha - MG",
+  "cor": "#B4536B",
+  "chamada": "Doceria artesanal em Varginha",
+  "titulo": "Doces que viram o centro da festa",
+  "texto": "Bolos, doces finos e caixas de presente feitos sob encomenda. Escolha, monte o pedido e combine a retirada.",
+  "aviso": "Encomendas com 2 dias de antecedência · Retirada ou entrega em Varginha",
+  "itens": [
+    {
+      "cat": "Bolos",
+      "nome": "Bolo de festa (1 kg)",
+      "preco": 120,
+      "desc": "Massa e recheio à escolha.",
+      "opcoes": [
+        "1 kg",
+        "2 kg",
+        "3 kg"
+      ],
+      "tag": "Mais pedido"
+    },
+    {
+      "cat": "Bolos",
+      "nome": "Bolo caseiro",
+      "preco": 45,
+      "desc": "Cenoura, chocolate ou laranja."
+    },
+    {
+      "cat": "Doces",
+      "nome": "Cento de brigadeiro gourmet",
+      "preco": 160,
+      "desc": "Sabores sortidos."
+    },
+    {
+      "cat": "Doces",
+      "nome": "Doces finos (cento)",
+      "preco": 260,
+      "desc": "Para casamentos e aniversários."
+    },
+    {
+      "cat": "Presentes",
+      "nome": "Caixa presente com 12 doces",
+      "preco": 59.9,
+      "desc": "Embalagem com laço e cartão.",
+      "tag": "Presente"
+    }
+  ]
+}

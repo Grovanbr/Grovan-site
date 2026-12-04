@@ -1,0 +1,42 @@
+{
+  "kit": "salao",
+  "nome": "Aline Lawinck Beauty Studio",
+  "nome_curto": "Aline Lawinck",
+  "subtitulo": "Beauty Studio",
+  "cidade": "Linhares - ES",
+  "cor": "#A8476E",
+  "chamada": "Cabelo · Unhas · Estética",
+  "titulo": "Seu horário marcado em poucos toques",
+  "itens": [
+    {
+      "cat": "Cabelo",
+      "nome": "Corte feminino",
+      "preco": 80
+    },
+    {
+      "cat": "Cabelo",
+      "nome": "Escova",
+      "preco": 50
+    },
+    {
+      "cat": "Cabelo",
+      "nome": "Mechas",
+      "preco": 350
+    },
+    {
+      "cat": "Unhas",
+      "nome": "Manicure",
+      "preco": 35
+    },
+    {
+      "cat": "Unhas",
+      "nome": "Esmaltação em gel",
+      "preco": 90
+    },
+    {
+      "cat": "Estética",
+      "nome": "Design de sobrancelha",
+      "preco": 45
+    }
+  ]
+}

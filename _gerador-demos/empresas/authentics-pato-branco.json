@@ -1,0 +1,53 @@
+{
+  "kit": "restaurante",
+  "nome": "Authentics Burgers n' Fries",
+  "nome_curto": "Authentics",
+  "cidade": "Pato Branco - PR",
+  "cor": "#E4572E",
+  "titulo": "Burgers & fries de verdade",
+  "texto": "Hambúrguer artesanal e batata na medida certa, em Pato Branco.",
+  "itens": [
+    {
+      "cat": "Burgers",
+      "nome": "Authentic",
+      "desc": "Blend, queijo e molho especial",
+      "preco": 34,
+      "foto": "classico"
+    },
+    {
+      "cat": "Burgers",
+      "nome": "Bacon lovers",
+      "desc": "Blend, cheddar e muito bacon",
+      "preco": 39,
+      "foto": "bacon"
+    },
+    {
+      "cat": "Burgers",
+      "nome": "Veggie",
+      "desc": "Hambúrguer vegetal e rúcula",
+      "preco": 34,
+      "foto": "veggie"
+    },
+    {
+      "cat": "Fries",
+      "nome": "Fries da casa",
+      "desc": "Batata com páprica",
+      "preco": 20,
+      "foto": "fritas"
+    },
+    {
+      "cat": "Fries",
+      "nome": "Onion rings",
+      "desc": "Anéis de cebola",
+      "preco": 24,
+      "foto": "onion"
+    },
+    {
+      "cat": "Bebidas",
+      "nome": "Suco natural",
+      "desc": "500 ml",
+      "preco": 12,
+      "foto": "suco"
+    }
+  ]
+}

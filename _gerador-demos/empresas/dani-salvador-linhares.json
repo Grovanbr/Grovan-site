@@ -1,0 +1,36 @@
+{
+  "kit": "salao",
+  "nome": "Espaço de Beleza Dani Salvador",
+  "nome_curto": "Dani Salvador",
+  "subtitulo": "Espaço de beleza",
+  "cidade": "Linhares - ES",
+  "cor": "#B0654A",
+  "titulo": "Beleza com hora marcada, sem esperar",
+  "itens": [
+    {
+      "cat": "Cabelo",
+      "nome": "Corte",
+      "preco": 70
+    },
+    {
+      "cat": "Cabelo",
+      "nome": "Hidratação",
+      "preco": 80
+    },
+    {
+      "cat": "Cabelo",
+      "nome": "Progressiva",
+      "preco": 250
+    },
+    {
+      "cat": "Unhas",
+      "nome": "Manicure e pedicure",
+      "preco": 65
+    },
+    {
+      "cat": "Estética",
+      "nome": "Limpeza de pele",
+      "preco": 120
+    }
+  ]
+}

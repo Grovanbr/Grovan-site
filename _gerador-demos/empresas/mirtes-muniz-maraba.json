@@ -1,0 +1,45 @@
+{
+  "kit": "loja",
+  "nome": "Mirtes Muniz Confeitaria",
+  "nome_curto": "Mirtes Muniz",
+  "subtitulo": "Confeitaria",
+  "cidade": "Marabá - PA",
+  "cor": "#C0663A",
+  "chamada": "Confeitaria em Marabá",
+  "titulo": "O bolo da sua festa, do jeito que você imaginou",
+  "texto": "Bolos decorados, doces e encomendas para aniversários e eventos.",
+  "aviso": "Encomendas para Marabá · Retirada ou entrega",
+  "itens": [
+    {
+      "cat": "Bolos",
+      "nome": "Bolo decorado (1 kg)",
+      "preco": 130,
+      "desc": "Tema e recheio à escolha.",
+      "opcoes": [
+        "1 kg",
+        "2 kg",
+        "3 kg"
+      ],
+      "tag": "Mais pedido"
+    },
+    {
+      "cat": "Bolos",
+      "nome": "Bolo de pote",
+      "preco": 15,
+      "desc": "Sabores variados."
+    },
+    {
+      "cat": "Doces",
+      "nome": "Cento de docinhos",
+      "preco": 150,
+      "desc": "Brigadeiro, beijinho e casadinho."
+    },
+    {
+      "cat": "Kits festa",
+      "nome": "Kit festa para 20 pessoas",
+      "preco": 280,
+      "desc": "Bolo, docinhos e salgados.",
+      "tag": "Kit"
+    }
+  ]
+}

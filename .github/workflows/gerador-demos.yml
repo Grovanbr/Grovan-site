@@ -1,0 +1,32 @@
+name: Instalador do Gerador de Demos
+
+on:
+  push:
+    paths:
+      - "_gerador-demos/*.py"
+      - "_gerador-demos/build/**"
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: _gerador-demos
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Gerar o .exe
+        run: |
+          python -m pip install pyinstaller
+          python -m PyInstaller --noconfirm --onefile --windowed --name GeradorDemos --icon build\icone.ico app.py
+      - name: Gerar o instalador
+        run: |
+          choco install innosetup -y --no-progress
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" build\instalador.iss
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Instalador-Gerador-de-Demos
+          path: _gerador-demos/dist/Instalar-Gerador-de-Demos-Grovan.exe

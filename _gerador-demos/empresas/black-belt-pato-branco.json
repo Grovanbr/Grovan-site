@@ -1,0 +1,46 @@
+{
+  "kit": "restaurante",
+  "nome": "Black Belt Hambúrgueria",
+  "nome_curto": "Black Belt",
+  "cidade": "Pato Branco - PR",
+  "cor": "#E8A317",
+  "titulo": "Hambúrguer faixa preta",
+  "texto": "Burgers artesanais em Pato Branco, para pedir e retirar ou receber em casa.",
+  "itens": [
+    {
+      "cat": "Burgers",
+      "nome": "Clássico",
+      "desc": "Blend da casa, queijo, alface, tomate e molho",
+      "preco": 32,
+      "foto": "classico"
+    },
+    {
+      "cat": "Burgers",
+      "nome": "Bacon",
+      "desc": "Blend, cheddar e bacon crocante",
+      "preco": 38,
+      "foto": "bacon"
+    },
+    {
+      "cat": "Burgers",
+      "nome": "Duplo",
+      "desc": "Dois blends e queijo duplo",
+      "preco": 44,
+      "foto": "duplo"
+    },
+    {
+      "cat": "Porções",
+      "nome": "Batata frita",
+      "desc": "Porção para 2",
+      "preco": 22,
+      "foto": "fritas"
+    },
+    {
+      "cat": "Bebidas",
+      "nome": "Refrigerante lata",
+      "desc": "350 ml",
+      "preco": 7,
+      "foto": "refri"
+    }
+  ]
+}

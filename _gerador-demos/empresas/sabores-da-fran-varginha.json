@@ -1,0 +1,38 @@
+{
+  "kit": "loja",
+  "nome": "Sabores da Fran",
+  "cidade": "Varginha - MG",
+  "cor": "#7A5C9E",
+  "chamada": "Bolos, doces, diet e veganos",
+  "titulo": "Doce de verdade, para todo mundo poder comer",
+  "texto": "Bolos e doces tradicionais, diet e veganos, feitos sob encomenda.",
+  "aviso": "Opções diet e veganas · Encomende pelo site",
+  "itens": [
+    {
+      "cat": "Bolos",
+      "nome": "Bolo tradicional",
+      "preco": 55,
+      "desc": "Sabores da casa."
+    },
+    {
+      "cat": "Diet",
+      "nome": "Bolo diet",
+      "preco": 70,
+      "desc": "Adoçado sem açúcar.",
+      "tag": "Diet"
+    },
+    {
+      "cat": "Veganos",
+      "nome": "Bolo vegano",
+      "preco": 75,
+      "desc": "Sem ingredientes de origem animal.",
+      "tag": "Vegano"
+    },
+    {
+      "cat": "Doces",
+      "nome": "Caixa com 12 doces",
+      "preco": 48,
+      "desc": "Sortidos."
+    }
+  ]
+}

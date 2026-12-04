@@ -1,0 +1,36 @@
+{
+  "kit": "oficina",
+  "nome": "KR Auto Center",
+  "nome_curto": "KR Auto Center",
+  "subtitulo": "Oficina mecânica",
+  "cidade": "Rio Verde - GO",
+  "cor": "#1D5FBF",
+  "nota_google": "4,9",
+  "itens": [
+    {
+      "nome": "Troca de óleo",
+      "preco": 150,
+      "preco_max": 220
+    },
+    {
+      "nome": "Revisão completa",
+      "preco": 280,
+      "preco_max": 480
+    },
+    {
+      "nome": "Freios",
+      "preco": 220,
+      "preco_max": 650
+    },
+    {
+      "nome": "Suspensão",
+      "preco": 350,
+      "preco_max": 1200
+    },
+    {
+      "nome": "Diagnóstico",
+      "preco": 120,
+      "preco_max": 120
+    }
+  ]
+}

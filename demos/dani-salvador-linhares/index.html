@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espaço de Beleza Dani Salvador · Demonstração Grovan</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Demonstração de site feita pela Grovan para Espaço de Beleza Dani Salvador.">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNDAgNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGcgZmlsbD0iI0I1NDc2QSI+PGVsbGlwc2UgY3g9IjIwIiBjeT0iMTEiIHJ4PSI1LjUiIHJ5PSI4LjUiIHRyYW5zZm9ybT0icm90YXRlKDAgMjAgMjApIiBvcGFjaXR5PSIuODUiLz48ZWxsaXBzZSBjeD0iMjAiIGN5PSIxMSIgcng9IjUuNSIgcnk9IjguNSIgdHJhbnNmb3JtPSJyb3RhdGUoNzIgMjAgMjApIiBvcGFjaXR5PSIuODUiLz48ZWxsaXBzZSBjeD0iMjAiIGN5PSIxMSIgcng9IjUuNSIgcnk9IjguNSIgdHJhbnNmb3JtPSJyb3RhdGUoMTQ0IDIwIDIwKSIgb3BhY2l0eT0iLjg1Ii8+PGVsbGlwc2UgY3g9IjIwIiBjeT0iMTEiIHJ4PSI1LjUiIHJ5PSI4LjUiIHRyYW5zZm9ybT0icm90YXRlKDIxNiAyMCAyMCkiIG9wYWNpdHk9Ii44NSIvPjxlbGxpcHNlIGN4PSIyMCIgY3k9IjExIiByeD0iNS41IiByeT0iOC41IiB0cmFuc2Zvcm09InJvdGF0ZSgyODggMjAgMjApIiBvcGFjaXR5PSIuODUiLz48L2c+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iNC41IiBmaWxsPSIjRjJDMTRFIi8+PC9zdmc+">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF8F5;--fg:#2B1D22;--muted:#7A6268;--rosa:#B0654A;--rosa2:#F1E3DE;--ouro:#C9A25A;--card:#fff;--borda:#F0E1E4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 'DM Sans',system-ui,sans-serif;padding-bottom:64px}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left))}
+.serif{font-family:'Playfair Display',Georgia,serif}
+header{position:sticky;top:0;z-index:5;background:rgba(255,248,245,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--borda)}
+.topo{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca svg{width:42px;height:42px}
+.marca b{font:700 1.35rem/1.1 'Playfair Display',serif;display:block}.marca small{color:var(--muted);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+nav{display:flex;gap:24px}nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--fg)}
+@media(max-width:820px){nav{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--rosa);color:#fff;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:999px;border:0;font:700 15px 'DM Sans',sans-serif;cursor:pointer}
+.btn.sec{background:transparent;color:var(--fg);border:1.5px solid var(--borda)}
+/* hero centralizado com pétalas */
+.hero{text-align:center;padding-block:80px 40px;position:relative;overflow:hidden}
+.hero .petala{position:absolute;border-radius:50% 0;background:var(--rosa2);opacity:.8}
+.hero .p1{width:220px;height:220px;left:-60px;top:40px;transform:rotate(20deg)}.hero .p2{width:160px;height:160px;right:-30px;top:120px;transform:rotate(-30deg);background:#F9E8D2}
+.hero .p3{width:90px;height:90px;right:18%;bottom:10px;transform:rotate(60deg)}
+.hero small{color:var(--rosa);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;position:relative}
+.hero h1{font:600 clamp(2.4rem,6vw,4.4rem)/1.05 'Playfair Display',serif;margin:14px auto 16px;max-width:15ch;position:relative;text-wrap:balance}
+.hero h1 em{color:var(--rosa)}
+.hero p{color:var(--muted);max-width:52ch;margin:0 auto 26px;font-size:1.1rem;position:relative}
+.hero .faixa-fotos{position:relative;display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:14px;max-width:760px;margin:40px auto 0;align-items:end}
+.hero .faixa-fotos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 20px 20px;box-shadow:0 20px 40px rgba(142,47,80,.18)}
+.hero .faixa-fotos img:nth-child(2){aspect-ratio:3/3.6}
+@media(max-width:560px){.hero .faixa-fotos{grid-template-columns:1fr 1fr}.hero .faixa-fotos img:nth-child(3){display:none}}
+.livres{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:26px;position:relative}
+.livres span{background:var(--card);border:1px solid var(--borda);border-radius:99px;padding:6px 14px;font-size:.9rem}
+.livres b{color:var(--rosa)}
+section{padding-block:64px}
+.t{font:600 clamp(1.9rem,4vw,2.7rem)/1.1 'Playfair Display',serif;margin:0 0 8px;text-align:center}
+.s{color:var(--muted);text-align:center;margin:0 auto 34px;max-width:56ch}
+/* AGENDAMENTO */
+.agenda{background:var(--card);border:1px solid var(--borda);border-radius:28px;padding:28px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px;box-shadow:0 20px 60px rgba(181,71,106,.08)}
+@media(max-width:880px){.agenda{grid-template-columns:1fr}}
+.passo h3{margin:0 0 12px;font-size:1rem;display:flex;align-items:center;gap:8px}
+.passo h3 i{font-style:normal;width:26px;height:26px;border-radius:50%;background:var(--rosa2);color:var(--rosa);display:grid;place-items:center;font-size:.85rem}
+.opcoes{display:grid;gap:8px}
+.opcoes button,.dias button,.horas button{font:500 15px 'DM Sans',sans-serif;background:var(--bg);border:1.5px solid var(--borda);border-radius:14px;padding:10px 12px;cursor:pointer;text-align:left;color:var(--fg)}
+.opcoes button span{float:right;color:var(--muted)}
+.dias{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.dias button{text-align:center;line-height:1.2}.dias small{display:block;color:var(--muted);font-size:.75rem}
+.horas{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.horas button{text-align:center}
+.horas button:disabled{opacity:.35;text-decoration:line-through;cursor:default}
+button.on{border-color:var(--rosa)!important;background:var(--rosa2)!important;font-weight:700}
+.resumo{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px dashed var(--borda);padding-top:20px}
+.resumo p{margin:0;color:var(--muted)}.resumo b{color:var(--fg)}
+.aviso{display:none;grid-column:1/-1;background:#FFF1F4;border-radius:14px;padding:14px;font-size:.92rem}
+/* CARTA DE SERVIÇOS */
+.carta{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(max-width:880px){.carta{grid-template-columns:1fr}}
+.carta h3{font:600 1.4rem 'Playfair Display',serif;margin:0 0 10px;border-bottom:2px solid var(--rosa2);padding-bottom:8px}
+.linha{display:flex;align-items:baseline;gap:8px;padding:7px 0}
+.linha span:nth-child(2){flex:1;border-bottom:1px dotted #D7C3C8;transform:translateY(-4px)}
+.linha b{white-space:nowrap}
+/* EQUIPE */
+.equipe{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:760px){.equipe{grid-template-columns:1fr}}
+.pessoa{text-align:center;background:var(--card);border:1px solid var(--borda);border-radius:24px;padding:26px}
+.av{width:96px;height:96px;border-radius:50%;margin:0 auto 12px;overflow:hidden}.av svg{width:100%;height:100%;display:block}
+.ilus{display:inline-block;margin-top:10px;font-size:.72rem;color:var(--muted);border:1px solid var(--borda);border-radius:99px;padding:2px 9px}
+.pessoa h4{margin:0;font-size:1.1rem}.pessoa p{margin:4px 0 0;color:var(--muted);font-size:.92rem}
+/* GALERIA MOSAICO */
+.mosaico{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:150px;gap:12px}
+.mosaico div{border-radius:18px;position:relative;overflow:hidden;background:#F6DCE3}
+.mosaico img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}.mosaico div:hover img{transform:scale(1.05)}
+.mosaico div:nth-child(1){grid-row:span 2}
+.mosaico div:nth-child(2){}
+.mosaico div:nth-child(3){grid-row:span 2}
+.mosaico div:nth-child(4){}
+.mosaico div:nth-child(5){grid-column:span 2}
+.mosaico span{z-index:1;position:absolute;left:12px;bottom:12px;background:rgba(43,29,34,.6);color:#fff;font-size:.8rem;padding:4px 10px;border-radius:99px}
+@media(max-width:700px){.mosaico{grid-template-columns:repeat(2,1fr)}.mosaico div:nth-child(5){grid-column:span 2}}
+.depo{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:820px){.depo{grid-template-columns:1fr}}
+.depo blockquote{margin:0;font:italic 600 1.15rem/1.4 'Playfair Display',serif;background:var(--card);border-radius:22px;padding:24px;border:1px solid var(--borda)}
+.depo cite{display:block;margin-top:10px;font:500 .9rem 'DM Sans',sans-serif;color:var(--muted);font-style:normal}
+footer{background:var(--fg);color:#F3E6E9;padding-block:46px 30px;margin-top:40px}
+footer .g{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}@media(max-width:760px){footer .g{grid-template-columns:1fr}}
+footer h5{margin:0 0 8px;color:#fff;font-size:1rem}footer p,footer li{color:#CBB3BA;margin:0;font-size:.93rem}footer ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+footer svg{width:44px;height:44px}
+.copy{text-align:center;color:#9C848B;font-size:.82rem;margin-top:28px}
+.modelo{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#0F3D2E;color:#F6F5F0;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:10px max(16px,env(safe-area-inset-left)) calc(10px + env(safe-area-inset-bottom));font:500 14px/1.3 system-ui,sans-serif;text-align:center}
+.modelo a{background:#B8E35A;color:#1F3A0E;text-decoration:none;font-weight:700;padding:8px 16px;border-radius:999px}
+.modelo a.v{color:#CFE0D6;text-decoration:underline;background:none;padding:0;font-weight:500}
+@media(max-width:560px){.modelo .longo{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap topo">
+  <a class="marca" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="#B0654A"><ellipse cx="20" cy="11" rx="5.5" ry="8.5" transform="rotate(0 20 20)" opacity=".85"/><ellipse cx="20" cy="11" rx="5.5" ry="8.5" transform="rotate(72 20 20)" opacity=".85"/><ellipse cx="20" cy="11" rx="5.5" ry="8.5" transform="rotate(144 20 20)" opacity=".85"/><ellipse cx="20" cy="11" rx="5.5" ry="8.5" transform="rotate(216 20 20)" opacity=".85"/><ellipse cx="20" cy="11" rx="5.5" ry="8.5" transform="rotate(288 20 20)" opacity=".85"/></g><circle cx="20" cy="20" r="4.5" fill="#F2C14E"/></svg><span><b>Dani Salvador</b><small>Espaço de beleza</small></span></a>
+  <nav aria-label="Menu"><a href="#agendar">Agendar</a><a href="#servicos">Serviços</a><a href="#equipe">Equipe</a><a href="#galeria">Galeria</a></nav>
+  <a class="btn" href="#agendar">Agendar</a>
+</div></header>
+<main>
+<div class="hero"><i class="petala p1"></i><i class="petala p2"></i><i class="petala p3"></i>
+  <div class="wrap">
+    <small>Cabelo · Unhas · Estética</small>
+    <h1>Beleza com hora marcada, sem esperar</h1>
+    <p>Escolha o serviço, o dia e o horário aqui mesmo. A confirmação chega no seu WhatsApp.</p>
+    <a class="btn" href="#agendar">Escolher meu horário</a>
+    <div class="livres"><span>Hoje ainda tem: <b>14h</b></span><span><b>15h30</b></span><span><b>17h</b></span></div>
+    <div class="faixa-fotos"><img src="../../modelos/salao/img/tesoura.webp" alt="Tesouras e pentes sobre a bancada" loading="lazy"><img src="../../modelos/salao/img/secador.webp" alt="Bancada com secador" loading="lazy"><img src="../../modelos/salao/img/esmalte2.webp" alt="Esmaltes" loading="lazy"></div>
+  </div>
+</div>
+
+<section id="agendar"><div class="wrap">
+  <h2 class="t">Agende em 3 toques</h2><p class="s">Sem ligação e sem espera. Você escolhe, a gente confirma.</p>
+  <div class="agenda">
+    <div class="passo"><h3><i>1</i>Serviço</h3><div class="opcoes" id="serv"></div></div>
+    <div class="passo"><h3><i>2</i>Dia</h3><div class="dias" id="dias"></div></div>
+    <div class="passo"><h3><i>3</i>Horário</h3><div class="horas" id="horas"></div></div>
+    <div class="resumo"><p id="resumo">Escolha um serviço, um dia e um horário.</p><button class="btn" id="confirmar" disabled>Confirmar pelo WhatsApp</button></div>
+    <div class="aviso" id="aviso"></div>
+  </div>
+</div></section>
+
+<section id="servicos" style="background:#FFF1F0"><div class="wrap">
+  <h2 class="t">Nossa carta de serviços</h2><p class="s">Valores de referência. O valor final depende do comprimento e do volume do cabelo.</p>
+  <div class="carta">
+    <div><h3>Cabelo</h3><div class="linha"><span>Corte</span><span></span><b>R$ 70</b></div><div class="linha"><span>Hidratação</span><span></span><b>R$ 80</b></div><div class="linha"><span>Progressiva</span><span></span><b>R$ 250</b></div></div>
+    <div><h3>Unhas</h3><div class="linha"><span>Manicure e pedicure</span><span></span><b>R$ 65</b></div></div>
+    <div><h3>Estética</h3><div class="linha"><span>Limpeza de pele</span><span></span><b>R$ 120</b></div></div>
+  </div>
+</div></section>
+
+<section id="equipe"><div class="wrap">
+  <h2 class="t">Quem cuida de você</h2><p class="s">No site real, aqui entra a equipe de Dani Salvador. Retratos ilustrados.</p>
+  <div class="equipe">
+    <div class="pessoa"><div class="av"><svg viewBox="0 0 100 100" role="img" aria-label="Imagem ilustrativa"><rect width="100" height="100" fill="#B0654A"/><path d="M30 46c0-17 9-27 20-27s20 10 20 27v32H30z" fill="#5A2E1C"/><path d="M16 100c0-19 15-29 34-29s34 10 34 29z" fill="#F6DCE3"/><rect x="44" y="58" width="12" height="15" rx="5" fill="#E8B79A"/><ellipse cx="50" cy="45" rx="15" ry="17" fill="#E8B79A"/><path d="M34 44c0-15 7-22 16-22s17 7 17 20c-7-2-13-7-16-12-4 7-10 11-17 14z" fill="#5A2E1C"/><g fill="#2B1D22"><circle cx="44.5" cy="46" r="1.7"/><circle cx="55.5" cy="46" r="1.7"/></g><path d="M45 53q5 4 10 0" fill="none" stroke="#2B1D22" stroke-width="1.6" stroke-linecap="round"/></svg></div><h4>Profissional</h4><p>Cabelo</p><span class="ilus">Imagem ilustrativa</span></div>
+    <div class="pessoa"><div class="av"><svg viewBox="0 0 100 100" role="img" aria-label="Imagem ilustrativa"><rect width="100" height="100" fill="#C9A25A"/><circle cx="50" cy="21" r="8" fill="#1E1410"/><path d="M16 100c0-19 15-29 34-29s34 10 34 29z" fill="#FFF3E6"/><rect x="44" y="58" width="12" height="15" rx="5" fill="#8D5A3B"/><ellipse cx="50" cy="45" rx="15" ry="17" fill="#8D5A3B"/><path d="M35 43c0-13 7-19 15-19s15 6 15 19c-4-7-9-10-15-10s-11 3-15 10z" fill="#1E1410"/><g fill="#2B1D22"><circle cx="44.5" cy="46" r="1.7"/><circle cx="55.5" cy="46" r="1.7"/></g><path d="M45 53q5 4 10 0" fill="none" stroke="#2B1D22" stroke-width="1.6" stroke-linecap="round"/></svg></div><h4>Profissional</h4><p>Unhas</p><span class="ilus">Imagem ilustrativa</span></div>
+    <div class="pessoa"><div class="av"><svg viewBox="0 0 100 100" role="img" aria-label="Imagem ilustrativa"><rect width="100" height="100" fill="#8E2F50"/><path d="M30 46c0-17 9-27 20-27s20 10 20 27v32H30z" fill="#C98A4B"/><path d="M16 100c0-19 15-29 34-29s34 10 34 29z" fill="#2B1D22"/><rect x="44" y="58" width="12" height="15" rx="5" fill="#F1CBB0"/><ellipse cx="50" cy="45" rx="15" ry="17" fill="#F1CBB0"/><path d="M34 44c0-15 7-22 16-22s17 7 17 20c-7-2-13-7-16-12-4 7-10 11-17 14z" fill="#C98A4B"/><g fill="#2B1D22"><circle cx="44.5" cy="46" r="1.7"/><circle cx="55.5" cy="46" r="1.7"/></g><path d="M45 53q5 4 10 0" fill="none" stroke="#2B1D22" stroke-width="1.6" stroke-linecap="round"/></svg></div><h4>Profissional</h4><p>Estética</p><span class="ilus">Imagem ilustrativa</span></div>
+  </div>
+</div></section>
+
+<section id="galeria" style="padding-top:0"><div class="wrap">
+  <h2 class="t">Nosso espaço</h2><p class="s">No site real, aqui entram as fotos do salão e do Instagram. Fotos ilustrativas.</p>
+  <div class="mosaico"><div><img src="../../modelos/salao/img/interior2.webp" alt="Corredor do salão com espelhos e poltronas" loading="lazy"><span>Estações de corte</span></div><div><img src="../../modelos/salao/img/esmalte2.webp" alt="Esmaltes coloridos" loading="lazy"><span>Unhas em gel</span></div><div><img src="../../modelos/salao/img/interior3.webp" alt="Salão com cadeiras e espelhos" loading="lazy"><span>Nosso espaço</span></div><div><img src="../../modelos/salao/img/escova.webp" alt="Escovas e secador" loading="lazy"><span>Escova</span></div><div><img src="../../modelos/salao/img/shampoo.webp" alt="Frascos de shampoo e condicionador" loading="lazy"><span>Linha de tratamento</span></div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2 class="t">O que as clientes dizem</h2><p class="s">Depoimentos de exemplo.</p>
+  <div class="depo"><blockquote>“Ficou exatamente o tom que eu pedi.”<cite>Ana P.</cite></blockquote><blockquote>“Marco tudo pelo site, nunca mais esperei.”<cite>Juliana R.</cite></blockquote><blockquote>“Minha manicure de confiança há 3 anos.”<cite>Carla M.</cite></blockquote></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="g">
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="#B0654A"><ellipse cx="20" cy="11" rx="5.5" ry="8.5" transform="rotate(0 20 20)" opacity=".85"/><ellipse cx="20" cy="11" rx="5.5" ry="8.5" transform="rotate(72 20 20)" opacity=".85"/><ellipse cx="20" cy="11" rx="5.5" ry="8.5" transform="rotate(144 20 20)" opacity=".85"/><ellipse cx="20" cy="11" rx="5.5" ry="8.5" transform="rotate(216 20 20)" opacity=".85"/><ellipse cx="20" cy="11" rx="5.5" ry="8.5" transform="rotate(288 20 20)" opacity=".85"/></g><circle cx="20" cy="20" r="4.5" fill="#F2C14E"/></svg><h5 style="margin-top:8px">Espaço de Beleza Dani Salvador</h5><p>Espaço de beleza com hora marcada.</p></div>
+  <div><h5>Horários</h5><ul><li>Ter a sex: 9h às 19h</li><li>Sábado: 8h às 17h</li><li>Dom e seg: fechado</li></ul></div>
+  <div><h5>Onde estamos</h5><ul><li>Linhares</li></ul></div>
+</div><p class="copy">© 2026 Espaço de Beleza Dani Salvador · Demonstração feita pela Grovan.</p></div></footer>
+<div class="modelo" role="note"><span>Demonstração feita pela Grovan para Espaço de Beleza Dani Salvador<span class="longo">. Preços e fotos são de exemplo; no site de verdade entram os seus</span>.</span><a href="https://wa.me/5511945426510?text=Ol%C3%A1%2C%20Grovan%21%20Vi%20a%20demonstra%C3%A7%C3%A3o%20do%20site%20de%20Espa%C3%A7o%20de%20Beleza%20Dani%20Salvador%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Quero este site</a><a class="v" href="https://grovan.com.br/portfolio/">Ver outros trabalhos</a></div>
+<script>
+{
+const S=[["Corte", 70, 60], ["Hidratação", 80, 60], ["Progressiva", 250, 60], ["Manicure e pedicure", 65, 60], ["Limpeza de pele", 120, 60]];
+const $=q=>document.querySelector(q);let esc={};
+$("#serv").innerHTML=S.map((s,i)=>`<button data-i="${i}">${s[0]}<span>R$ ${s[1]}</span></button>`).join("");
+const hoje=new Date(),SEM=["dom","seg","ter","qua","qui","sex","sáb"];const dias=[];
+for(let d=0;dias.length<8;d++){const x=new Date(hoje);x.setDate(hoje.getDate()+d);if(x.getDay()!==0&&x.getDay()!==1)dias.push(x)}
+$("#dias").innerHTML=dias.map((x,i)=>`<button data-i="${i}"><small>${i===0&&x.toDateString()===hoje.toDateString()?"hoje":SEM[x.getDay()]}</small>${x.getDate()}/${x.getMonth()+1}</button>`).join("");
+const H=["9h","10h","11h","13h","14h","15h30","16h30","17h","18h"];
+function horas(){const ocup=new Set(H.filter((_,i)=>((esc.d||0)*7+i*3)%5===0));$("#horas").innerHTML=H.map(h=>`<button ${ocup.has(h)?"disabled":""} data-h="${h}">${h}</button>`).join("")}
+horas();
+function marca(box,btn){box.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b===btn))}
+function resumo(){const ok=esc.s!=null&&esc.d!=null&&esc.h;$("#confirmar").disabled=!ok;
+ $("#resumo").innerHTML=ok?`<b>${S[esc.s][0]}</b> · ${dias[esc.d].toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long"})} às <b>${esc.h}</b> · R$ ${S[esc.s][1]}`:"Escolha um serviço, um dia e um horário."}
+$("#serv").onclick=e=>{const b=e.target.closest("button");if(!b)return;esc.s=+b.dataset.i;marca($("#serv"),b);resumo()};
+$("#dias").onclick=e=>{const b=e.target.closest("button");if(!b)return;esc.d=+b.dataset.i;esc.h=null;marca($("#dias"),b);horas();resumo()};
+$("#horas").onclick=e=>{const b=e.target.closest("button");if(!b||b.disabled)return;esc.h=b.dataset.h;marca($("#horas"),b);resumo()};
+$("#confirmar").onclick=()=>{const a=$("#aviso");a.style.display="block";a.innerHTML=`<b>No site real</b>, este botão abre o WhatsApp do salão já com a mensagem: “Olá! Quero agendar ${S[esc.s][0]} em ${dias[esc.d].toLocaleDateString("pt-BR")} às ${esc.h}.” Este é um modelo, então nada foi enviado.`};
+}
+</script>
+</body>
+</html>

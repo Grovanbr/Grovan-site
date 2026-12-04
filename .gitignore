@@ -3,3 +3,8 @@ bot_config.json
 __pycache__/
 servicos/index.html.bak-ajustes
 backp/_c.json
+
+# Gerador de Demos: arquivos gerados na hora de montar o instalador
+_gerador-demos/dist/
+_gerador-demos/build/GeradorDemos/
+_gerador-demos/GeradorDemos.spec

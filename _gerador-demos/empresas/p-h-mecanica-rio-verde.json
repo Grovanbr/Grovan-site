@@ -5,31 +5,32 @@
   "subtitulo": "Mecânica automotiva",
   "cidade": "Rio Verde - GO",
   "cor": "#D92D20",
+  "horarios": [],
   "itens": [
     {
       "nome": "Troca de óleo",
-      "preco": 150,
-      "preco_max": 220
+      "preco": 150.0,
+      "preco_max": 220.0
     },
     {
       "nome": "Freios",
-      "preco": 220,
-      "preco_max": 650
+      "preco": 220.0,
+      "preco_max": 650.0
     },
     {
       "nome": "Embreagem",
-      "preco": 600,
-      "preco_max": 1500
+      "preco": 600.0,
+      "preco_max": 1500.0
     },
     {
       "nome": "Injeção eletrônica",
-      "preco": 180,
-      "preco_max": 450
+      "preco": 180.0,
+      "preco_max": 450.0
     },
     {
       "nome": "Diagnóstico",
-      "preco": 120,
-      "preco_max": 120
+      "preco": 120.0,
+      "preco_max": 120.0
     }
   ]
 }

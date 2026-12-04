@@ -109,6 +109,7 @@ a{color:inherit}
 .sem-foto span{font-family:var(--titulo);font-weight:800;font-size:2.4rem;color:var(--broto);letter-spacing:.02em}
 .card .info{padding:16px 18px 20px;display:grid;gap:4px}
 .fic{font-style:normal;font-weight:600;letter-spacing:0;text-transform:none;color:var(--fraco);background:rgba(255,255,255,.06);border:1px solid var(--borda);border-radius:99px;padding:1px 8px;margin-left:6px}
+.fic.cli{color:#1F3A0E;background:var(--broto);border-color:var(--broto)}
 .card .cat{color:var(--broto);font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
 .card h3{margin:0;font-family:var(--titulo);font-size:1.15rem}
 .card p{margin:0;color:var(--fraco);font-size:.93rem}
@@ -142,7 +143,7 @@ footer{border-top:1px solid var(--borda);padding-block:26px 34px;color:var(--fra
 <!-- 1) ABERTURA -->
 <section class="abertura">
   <div class="flutuantes" id="flutuantes">
-    <a href="../modelos/salao/" aria-label="Abrir o modelo Studio Bella Flor"><img src="img/salao-1.webp" alt=""></a><a href="../modelos/loja/" aria-label="Abrir a loja modelo Casa Aroma"><img src="img/loja-1.webp" alt=""></a><a href="../modelos/contabil/" aria-label="Abrir o site completo Horizonte Contábil"><img src="img/contabil-1.webp" alt=""></a><a href="../modelos/restaurante/" aria-label="Abrir o modelo Brasa &amp; Cia"><img src="img/restaurante-1.webp" alt=""></a>
+    <a href="https://grovanbr.github.io/sabrina-loren-atelie/" target="_blank" rel="noopener" aria-label="Abrir o site da Sabrina Loren Ateliê"><img src="img/sabrina-1.webp" alt=""></a><a href="../modelos/loja/" aria-label="Abrir a loja modelo Casa Aroma"><img src="img/loja-1.webp" alt=""></a><a href="https://grovanbr.github.io/reno-contabilidade/" target="_blank" rel="noopener" aria-label="Abrir o site da Renó Soluções Contábeis"><img src="img/reno-1.webp" alt=""></a><a href="../modelos/restaurante/" aria-label="Abrir o modelo Brasa &amp; Cia"><img src="img/restaurante-1.webp" alt=""></a>
   </div>
   <div class="wrap abertura-txt" style="position:relative">
     <span class="etq">Portfólio Grovan</span>
@@ -165,7 +166,7 @@ footer{border-top:1px solid var(--borda);padding-block:26px 34px;color:var(--fra
 <section class="todos wrap" id="todos">
   <span class="etq rev">Todos os trabalhos</span>
   <h2 class="rev">Escolha por tipo</h2>
-  <p class="sub rev">Os modelos usam empresas fictícias, criadas só para mostrar o layout de cada tipo de negócio. Os sistemas estão em uso de verdade e aparecem com dados de exemplo.</p>
+  <p class="sub rev">Os primeiros são sites de clientes de verdade. Os modelos usam empresas fictícias, criadas só para mostrar o layout de cada tipo de negócio. Os sistemas estão em uso de verdade e aparecem com dados de exemplo.</p>
   <div class="filtros rev" id="filtros" role="group" aria-label="Filtrar trabalhos"></div>
   <div class="grade" id="grade"></div>
   <div class="fim rev"><div><h2>Gostou de algum?</h2><p>Diga qual modelo ou sistema chamou atenção e a gente adapta para o seu negócio.</p></div><a class="btn" href="../atendimento/">Pedir orçamento</a></div>
@@ -191,8 +192,11 @@ footer{border-top:1px solid var(--borda);padding-block:26px 34px;color:var(--fra
    - destaque: true = aparece no efeito 3D lá em cima
    - video: link do YouTube (só para o tipo "Vídeos")
    - ficticia: true = empresa inventada só para mostrar o layout
+   - cliente: true = site de cliente de verdade (link externo, abre em nova aba)
    ========================================================= */
 const TRABALHOS = [
+  { tipo:"Sites",    titulo:"Sabrina Loren Ateliê", cliente:true, desc:"Ateliê de bolsas personalizadas: bolsa 3D que borda o nome do cliente ao vivo, vitrine com fotos reais e pedido direto no WhatsApp.", fotos:["sabrina-1.webp","sabrina-2.webp","sabrina-3.webp"], link:"https://grovanbr.github.io/sabrina-loren-atelie/", destaque:true },
+  { tipo:"Sites",    titulo:"Renó Soluções Contábeis", cliente:true, desc:"Contabilidade para MEI e Simples Nacional: cena 3D, calculadora do limite do MEI, Área do Cliente e atendimento pelo WhatsApp.", fotos:["reno-1.webp","reno-2.webp","reno-3.webp","reno-4.webp"], link:"https://grovanbr.github.io/reno-contabilidade/", destaque:true },
   { tipo:"Sites",    titulo:"Studio Bella Flor", ficticia:true,      desc:"Salão de beleza com agendamento online: serviço, dia e horário.",            fotos:["salao-1.webp","salao-2.webp","salao-3.webp"],       link:"../modelos/salao/",       destaque:true },
   { tipo:"Lojas",    titulo:"Casa Aroma", ficticia:true,              desc:"Loja virtual com vitrine, carrinho, Pix, cartão e frete.",       fotos:["loja-1.webp","loja-2.webp","loja-3.webp"],        link:"../modelos/loja/",        destaque:true },
   { tipo:"Sistemas", titulo:"Raio-X Fiscal", ficticia:true,           desc:"Programa que acha imposto pago a mais no Simples Nacional.",      fotos:["raio-x-1.webp","raio-x-2.webp","raio-x-3.webp"],      link:"",                        destaque:true },
@@ -243,7 +247,7 @@ palco.style.height = `${(destaques.length + 1) * 100}vh`;
 const quadros = destaques.map((t) => {
   const q = document.createElement("div");
   q.className = "quadro";
-  q.innerHTML = `<div class="barra"><i></i><i></i><i></i><span>${t.link ? "grovan.com.br/" + t.link.replace(/^\.\.\//, "") : "programa Grovan"}</span></div>${imagem(t)}`;
+  q.innerHTML = `<div class="barra"><i></i><i></i><i></i><span>${t.link ? (/^https?:/.test(t.link) ? t.link.replace(/^https?:\/\//, "") : "grovan.com.br/" + t.link.replace(/^\.\.\//, "")) : "programa Grovan"}</span></div>${imagem(t)}`;
   cena.insertBefore(q, $("#legenda"));
   return q;
 });
@@ -256,7 +260,7 @@ function mostraLegenda(i) {
   const t = destaques[i], leg = $("#legenda");
   leg.style.opacity = 0;
   setTimeout(() => {
-    leg.innerHTML = `<span class="cat">${t.tipo}${t.ficticia ? " · empresa fictícia" : ""}</span><h2>${t.titulo}</h2><p>${t.desc}</p><div class="acoes">${t.link ? `<a class="btn" href="${t.link}">Ver ao vivo</a>` : ""}<a class="btn-sec" href="${linkWhats(t)}" target="_blank" rel="noopener">Quero algo assim</a></div>`;
+    leg.innerHTML = `<span class="cat">${t.tipo}${t.ficticia ? " · empresa fictícia" : ""}${t.cliente ? " · cliente Grovan" : ""}</span><h2>${t.titulo}</h2><p>${t.desc}</p><div class="acoes">${t.link ? `<a class="btn" href="${t.link}"${t.cliente ? ' target="_blank" rel="noopener"' : ""}>Ver ao vivo</a>` : ""}<a class="btn-sec" href="${linkWhats(t)}" target="_blank" rel="noopener">Quero algo assim</a></div>`;
     leg.style.opacity = 1;
   }, 150);
   document.querySelectorAll("#contador i").forEach((b, k) => b.classList.toggle("on", k === i));
@@ -292,10 +296,10 @@ $("#filtros").innerHTML = tipos.map((t, i) => `<button aria-pressed="${i === 0}"
 function desenhaGrade(tipo) {
   const lista = tipo === "Todos" ? TRABALHOS : TRABALHOS.filter((t) => t.tipo === tipo);
   $("#grade").innerHTML = lista.map((t) => {
-    const destino = t.link || linkWhats(t), fora = !t.link;
+    const destino = t.link || linkWhats(t), fora = !t.link || /^https?:/.test(t.link);
     return `<a class="card rev" href="${destino}" ${fora ? 'target="_blank" rel="noopener"' : ""}>
       <div class="img">${t.video ? `<div class="sem-foto"><span>▶</span></div>` : pilha(t)}</div>
-      <div class="info"><span class="cat">${t.tipo}${t.ficticia ? ` <em class="fic">empresa fictícia</em>` : ""}</span><h3>${t.titulo}</h3><p>${t.desc}</p>
+      <div class="info"><span class="cat">${t.tipo}${t.ficticia ? ` <em class="fic">empresa fictícia</em>` : ""}${t.cliente ? ` <em class="fic cli">cliente Grovan</em>` : ""}</span><h3>${t.titulo}</h3><p>${t.desc}</p>
       <span class="ver">${t.link ? "Ver ao vivo →" : "Quero ver uma demonstração →"}</span></div></a>`;
   }).join("");
   observar();

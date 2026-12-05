@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-05 01:23",
+ "geradoEm": "2026-12-05 16:16",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -16,16 +16,29 @@
    "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
    "link": "https://meli.la/1uWXStd",
    "loja": "Mercado Livre",
-   "precoAtual": 26.89,
+   "precoAtual": 42.84,
    "conferencia": {
-    "status": "subiu",
-    "preco": 42.84,
-    "precoAntigo": null,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_683755-MLB112552959736_062026-F.webp",
-    "aplicado": true,
-    "precoAnterior": 26.89
+    "status": "igual",
+    "preco": 42.84
    },
-   "alternativas": []
+   "alternativas": [
+    {
+     "loja": "Shopee",
+     "shopee": "406100691.58213173266",
+     "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio",
+     "preco": 27.45,
+     "precoAntigo": 42.89,
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpvnkev3lloj1b",
+     "link": "https://s.shopee.com.br/7Kz1zWcf8Q",
+     "linkProduto": "https://shopee.com.br/product/406100691/58213173266",
+     "afiliado": true,
+     "vendedor": "WJ MULTSHOP",
+     "comissao": 3.0,
+     "vendas": 0,
+     "semelhanca": 89,
+     "economia": 15.39
+    }
+   ]
   },
   {
    "nome": "Guarda Chuva Grande Reforçado Contra Vento Cabe Na Bolsa",
@@ -67,8 +80,8 @@
    "precoAtual": 20.49,
    "conferencia": {
     "status": "subiu",
-    "preco": 33.27,
-    "precoAntigo": 47.1,
+    "preco": 38.65,
+    "precoAntigo": null,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
     "revisar": true
    },
@@ -87,12 +100,6 @@
   }
  ],
  "avisos": [],
- "precosAtualizados": [
-  {
-   "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
-   "de": 26.89,
-   "para": 42.84
-  }
- ],
+ "precosAtualizados": [],
  "trocasAutomaticas": []
 }

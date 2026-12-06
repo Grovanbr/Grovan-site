@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-05 22:01",
+ "geradoEm": "2026-12-06 16:17",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -29,7 +29,7 @@
      "preco": 27.45,
      "precoAntigo": 42.89,
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpvnkev3lloj1b",
-     "link": "https://s.shopee.com.br/7Kz1zWcf8Q",
+     "link": "https://s.shopee.com.br/40ifC6DcGc",
      "linkProduto": "https://shopee.com.br/product/406100691/58213173266",
      "afiliado": true,
      "vendedor": "WJ MULTSHOP",
@@ -80,8 +80,8 @@
    "precoAtual": 20.49,
    "conferencia": {
     "status": "subiu",
-    "preco": 33.27,
-    "precoAntigo": 47.1,
+    "preco": 34.9,
+    "precoAntigo": 37.55,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
     "revisar": true
    },
@@ -99,9 +99,7 @@
    "alternativas": []
   }
  ],
- "avisos": [
-  "A Shopee não respondeu na busca de 3 de 7 produtos (Principia Kit Limpeza E Hidratação Ch-01 + Ol-01 + Gl-02 Todo Tipo De Pele Dia/noite, NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca, Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração). Esses produtos são procurados de novo na próxima procura. Motivo: A API da Shopee está instável agora. Tente de novo em alguns minutos. Detalhe da Shopee: System Error"
- ],
+ "avisos": [],
  "precosAtualizados": [],
  "trocasAutomaticas": []
 }

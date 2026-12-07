@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grovan Tools — Offline tools for freelancers and sellers</title>
+  <meta name="description" content="Smart tools that save small sellers hours every week. Invoices, quotes and profit pricing made simple. Instant download, works offline, no monthly fees. Built by Grovan for freelancers, makers and small businesses.">
+  <link rel="canonical" href="https://grovan.com.br/tools/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Grovan Tools — Offline tools for freelancers and sellers">
+  <meta property="og:description" content="Invoices, quotes and profit pricing made simple. Instant download, works offline, no monthly fees.">
+  <meta property="og:url" content="https://grovan.com.br/tools/">
+  <meta property="og:image" content="https://grovan.com.br/seller-profit-calculator-pro/cover.png">
+  <meta name="twitter:image" content="https://grovan.com.br/seller-profit-calculator-pro/cover.png">
+  <meta property="og:site_name" content="Grovan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Grovan Tools — Offline tools for freelancers and sellers">
+  <meta name="twitter:description" content="Invoices, quotes and profit pricing made simple. Instant download, works offline, no monthly fees.">
+  <script>
+    try {
+      var tema = localStorage.getItem("grovan-tema");
+      if (!tema) tema = matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro";
+      document.documentElement.dataset.tema = tema;
+    } catch (e) {}
+  </script>
+  <link rel="icon" href="../img/grovan-perfil-icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/inicio.css">
+  <link rel="stylesheet" href="../calculadoras/calc.css">
+  <style>
+    .gt-preco{font-family:Sora,sans-serif;font-size:2.1rem;font-weight:800;margin:18px 0 4px;color:var(--verde-texto)}
+    .gt-preco small{font-family:Inter,sans-serif;font-size:1rem;font-weight:500;opacity:.8}
+    .gt-sec{border:1.5px solid var(--verde-texto);color:var(--verde-texto)}
+    .gt-acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+    .gt-selos{margin-top:14px;font-size:.92rem;opacity:.85}
+    .gt-capa{width:100%;height:auto;border-radius:14px;border:1px solid var(--borda);display:block;margin:0 0 22px;background:#fff}
+    .gt-grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .gt-card{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--areia);border:1px solid var(--borda);color:var(--grafite);text-decoration:none;transition:transform .2s}
+    .gt-card:hover{transform:translateY(-3px)}
+    .gt-card img{width:100%;height:auto;display:block}
+    .gt-card div{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px}
+    .gt-card strong{font-family:Sora,sans-serif;font-size:1.08rem}
+    .gt-card b{color:var(--broto-escuro);font-size:1.05rem}
+  </style>
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a href="../tools/">
+        <img src="../img/grovan-logo.png" alt="Grovan" class="logo logo-tema-claro">
+        <img src="../img/grovan-logo-claro.png" alt="Grovan" class="logo logo-tema-escuro">
+      </a>
+      <div class="cabecalho-direita">
+        <nav class="menu" aria-label="Main menu">
+          <a href="../tools/" aria-current="page" class="ativo">All tools</a>
+          <a href="../">Grovan (Brazil)</a>
+        </nav>
+        <button type="button" class="botao-tema" aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="icone-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <svg class="icone-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagina-topo">
+      <div class="container">
+        <span class="etiqueta">Grovan Tools</span>
+        <h1>Smart tools that save small sellers hours every week</h1>
+        <p class="inicio-texto">Invoices, quotes and profit pricing made simple. Instant download, works offline, no monthly fees. Built by Grovan for freelancers, makers and small businesses.</p>
+        <p class="gt-selos">Offline · No account · No subscription · One-time payment</p>
+      </div>
+    </section>
+    <section class="secao-compacta">
+      <div class="container">
+        <div class="gt-grade">
+          <a class="gt-card" href="../seller-profit-calculator-pro/"><img src="../seller-profit-calculator-pro/cover.png" alt="Seller Profit Calculator PRO Spreadsheet" width="1280" height="960" loading="lazy"><div><strong>Seller Profit Calculator PRO Spreadsheet</strong><span>Price every product right, after every platform fee.</span><b>US$5 one-time</b></div></a>
+          <a class="gt-card" href="../seller-profit-calculator/"><img src="../seller-profit-calculator/cover.png" alt="Seller Profit Calculator" width="1280" height="960" loading="lazy"><div><strong>Seller Profit Calculator</strong><span>Stop guessing your prices.</span><b>US$2 one-time</b></div></a>
+          <a class="gt-card" href="../invoice-maker/"><img src="../invoice-maker/cover.png" alt="Invoice Maker" width="1280" height="960" loading="lazy"><div><strong>Invoice Maker</strong><span>Create clean, professional invoices in under a minute, and save them as PDF.</span><b>US$2 one-time</b></div></a>
+          <a class="gt-card" href="../invoice-maker-pro/"><img src="../invoice-maker-pro/cover.png" alt="Invoice Maker PRO" width="1280" height="960" loading="lazy"><div><strong>Invoice Maker PRO</strong><span>Everything a freelancer needs to bill clients, in one private, offline file.</span><b>US$5 one-time</b></div></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape-fino">
+    <div class="container">
+      <img src="../img/grovan-logo-claro.png" alt="Grovan">
+      <nav aria-label="Footer links">
+        <a href="../tools/">All tools</a>
+        <a href="../seller-profit-calculator-pro/">Seller Profit Calculator PRO</a>
+        <a href="../invoice-maker-pro/">Invoice Maker PRO</a>
+      </nav>
+      <span>© 2026 Grovan · Made by Grovan — grovan.com.br</span>
+    </div>
+  </footer>
+
+  <script src="../js/tema.js"></script>
+</body>
+</html>

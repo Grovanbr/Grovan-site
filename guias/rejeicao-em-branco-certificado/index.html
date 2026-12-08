@@ -11,7 +11,7 @@
 </script>
 <!-- End Google Tag Manager -->
 <script>/* Eventos de conversão para o GTM: clique no WhatsApp e no botão de compra */
-document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';var ev=/wa\.me|api\.whatsapp\.com/.test(h)?'grovan_whatsapp':/payhip\.com/.test(h)?'grovan_compra':null;if(ev){(window.dataLayer=window.dataLayer||[]).push({event:ev,link:h,pagina:location.pathname});}},true);</script>
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';var ev=/wa\.me|api\.whatsapp\.com/.test(h)?'grovan_whatsapp':/payhip\.com/.test(h)?'grovan_compra':null;if(ev){(window.dataLayer=window.dataLayer||[]).push({event:ev,link:h,pagina:location.pathname});if(ev==='grovan_whatsapp'&&typeof gtag==='function'){gtag('event','conversion',{send_to:'AW-18571419958/01YzCPflzscdELbCxZdF'});}}},true);</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nota rejeitada sem mensagem ou certificado vencido: como resolver | Grovan</title>
   <meta name="description" content="Nota rejeitada sem mensagem ou certificado vencido. Veja o que significa, por que acontece e o passo a passo para corrigir a nota fiscal e reenviar.">

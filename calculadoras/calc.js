@@ -41,6 +41,7 @@ window.Calc = (function () {
   async function salvarContato(dados) {
     try {
       const r = await fetch(SB.url + "/rest/v1/contatos_site", { method: "POST", headers: { "content-type": "application/json", apikey: SB.key, prefer: "return=minimal" }, body: JSON.stringify(dados) });
+      if (r.ok) { try { (window.dataLayer = window.dataLayer || []).push({ event: "grovan_lead", origem: dados.origem || "site", detalhe: dados.detalhe || "" }); } catch (e) {} }
       return r.ok;
     } catch (e) { return false; }
   }

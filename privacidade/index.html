@@ -8,6 +8,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-PMVZFKLL');</script>
 <!-- End Google Tag Manager -->
+<script>/* Eventos de conversão para o GTM: clique no WhatsApp e no botão de compra */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';var ev=/wa\.me|api\.whatsapp\.com/.test(h)?'grovan_whatsapp':/payhip\.com/.test(h)?'grovan_compra':null;if(ev){(window.dataLayer=window.dataLayer||[]).push({event:ev,link:h,pagina:location.pathname});}},true);</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Política de Privacidade | Grovan</title>
@@ -145,7 +147,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <section class="politica">
       <div class="container"><div class="politica-texto">
-        <p class="politica-atualizado">Última atualização: 15 de novembro de 2026</p>
+        <p class="politica-atualizado">Última atualização: 8 de dezembro de 2026</p>
         <nav class="politica-indice" aria-label="Nesta página">
           <a href="#quem-somos">Quem somos</a><a href="#dados">Dados que tratamos</a><a href="#finalidades">Para que usamos</a>
           <a href="#whatsapp">WhatsApp e IA</a><a href="#compartilhamento">Compartilhamento</a><a href="#direitos">Seus direitos</a><a href="#exclusao">Excluir meus dados</a>
@@ -161,13 +163,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <li><strong>WhatsApp:</strong> número de telefone, nome do perfil e o conteúdo das mensagens trocadas com a Grovan.</li>
           <li><strong>Contatos comerciais com empresas:</strong> dados públicos de estabelecimentos — nome, segmento, endereço, telefone, site, redes sociais e e-mail divulgados publicamente na internet ou em serviços de mapas.</li>
           <li><strong>Pagamentos:</strong> o pagamento é feito na plataforma da InfinitePay. Não recebemos nem guardamos dados de cartão; recebemos apenas a confirmação do pagamento.</li>
-          <li><strong>Navegação no site:</strong> guardamos no seu próprio navegador apenas a preferência de tema (claro ou escuro). Não usamos cookies de publicidade.</li>
+          <li><strong>Formulários do site:</strong> quando você pede o check-up, o teste do Raio-X Fiscal, o e-book, a planilha grátis ou entra no programa de indicação, guardamos o nome, o WhatsApp e, se você informar, o e-mail e o nome do negócio, junto com o que foi pedido.</li>
+          <li><strong>Navegação no site:</strong> usamos o Google Tag Manager e as tags do Google Ads, que colocam cookies do Google no seu navegador para medir as visitas que chegam pelos nossos anúncios e as ações feitas no site (como clicar no WhatsApp ou enviar um formulário). Essas informações chegam para nós de forma agregada, sem o seu nome. O site também guarda no seu navegador a preferência de tema (claro ou escuro).</li>
         </ul>
 
         <h2 id="finalidades">3. Para que usamos e com qual base legal</h2>
         <ul>
           <li>Responder pedidos, montar orçamentos, prestar os serviços contratados e cobrar por eles — <em>execução de contrato e procedimentos preliminares</em> (art. 7º, V, da LGPD).</li>
           <li>Apresentar os serviços da Grovan a empresas cujos contatos são públicos, com mensagens limitadas e opção de sair a qualquer momento — <em>legítimo interesse</em> (art. 7º, IX).</li>
+          <li>Medir o resultado dos nossos anúncios e melhorar o site — <em>legítimo interesse</em> (art. 7º, IX). Você pode se opor bloqueando cookies de terceiros no navegador ou desativando a personalização de anúncios em <strong>myadcenter.google.com</strong>.</li>
           <li>Cumprir obrigações legais e fiscais — <em>obrigação legal</em> (art. 7º, II).</li>
           <li>Melhorar o atendimento e evitar envios indesejados, mantendo uma lista de quem pediu para não ser contatado.</li>
         </ul>
@@ -182,6 +186,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <li><strong>Meta (WhatsApp Business Platform)</strong> — envio e recebimento de mensagens;</li>
           <li><strong>Supabase</strong> — hospedagem do banco de dados e do sistema;</li>
           <li><strong>Google (Gemini)</strong> — inteligência artificial que ajuda a responder e a analisar dados públicos de empresas;</li>
+          <li><strong>Google (Tag Manager e Google Ads)</strong> — medição das visitas e das conversões vindas dos anúncios;</li>
           <li><strong>InfinitePay</strong> — pagamentos;</li>
           <li><strong>Resend</strong> — envio de e-mails;</li>
           <li><strong>TomTom e BrasilAPI</strong> — consulta de dados públicos de estabelecimentos e de CNPJ.</li>

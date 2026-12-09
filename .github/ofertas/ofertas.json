@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-08 19:25",
+ "geradoEm": "2026-12-09 04:42",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -63,8 +63,8 @@
    "precoAtual": 20.49,
    "conferencia": {
     "status": "subiu",
-    "preco": 33.8,
-    "precoAntigo": null,
+    "preco": 32.29,
+    "precoAntigo": 56.99,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
     "revisar": true
    },
@@ -74,42 +74,15 @@
    "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
    "link": "https://s.shopee.com.br/80EWj2fWSp",
    "loja": "Shopee",
-   "precoAtual": 79.98,
+   "precoAtual": 69.98,
    "conferencia": {
-    "status": "baixou",
-    "preco": 69.98,
-    "precoAntigo": 124.96,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
-    "aplicado": true,
-    "precoAnterior": 79.98
+    "status": "igual",
+    "preco": 69.98
    },
-   "alternativas": [
-    {
-     "loja": "Shopee",
-     "shopee": "640104920.46868561309",
-     "nome": "Kit 100 Bolas Natal Com Estrela Brinde Ponteira Flor Enfeite  Decoração Árvore Mista OU KIT Com 50 Bolinhas",
-     "preco": 69.98,
-     "precoAntigo": 124.96,
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
-     "link": "https://s.shopee.com.br/8VB4YQCnqg",
-     "linkProduto": "https://shopee.com.br/product/640104920/46868561309",
-     "afiliado": true,
-     "vendedor": "Armarinhos Ellois",
-     "comissao": 11.0,
-     "vendas": 328,
-     "semelhanca": 100,
-     "economia": 10.0
-    }
-   ]
+   "alternativas": []
   }
  ],
  "avisos": [],
- "precosAtualizados": [
-  {
-   "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
-   "de": 79.98,
-   "para": 69.98
-  }
- ],
+ "precosAtualizados": [],
  "trocasAutomaticas": []
 }

@@ -264,10 +264,11 @@ async function abrirCatalogo(){
   renderCatalogo();$("#sheet").hidden=false;$("#fechar").focus();
 }
 function fecharCatalogo(){$("#sheet").hidden=true}
-function precoTxt(s){return s.a_combinar?`A combinar<small>${brl(s.valor_hora)}/hora</small>`:`${brl(s.valor)}<small>${s.cobranca==="Mensal"?"por mês":(s.cobranca==="Por lote"?"por lote":(s.cobranca==="Por vídeo"?"por vídeo":"valor fixo"))}</small>`}
+function precoTxt(s){if(s.sob_proposta)return `Sob proposta<small>valor montado com você</small>`;return s.a_combinar?`A combinar<small>${brl(s.valor_hora)}/hora</small>`:`${brl(s.valor)}<small>${s.cobranca==="Mensal"?"por mês":(s.cobranca==="Por lote"?"por lote":(s.cobranca==="Por vídeo"?"por vídeo":"valor fixo"))}</small>`}
 function metaTxt(s){
   if(s.categoria==="Kits prontos")return s.cobranca==="Mensal"?`<span>Por mês: <b>${esc(s.entrega||"")}</b></span>`:(s.a_combinar?`<span>Valor final: <b>definido após o diagnóstico</b></span>`:`<span>Pacote fechado</span>`);
   if(s.entrega)return `<span>Inclui: <b>${esc(s.entrega)}</b></span>`;
+  if(s.sob_proposta)return `<span>Valor: <b>montado com você na proposta</b></span><span>Prazo: <b>combinado na conversa</b></span>`;
   if(s.a_combinar)return `<span>Valor/hora: <b>${brl(s.valor_hora)}</b></span><span>Horas e valor final: <b>definidos na proposta</b></span>`;
   return `<span>Horas: <b>${Number(s.horas).toLocaleString("pt-BR")} h</b></span><span>Valor/hora: <b>${brl(s.valor_hora)}</b></span><span>Cobrança: <b>${esc(s.cobranca)}</b></span>`;
 }
@@ -289,8 +290,8 @@ function renderSum(){
 
 // ---------- 3) orçamento estimado
 function quoteHTML(o,titulo){
-  const rows=o.itens.map(s=>{const sub=s.categoria==="Kits prontos"?(s.cobranca==="Mensal"?`Mensal · ${esc(s.entrega||"")}`:(s.a_combinar?"Valor final após o diagnóstico":"Pacote fechado")):s.a_combinar?`${brl(s.valor_hora)}/hora · valor final na proposta`:(s.entrega?`Mensal · ${esc(s.entrega)}`:`${Number(s.horas).toLocaleString("pt-BR")} h · ${esc(s.cobranca)}`);
-    return `<div class="row"><span>${esc(s.nome)}<small>${sub}</small></span><span class="v">${s.a_combinar?"A combinar":brl(s.valor)+(s.cobranca==="Mensal"?"/mês":"")}</span></div>`}).join("");
+  const rows=o.itens.map(s=>{const sub=s.categoria==="Kits prontos"?(s.cobranca==="Mensal"?`Mensal · ${esc(s.entrega||"")}`:(s.a_combinar?"Valor final após o diagnóstico":"Pacote fechado")):s.sob_proposta?"Valor montado com você na proposta":s.a_combinar?`${brl(s.valor_hora)}/hora · valor final na proposta`:(s.entrega?`Mensal · ${esc(s.entrega)}`:`${Number(s.horas).toLocaleString("pt-BR")} h · ${esc(s.cobranca)}`);
+    return `<div class="row"><span>${esc(s.nome)}<small>${sub}</small></span><span class="v">${s.sob_proposta?"Sob proposta":s.a_combinar?"A combinar":brl(s.valor)+(s.cobranca==="Mensal"?"/mês":"")}</span></div>`}).join("");
   return `<p>${titulo}</p><div class="quote">${rows}
     ${o.unico?`<div class="row tot"><span>Total dos projetos</span><span class="v">${brl(o.unico)}</span></div>`:""}
     ${o.mensal?`<div class="row tot"><span>Mensalidade</span><span class="v">${brl(o.mensal)}/mês</span></div>`:""}

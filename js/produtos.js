@@ -93,8 +93,8 @@ const produtos = [
     categoria: "Artigos de Festa",
     link: "https://s.shopee.com.br/80EWj2fWSp",
     imagem: "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
-    preco: 69.97,
-    precoAntigo: 124.95,
+    preco: 69.98,
+    precoAntigo: 124.96,
     destaque: false,
     shopee: "640104920.46868561309"
   },

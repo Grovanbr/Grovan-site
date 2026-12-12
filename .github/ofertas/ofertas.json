@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-09 22:31",
+ "geradoEm": "2026-12-12 01:13",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -10,7 +10,24 @@
     "status": "igual",
     "preco": 129.9
    },
-   "alternativas": []
+   "alternativas": [
+    {
+     "loja": "Shopee",
+     "shopee": "1921359156.58273023052",
+     "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
+     "preco": 123.4,
+     "precoAntigo": 129.89,
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mvhuiit9cutc03",
+     "link": "https://s.shopee.com.br/60TqYyankv",
+     "linkProduto": "https://shopee.com.br/product/1921359156/58273023052",
+     "afiliado": true,
+     "vendedor": "BRUDORA...",
+     "comissao": 3.0,
+     "vendas": 17,
+     "semelhanca": 100,
+     "economia": 6.5
+    }
+   ]
   },
   {
    "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
@@ -63,8 +80,8 @@
    "precoAtual": 20.49,
    "conferencia": {
     "status": "subiu",
-    "preco": 32.29,
-    "precoAntigo": 34.99,
+    "preco": 33.59,
+    "precoAntigo": null,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
     "revisar": true
    },
@@ -74,15 +91,25 @@
    "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
    "link": "https://s.shopee.com.br/80EWj2fWSp",
    "loja": "Shopee",
-   "precoAtual": 69.98,
+   "precoAtual": 69.97,
    "conferencia": {
-    "status": "igual",
-    "preco": 69.98
+    "status": "subiu",
+    "preco": 69.98,
+    "precoAntigo": 124.96,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
+    "aplicado": true,
+    "precoAnterior": 69.97
    },
    "alternativas": []
   }
  ],
  "avisos": [],
- "precosAtualizados": [],
+ "precosAtualizados": [
+  {
+   "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
+   "de": 69.97,
+   "para": 69.98
+  }
+ ],
  "trocasAutomaticas": []
 }

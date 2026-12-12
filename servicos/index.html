@@ -86,6 +86,8 @@ document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&
     .sv-faq-item{border:1px solid rgba(15,61,46,.15);border-radius:16px;padding:16px 20px;margin-bottom:10px;background:rgba(255,255,255,.6)}
     .sv-faq-item summary{cursor:pointer;font-weight:600;color:#0F3D2E}
     .sv-faq-item p{margin:10px 0 0;line-height:1.6;opacity:.85}
+    .sv-prazo{margin:2px 0 0;font-size:13.5px;font-weight:600;color:#4E7A1C}
+    [data-tema="escuro"] .sv-prazo{color:#B8E35A}
     .sv-nota{font-size:13.5px;opacity:.7;margin-top:18px}
     [data-tema="escuro"] .sv-card,[data-tema="escuro"] .sv-avulsos,[data-tema="escuro"] .sv-faq-item,[data-tema="escuro"] .sv-atalhos a{background:rgba(255,255,255,.04);border-color:rgba(246,245,240,.14)}
     [data-tema="escuro"] .sv-card-destaque{border-color:#B8E35A}
@@ -170,6 +172,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
 
+    <section class="secao-compacta" style="padding-top:0">
+      <div class="container">
+        <a href="../time/" class="sv-card sv-card-destaque" style="text-decoration:none;color:inherit;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px">
+          <span class="sv-tag">Novo</span>
+          <span><h3 style="margin:0 0 4px">Time Grovan: contrate a função, não o funcionário</h3><span class="sv-inclui">Faturista, financeiro, suporte de TI, Bling e atendimento por semana ou por mês, sem contratar funcionário. Pacotes para quem ainda não tem esses setores.</span></span>
+          <span class="sv-botao">Conhecer o Time Grovan →</span>
+        </a>
+      </div>
+    </section>
+
     <!-- ===== Como funciona + garantias ===== -->
     <section class="secao-compacta">
       <div class="container">
@@ -199,21 +211,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <h3>Loja que vende no Bling</h3>
             <p class="sv-inclui">Loja virtual configurada, checkout com Pix, cartão e boleto, pedidos e notas lançados sozinhos no Bling</p>
             <p class="sv-preco"><span class="sv-sob">Sob orçamento</span></p>
+            <p class="sv-prazo">Pronto em 15 a 30 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Pacote%20Loja%20que%20vende%20no%20Bling" target="_blank" rel="noopener">Quero este pacote</a>
           </article>
           <article class="sv-card">
             <h3>Comércio com estoque</h3>
             <p class="sv-inclui">Entrada automática de notas, conferência de impostos, cadastro de produtos e planilha de estoque e precificação</p>
             <p class="sv-preco"><span class="sv-sob">Sob orçamento</span></p>
+            <p class="sv-prazo">Pronto em 10 a 20 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Pacote%20Com%C3%A9rcio%20com%20estoque" target="_blank" rel="noopener">Quero este pacote</a>
           </article>
           <article class="sv-card">
             <h3>Prestador de serviço</h3>
             <p class="sv-inclui">Emissor de NFS-e, contas a receber organizadas, site simples e artes para redes sociais</p>
             <p class="sv-preco"><span class="sv-sob">Sob orçamento</span></p>
+            <p class="sv-prazo">Pronto em 7 a 15 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Pacote%20Prestador%20de%20servi%C3%A7o" target="_blank" rel="noopener">Quero este pacote</a>
           </article>
         </div>
+        <p class="sv-nota">*Prazo estimado, só uma previsão. O prazo real e o valor são combinados com você depois de entender o seu negócio, e o pacote pode ser ajustado ao seu orçamento.</p>
       </div>
     </section>
 
@@ -245,7 +261,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <h3>Kit Loja Iniciante</h3>
             <p class="sv-inclui"><b>Para quem:</b> quem já vende pelo Instagram ou WhatsApp e perde vendas fora do horário.</p>
             <ul class="kit-lista"><li>Layout da loja virtual</li><li>Até 50 produtos cadastrados e organizados</li><li>Pix e cartão</li><li>Frete pelos Correios ou entrega própria</li></ul>
-            <p class="sv-preco"><small>a partir de</small> R$&nbsp;1.900<small> + R$&nbsp;260/mês</small></p>
+            <p class="sv-preco sv-sob">Sob proposta</p>
             <p class="kit-prazo">Pronto em 10 a 15 dias úteis</p>
             <a class="sv-botao" href="../atendimento/?kit=loja">Pedir este kit</a>
             <a class="kit-ver" id="kit-ver-loja" href="../modelos/loja/">Ver modelos prontos →</a>
@@ -272,52 +288,61 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <article class="sv-card sv-card-destaque">
             <span class="sv-tag">Mais pedido</span><h3>Suporte técnico e help desk remoto</h3>
             <p class="sv-inclui">Até 10 atendimentos por mês em horário comercial: computadores, impressoras e sistemas</p>
-            <p class="sv-preco"><small>a partir de</small> R$&nbsp;600<small>/mês</small></p>
+            <p class="sv-preco sv-sob">Sob proposta</p>
+            <p class="sv-prazo">Começa em até 3 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Suporte%20t%C3%A9cnico%20e%20help%20desk%20remoto" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card sv-card-destaque">
             <span class="sv-tag">Mais pedido</span><h3>Contas a pagar e receber</h3>
             <p class="sv-inclui">Até 150 lançamentos, baixas e conciliação de 1 conta bancária</p>
-            <p class="sv-preco"><small>a partir de</small> R$&nbsp;600<small>/mês</small></p>
+            <p class="sv-preco sv-sob">Sob proposta</p>
+            <p class="sv-prazo">Começa em até 5 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Contas%20a%20pagar%20e%20receber" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card sv-card-destaque">
             <span class="sv-tag">Mais pedido</span><h3>Faturamento e emissão de notas</h3>
             <p class="sv-inclui">Até 100 notas emitidas (NF-e e NFS-e) e conferência dos pedidos</p>
-            <p class="sv-preco"><small>a partir de</small> R$&nbsp;500<small>/mês</small></p>
+            <p class="sv-preco sv-sob">Sob proposta</p>
+            <p class="sv-prazo">Começa em até 5 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Faturamento%20e%20emiss%C3%A3o%20de%20notas" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card sv-card-destaque">
             <span class="sv-tag">Mais pedido</span><h3>Pacote fiscal mensal completo</h3>
             <p class="sv-inclui">Lançamentos, conferência, apurações, SPEDs e guias do mês, até 100 notas</p>
-            <p class="sv-preco"><small>a partir de</small> R$&nbsp;1.300<small>/mês</small></p>
+            <p class="sv-preco sv-sob">Sob proposta</p>
+            <p class="sv-prazo">Começa em até 7 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Pacote%20fiscal%20mensal%20completo" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card sv-card-destaque">
             <span class="sv-tag">Mais pedido</span><h3>Pacote mensal de vídeos curtos</h3>
             <p class="sv-inclui">4 vídeos de até 60 s por mês, com cortes, legendas, trilha e capa</p>
-            <p class="sv-preco"><small>a partir de</small> R$&nbsp;550<small>/mês</small></p>
+            <p class="sv-preco sv-sob">Sob proposta</p>
+            <p class="sv-prazo">Primeiros vídeos em até 7 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Pacote%20mensal%20de%20v%C3%ADdeos%20curtos" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
             <h3>Gestão de redes sociais</h3>
             <p class="sv-inclui">Até 12 posts e 8 stories por mês, planejamento e publicação</p>
-            <p class="sv-preco"><small>a partir de</small> R$&nbsp;800<small>/mês</small></p>
+            <p class="sv-preco sv-sob">Sob proposta</p>
+            <p class="sv-prazo">Começa em até 7 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Gest%C3%A3o%20de%20redes%20sociais" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
             <h3>Fotos e vídeos para redes</h3>
             <p class="sv-inclui">4 vídeos curtos e 20 fotos tratadas por mês</p>
-            <p class="sv-preco"><small>a partir de</small> R$&nbsp;800<small>/mês</small></p>
+            <p class="sv-preco sv-sob">Sob proposta</p>
+            <p class="sv-prazo">Começa em até 7 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Fotos%20e%20v%C3%ADdeos%20para%20redes" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
             <h3>Atendimento ao cliente (SAC)</h3>
             <p class="sv-inclui">Seu WhatsApp, e-mail e marketplaces atendidos em horário comercial</p>
-            <p class="sv-preco"><small>a partir de</small> R$&nbsp;1.200<small>/mês</small></p>
+            <p class="sv-preco sv-sob">Sob proposta</p>
+            <p class="sv-prazo">Começa em até 5 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Atendimento%20ao%20cliente%20%28SAC%29" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
         </div>
+        <p class="sv-nota">*Prazo estimado, só uma previsão. O prazo real e o valor são combinados com você depois de entender o seu negócio, e o pacote pode ser ajustado ao seu orçamento.</p>
       </div>
     </section>
 
@@ -330,24 +355,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <h3>Integrações com o Bling</h3>
             <p class="sv-inclui">Notas de serviço, consulta de NF-e na SEFAZ e entrada automática de notas</p>
             <p class="sv-preco"><span class="sv-sob">Sob orçamento</span></p>
+            <p class="sv-prazo">Pronto em 5 a 15 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Integra%C3%A7%C3%B5es%20com%20o%20Bling" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
             <h3>Checkout com Pix, cartão e boleto</h3>
             <p class="sv-inclui">Pagamento PagBank, carnê de boletos, frete e pedido lançado no Bling</p>
             <p class="sv-preco"><span class="sv-sob">Sob orçamento</span></p>
+            <p class="sv-prazo">Pronto em 20 a 40 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Checkout%20com%20Pix%2C%20cart%C3%A3o%20e%20boleto" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
             <h3>Painéis e robôs fiscais</h3>
             <p class="sv-inclui">Apuração de impostos, ajuste de CFOP, PIS e COFINS, download de XML</p>
             <p class="sv-preco"><span class="sv-sob">Sob orçamento</span></p>
+            <p class="sv-prazo">Pronto em 10 a 20 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Pain%C3%A9is%20e%20rob%C3%B4s%20fiscais" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
             <h3>Enriquecimento de cadastro</h3>
             <p class="sv-inclui">Descrição, fotos, pesos e medidas buscados e enviados ao Bling em lotes</p>
             <p class="sv-preco"><span class="sv-sob">Sob orçamento</span></p>
+            <p class="sv-prazo">Pronto em 3 a 10 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Enriquecimento%20de%20cadastro" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
@@ -363,6 +392,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Manuten%C3%A7%C3%A3o%20de%20sistemas" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
         </div>
+        <p class="sv-nota">*Prazo estimado, só uma previsão. O prazo real e o valor são combinados com você depois de entender o seu negócio, e o pacote pode ser ajustado ao seu orçamento.</p>
       </div>
     </section>
 
@@ -392,7 +422,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <article class="sv-card">
             <h3>Apuração de impostos</h3>
             <p class="sv-inclui">ICMS, ICMS-ST, DIFAL, PIS, COFINS, IPI e DAS, conforme o regime</p>
-            <p class="sv-preco"><small>a partir de</small> R$&nbsp;500<small>/mês</small></p>
+            <p class="sv-preco sv-sob">Sob proposta</p>
+            <p class="sv-prazo">Começa em até 5 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Apura%C3%A7%C3%A3o%20de%20impostos" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
@@ -420,6 +451,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Cadastro%20tribut%C3%A1rio%20de%20produtos" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
         </div>
+        <p class="sv-nota">*Prazo estimado, só uma previsão. O prazo real e o valor são combinados com você depois de entender o seu negócio, e o pacote pode ser ajustado ao seu orçamento.</p>
       </div>
     </section>
 
@@ -432,33 +464,39 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <h3>Loja virtual Bling/Tray</h3>
             <p class="sv-inclui">Home, menu, página de produto, HTML/CSS customizado e configuração</p>
             <p class="sv-preco"><span class="sv-sob">Sob orçamento</span></p>
+            <p class="sv-prazo">Pronta em 15 a 30 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Loja%20virtual%20Bling%2FTray" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
             <h3>Loja Nuvemshop</h3>
             <p class="sv-inclui">Ajuste de tema, home e página de produto</p>
             <p class="sv-preco"><span class="sv-sob">Sob orçamento</span></p>
+            <p class="sv-prazo">Pronta em 10 a 20 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Loja%20Nuvemshop" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
             <h3>Landing page ou site institucional</h3>
             <p class="sv-inclui">Página responsiva com SEO básico e botão de WhatsApp</p>
             <p class="sv-preco"><span class="sv-sob">Sob orçamento</span></p>
+            <p class="sv-prazo">Pronto em 7 a 15 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Landing%20page%20ou%20site%20institucional" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
             <h3>Cadastro de produtos</h3>
             <p class="sv-inclui">Título, descrição, fotos, preço, peso e medidas, lote de 50</p>
             <p class="sv-preco"><span class="sv-sob">Sob orçamento</span></p>
+            <p class="sv-prazo">Pronto em 3 a 10 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Cadastro%20de%20produtos" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
             <h3>Planilha personalizada</h3>
             <p class="sv-inclui">Financeiro, estoque ou precificação, com fórmulas e painel de resumo</p>
             <p class="sv-preco"><span class="sv-sob">Sob orçamento</span></p>
+            <p class="sv-prazo">Pronta em 3 a 7 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Planilha%20personalizada" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
         </div>
+        <p class="sv-nota">*Prazo estimado, só uma previsão. O prazo real e o valor são combinados com você depois de entender o seu negócio, e o pacote pode ser ajustado ao seu orçamento.</p>
       </div>
     </section>
 
@@ -509,7 +547,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <article class="sv-card">
             <h3>Identidade visual</h3>
             <p class="sv-inclui">Logo, paleta de cores e aplicações básicas</p>
-            <p class="sv-preco"><small>a partir de</small> R$&nbsp;800<small>/projeto</small></p>
+            <p class="sv-preco sv-sob">Sob proposta</p>
+            <p class="sv-prazo">Pronta em 7 a 15 dias úteis*</p>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Identidade%20visual" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
           <article class="sv-card">
@@ -525,6 +564,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Grovan%20e%20quero%20saber%20mais%20sobre%3A%20Campanha%20de%20e-mail%20marketing" target="_blank" rel="noopener">Quero este serviço</a>
           </article>
         </div>
+        <p class="sv-nota">*Prazo estimado, só uma previsão. O prazo real e o valor são combinados com você depois de entender o seu negócio, e o pacote pode ser ajustado ao seu orçamento.</p>
       </div>
     </section>
 
@@ -556,34 +596,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </section>
 
-    <!-- ===== Calculadora de orçamento ===== -->
+    <!-- ===== Calculadora de prazo ===== -->
     <section id="orcamento" class="secao-compacta">
       <div class="container">
         <div class="sv-calc">
-          <h2 class="sv-titulo">Quanto fica mais ou menos?</h2>
-          <p class="sv-sub">Marque o que precisa e veja uma faixa de preço. O valor certo vem na proposta.</p>
+          <h2 class="sv-titulo">Quanto tempo leva mais ou menos?</h2>
+          <p class="sv-sub">Marque o que precisa e veja uma previsão de prazo. O valor a gente monta junto com você, de acordo com o seu negócio e o seu orçamento.</p>
           <form id="calc-orc" class="sv-calc-opcoes">
-            <label><input type="checkbox" data-min="1100" data-max="1400"> Site ou landing page</label>
-            <label><input type="checkbox" data-min="1400" data-max="2800"> Loja virtual (Bling, Tray ou Nuvemshop)</label>
-            <label><input type="checkbox" data-min="6000" data-max="7700"> Checkout Pix, cartão e boleto integrado ao Bling</label>
-            <label><input type="checkbox" data-min="1800" data-max="3600"> Automação de notas (XML, entrada, impostos)</label>
-            <label><input type="checkbox" data-min="2100" data-max="5400"> Emissor ou integração de NFS-e</label>
-            <label><input type="checkbox" data-min="550" data-max="700"> Planilha personalizada</label>
-            <label><input type="checkbox" data-min="800" data-max="900"> Identidade visual (logo)</label>
-            <label><input type="checkbox" data-min="700" data-max="900"> Automação pequena sob medida</label>
+            <label><input type="checkbox" data-min="7" data-max="15"> Site ou landing page</label>
+            <label><input type="checkbox" data-min="10" data-max="30"> Loja virtual (Bling, Tray ou Nuvemshop)</label>
+            <label><input type="checkbox" data-min="20" data-max="40"> Checkout Pix, cartão e boleto integrado ao Bling</label>
+            <label><input type="checkbox" data-min="10" data-max="20"> Automação de notas (XML, entrada, impostos)</label>
+            <label><input type="checkbox" data-min="15" data-max="30"> Emissor ou integração de NFS-e</label>
+            <label><input type="checkbox" data-min="3" data-max="7"> Planilha personalizada</label>
+            <label><input type="checkbox" data-min="7" data-max="15"> Identidade visual (logo)</label>
+            <label><input type="checkbox" data-min="3" data-max="10"> Automação pequena sob medida</label>
           </form>
-          <p class="sv-calc-total">Estimativa: <strong id="calc-total">marque um item</strong></p>
-          <a id="calc-zap" class="sv-cta" href="https://wa.me/5511945426510" target="_blank" rel="noopener">Quero este orçamento</a>
+          <p class="sv-calc-total">Prazo estimado: <strong id="calc-total">marque um item</strong></p>
+          <p class="sv-nota" style="margin-top:6px">É só uma previsão. O prazo real e o valor são combinados depois de entender o seu negócio.</p>
+          <a id="calc-zap" class="sv-cta" href="https://wa.me/5511945426510" target="_blank" rel="noopener">Pedir proposta</a>
         </div>
       </div>
     </section>
     <script>
     (function(){
       var f=document.getElementById('calc-orc'),t=document.getElementById('calc-total'),z=document.getElementById('calc-zap');
-      function brl(n){return n.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});}
-      function upd(){var mn=0,mx=0,it=[];f.querySelectorAll('input:checked').forEach(function(c){mn+=+c.dataset.min;mx+=+c.dataset.max;it.push(c.parentNode.textContent.trim());});
-        t.textContent=it.length?brl(mn)+' a '+brl(mx):'marque um item';
-        z.href='https://wa.me/5511945426510?text='+encodeURIComponent('Olá! Vim pelo site da Grovan e quero orçamento de: '+(it.join(', ')||'serviços')+(it.length?' (estimativa '+t.textContent+')':''));}
+      function upd(){var mn=0,mx=0,it=[];f.querySelectorAll('input:checked').forEach(function(c){mn=Math.max(mn,+c.dataset.min);mx+=+c.dataset.max;it.push(c.parentNode.textContent.trim());});
+        t.textContent=it.length?(mn+' a '+mx+' dias úteis'):'marque um item';
+        z.href='https://wa.me/5511945426510?text='+encodeURIComponent('Olá! Vim pelo site da Grovan e quero uma proposta para: '+(it.join(', ')||'serviços')+'. Podemos conversar sobre valores?');}
       f.addEventListener('change',upd);upd();
     })();
     </script>
@@ -591,7 +631,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <section id="duvidas" class="secao-compacta">
       <div class="container">
         <h2 class="sv-titulo">Dúvidas frequentes</h2>
-          <details class="sv-faq-item"><summary>Por que os preços são &quot;a partir de&quot;?</summary><p>O valor final depende do porte da sua empresa. MEI paga o valor mostrado aqui; micro, pequena e média empresa têm tabela própria, que você vê no orçamento online antes de aprovar.</p></details>
+          <details class="sv-faq-item"><summary>Por que alguns serviços não mostram preço?</summary><p>Porque cada negócio é diferente e preferimos montar o valor junto com você: dá para ajustar o que entra no pacote, o prazo e a forma de pagamento para caber no seu orçamento. Os serviços menores já mostram o preço "a partir de", que vale para MEI.</p></details>
           <details class="sv-faq-item"><summary>Como funciona o pagamento?</summary><p>Por Pix ou cartão. Serviços até R$ 500 são pagos antes do início. Projetos maiores: metade na entrada e metade na entrega. Planos mensais são pagos no início de cada mês.</p></details>
           <details class="sv-faq-item"><summary>Vocês atendem fora de São Paulo?</summary><p>Sim. Todo o atendimento é feito a distância, para todo o Brasil, por acesso remoto, WhatsApp e videochamada.</p></details>
           <details class="sv-faq-item"><summary>Vocês substituem o meu contador?</summary><p>Não. A Grovan cuida da rotina operacional (notas, lançamentos, conferências, sistema) e trabalha junto com o seu contador, que continua responsável pela contabilidade.</p></details>

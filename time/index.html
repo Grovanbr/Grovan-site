@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PMVZFKLL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
+<script>/* Eventos de conversão para o GTM: clique no WhatsApp e no botão de compra */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';var ev=/wa\.me|api\.whatsapp\.com/.test(h)?'grovan_whatsapp':/payhip\.com/.test(h)?'grovan_compra':null;if(ev){(window.dataLayer=window.dataLayer||[]).push({event:ev,link:h,pagina:location.pathname});if(ev==='grovan_whatsapp'&&typeof gtag==='function'){gtag('event','conversion',{send_to:'AW-18571419958/01YzCPflzscdELbCxZdF'});}}},true);</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time Grovan: seu time remoto de fiscal, financeiro e TI por semana ou por mês | Grovan</title>
+  <meta name="description" content="Contrate a função que sua empresa precisa, por semana ou por mês: faturista, financeiro, suporte de TI, Bling, atendimento e mais. Sem contratar funcionário, preço fechado e atendimento próximo.">
+  <meta name="author" content="Cristian Araujo | Grovan">
+  <link rel="canonical" href="https://grovan.com.br/time/">
+  <meta property="og:site_name" content="Grovan">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://grovan.com.br/img/og/time.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Time Grovan: seu time remoto de fiscal, financeiro e TI por semana ou por mês | Grovan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Time Grovan: seu time remoto de fiscal, financeiro e TI por semana ou por mês | Grovan">
+  <meta property="og:description" content="Contrate a função que sua empresa precisa, por semana ou por mês: faturista, financeiro, suporte de TI, Bling, atendimento e mais. Sem contratar funcionário, preço fechado e atendimento próximo.">
+  <meta property="og:url" content="https://grovan.com.br/time/">
+  <meta property="og:type" content="website">
+  <script>
+    try {
+      var tema = localStorage.getItem("grovan-tema");
+      if (!tema) tema = matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro";
+      document.documentElement.dataset.tema = tema;
+    } catch (e) {}
+  </script>
+  <link rel="icon" href="../img/grovan-perfil-icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/inicio.css">
+  <link rel="stylesheet" href="../calculadoras/calc.css">
+  <style>
+    /* Estilos só desta página (serviços e preços) */
+    .sv-banner{position:relative;overflow:hidden;isolation:isolate;background:#0F3D2E;color:#F6F5F0;border-radius:24px;padding:34px 36px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;margin-bottom:8px}
+    .sv-banner::before{content:"";position:absolute;z-index:-1;width:420px;height:420px;border-radius:50%;right:-120px;top:-170px;background:radial-gradient(circle,rgba(184,227,90,.28),rgba(184,227,90,0) 70%)}
+    .sv-banner h2{font-family:Sora,sans-serif;font-size:clamp(22px,2.8vw,30px);line-height:1.15;margin:0 0 8px;color:#F6F5F0;text-wrap:balance}
+    .sv-banner p{margin:0;color:#CFE0D6;max-width:560px;line-height:1.6}
+    .sv-banner-acoes{display:flex;flex-wrap:wrap;gap:10px}
+    .sv-cta{display:inline-flex;align-items:center;gap:8px;background:#B8E35A;color:#1F3A0E;font-weight:700;padding:13px 20px;border-radius:999px;text-decoration:none}
+    .sv-cta-sec{background:transparent;color:#F6F5F0;border:1.5px solid rgba(246,245,240,.45)}
+    .sv-cta:hover{filter:brightness(1.06)}
+    .sv-atalhos{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+    .sv-atalhos a{padding:8px 14px;border-radius:999px;border:1px solid rgba(15,61,46,.2);text-decoration:none;color:#0F3D2E;font-weight:600;font-size:14px;background:rgba(255,255,255,.6)}
+    .sv-atalhos a:hover{border-color:#0F3D2E}
+    .sv-titulo{font-family:Sora,sans-serif;font-size:clamp(22px,2.6vw,28px);margin:8px 0 6px;color:inherit}
+    .sv-sub{margin:0 0 20px;opacity:.8;max-width:720px;line-height:1.6}
+    .sv-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+    .sv-card{position:relative;border:1px solid rgba(15,61,46,.15);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px;background:rgba(255,255,255,.6);transition:transform .2s,box-shadow .2s,border-color .2s}
+    .sv-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -18px rgba(15,61,46,.45);border-color:rgba(15,61,46,.35)}
+    .sv-card-destaque{border:2px solid #B8E35A}
+    .sv-tag{position:absolute;top:-11px;left:18px;background:#B8E35A;color:#1F3A0E;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;letter-spacing:.03em}
+    .sv-card h3{font-family:Sora,sans-serif;font-size:17px;margin:0;color:#0F3D2E;line-height:1.3}
+    .sv-inclui{margin:0;font-size:14.5px;line-height:1.55;opacity:.85}
+    .sv-preco{margin:auto 0 0;padding-top:8px;font-family:Sora,sans-serif;font-size:24px;font-weight:700;color:#0F3D2E}
+    .sv-preco small{font-family:Inter,sans-serif;font-size:13px;font-weight:500;opacity:.75;margin:0 3px}
+    .sv-preco{white-space:nowrap;line-height:1.2}
+    .sv-preco small:first-child{display:block;margin:0 0 4px;white-space:normal}
+    .sv-preco small:last-child:not(:first-child){margin-left:4px}
+    .sv-sob{display:block;padding-top:17px}
+    .sv-preco-grande{font-size:32px;margin:6px 0 16px}
+    .sv-sob{font-size:18px}
+    .sv-botao{display:inline-flex;justify-content:center;align-items:center;gap:6px;margin-top:6px;padding:10px 14px;border-radius:12px;background:#0F3D2E;color:#F6F5F0;font-weight:600;text-decoration:none;font-size:14.5px}
+    .sv-botao:hover{filter:brightness(1.15)}
+    .sv-avulsos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;align-items:start;border:1px solid rgba(15,61,46,.15);border-radius:24px;padding:28px;background:rgba(255,255,255,.6)}
+    .sv-avulsos .sv-botao{display:inline-flex}
+    .sv-lista{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}
+    .sv-lista li{position:relative;padding-left:24px;line-height:1.5;font-size:14.5px}
+    .sv-lista li::before{content:"✓";position:absolute;left:0;color:#5E8F1E;font-weight:700}
+    .sv-faq-item{border:1px solid rgba(15,61,46,.15);border-radius:16px;padding:16px 20px;margin-bottom:10px;background:rgba(255,255,255,.6)}
+    .sv-faq-item summary{cursor:pointer;font-weight:600;color:#0F3D2E}
+    .sv-faq-item p{margin:10px 0 0;line-height:1.6;opacity:.85}
+    .sv-nota{font-size:13.5px;opacity:.7;margin-top:18px}
+    [data-tema="escuro"] .sv-card,[data-tema="escuro"] .sv-avulsos,[data-tema="escuro"] .sv-faq-item,[data-tema="escuro"] .sv-atalhos a{background:rgba(255,255,255,.04);border-color:rgba(246,245,240,.14)}
+    [data-tema="escuro"] .sv-card-destaque{border-color:#B8E35A}
+    [data-tema="escuro"] .sv-card h3,[data-tema="escuro"] .sv-preco,[data-tema="escuro"] .sv-faq-item summary,[data-tema="escuro"] .sv-atalhos a{color:#B8E35A}
+    [data-tema="escuro"] .sv-botao{background:#B8E35A;color:#1F3A0E}
+    [data-tema="escuro"] .sv-lista li::before{color:#B8E35A}
+    @media (max-width:820px){.sv-avulsos{grid-template-columns:1fr}.sv-banner{padding:26px}}
+    @media (max-width:520px){.sv-lista{grid-template-columns:1fr}}
+    @media (prefers-reduced-motion:reduce){.sv-card{transition:none}}
+  
+    /* Time Grovan */
+    .tg-hero-acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+    .tg-sec{border:1.5px solid var(--verde-texto);color:var(--verde-texto)}
+    .tg-selos{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:.95rem;opacity:.85}
+    .tg-depto-titulo{font-family:Sora,sans-serif;font-size:21px;margin:0 0 4px;color:var(--verde-texto)}
+    .tg-depto{padding-top:18px;padding-bottom:18px}
+    .tg-porque{margin:2px 0 0;font-size:14px;line-height:1.55;padding:10px 12px;border-radius:12px;background:rgba(184,227,90,.18)}
+    .tg-precos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto;padding-top:10px}
+    .tg-precos div{border:1px solid rgba(15,61,46,.15);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+    .tg-precos span{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;opacity:.7}
+    .tg-precos strong{font-family:Sora,sans-serif;font-size:21px;color:#0F3D2E}
+    .tg-precos small{font-size:12.5px;opacity:.75;line-height:1.35}
+    .tg-tabela{width:100%;border-collapse:separate;border-spacing:0;border:1px solid rgba(15,61,46,.15);border-radius:18px;overflow:hidden;background:rgba(255,255,255,.6)}
+    .tg-tabela th,.tg-tabela td{padding:13px 16px;text-align:left;vertical-align:top;line-height:1.5;font-size:15px;border-bottom:1px solid rgba(15,61,46,.1)}
+    .tg-tabela tr:last-child td{border-bottom:0}
+    .tg-tabela th{font-family:Sora,sans-serif;font-size:15px;background:rgba(15,61,46,.06)}
+    .tg-tabela th.tg-nos,.tg-tabela td.tg-nos{background:rgba(184,227,90,.16)}
+    .tg-tabela td.tg-nos{font-weight:600}
+    .tg-passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:passo}
+    .tg-passo{border:1px solid rgba(15,61,46,.15);border-radius:18px;padding:18px;background:rgba(255,255,255,.6)}
+    .tg-passo b{display:block;font-family:Sora,sans-serif;color:#0F3D2E;margin-bottom:6px}
+    .tg-passo b::before{counter-increment:passo;content:counter(passo) ". "}
+    .tg-passo p{margin:0;font-size:14.5px;line-height:1.55;opacity:.85}
+    .tg-rolagem{overflow-x:auto}
+    .tg-periodo{margin:auto 0 0;padding-top:10px;font-size:13.5px;font-weight:600;color:var(--broto-escuro)}
+    [data-tema="escuro"] .tg-periodo{color:#B8E35A}
+    [data-tema="escuro"] .tg-precos strong,[data-tema="escuro"] .tg-passo b{color:#B8E35A}
+    [data-tema="escuro"] .tg-precos div,[data-tema="escuro"] .tg-tabela,[data-tema="escuro"] .tg-passo{background:rgba(255,255,255,.04);border-color:rgba(246,245,240,.14)}
+    [data-tema="escuro"] .tg-tabela th{background:rgba(255,255,255,.06)}
+    [data-tema="escuro"] .tg-tabela td{border-color:rgba(246,245,240,.1)}
+    @media (max-width:520px){.tg-precos{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PMVZFKLL"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+  <!-- ===== Cabeçalho (igual em todas as páginas) ===== -->
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a href="../">
+        <img src="../img/grovan-logo.png" alt="Grovan" class="logo logo-tema-claro">
+        <img src="../img/grovan-logo-claro.png" alt="Grovan" class="logo logo-tema-escuro">
+      </a>
+      <div class="cabecalho-direita">
+        <nav class="menu" aria-label="Menu principal">
+          <a href="../">Início</a>
+          <a href="../servicos/">Serviços</a>
+        <a href="../portfolio/">Portfólio</a>
+          <a href="../calculadoras/">Ferramentas grátis</a>
+          <a href="../sobre/">Sobre</a>
+          <a href="../contato/">Contato</a>
+        </nav>
+        <button type="button" class="botao-tema" aria-label="Mudar para o tema escuro" aria-pressed="false">
+          <svg class="icone-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <svg class="icone-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagina-topo">
+      <div class="container">
+        <span class="etiqueta">Time Grovan</span>
+        <h1>Seu time remoto, na semana ou no mês em que você precisar</h1>
+        <p class="inicio-texto">Fiscal, financeiro, TI, Bling, atendimento e mais. Você escolhe a função, a gente cobre, com preço fechado, sem contratar funcionário e com alguém que conhece o seu negócio.</p>
+        <div class="tg-hero-acoes"><a class="i-btn i-btn-lima" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20montar%20meu%20time.%20Minha%20empresa%20precisa%20de%3A" target="_blank" rel="noopener">Montar meu time →</a><a class="i-btn tg-sec" href="#funcoes">Ver funções e preços</a></div>
+        <div class="tg-selos"><span>✓ Por semana ou por mês</span><span>✓ Sem fidelidade</span><span>✓ Uma pessoa de referência para sua empresa</span><span>✓ Remoto em todo o Brasil, presencial na cidade de São Paulo</span></div>
+      </div>
+    </section>
+
+    <section class="secao-compacta">
+      <div class="container">
+        <h2 class="sv-titulo">Como funciona</h2>
+        <p class="sv-sub">Simples como chamar alguém de confiança para ajudar, só que organizado.</p>
+        <div class="tg-passos">
+          <div class="tg-passo"><b>Conversa de 15 minutos</b><p>Você conta o que está pesando no dia a dia. Sem precisar saber o nome técnico.</p></div>
+          <div class="tg-passo"><b>Escolhe a função e o período</b><p>Por exemplo: faturista por 2 semanas, ou financeiro todo mês. Valor fechado antes de começar.</p></div>
+          <div class="tg-passo"><b>O time chega</b><p>Criamos um grupo no WhatsApp com o nome da sua empresa, a ficha do seu negócio e os acessos, cada um com login próprio.</p></div>
+          <div class="tg-passo"><b>Dia a dia junto</b><p>Bom dia com o que vamos fazer, retorno no fim do dia e um resumo toda sexta: o que foi feito, o que vem e o que precisa de você.</p></div>
+          <div class="tg-passo"><b>Renova, pausa ou troca</b><p>No fim do período você decide, sem burocracia e sem multa.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao-compacta" id="pacotes">
+      <div class="container">
+        <h2 class="sv-titulo">Sua empresa ainda não tem esses setores? Comece por um pacote</h2>
+        <p class="sv-sub">A maioria dos pequenos negócios não tem faturista, financeiro ou alguém de TI: o dono faz tudo, quando sobra tempo. Os pacotes juntam o básico que todo negócio precisa, por um valor mensal que cabe no bolso.</p>
+        <div class="sv-grade">
+          <article class="sv-card sv-card-destaque">
+            <span class="sv-tag">Mais indicado para começar</span><h3>Pacote Essencial</h3>
+            <p class="sv-inclui"><b>Para quem:</b> Para MEI e pequeno comércio que ainda não tem ninguém no escritório.</p>
+            <ul class="kit-lista"><li>Faturista: até 60 notas por mês</li><li>Assistente financeiro: até 80 lançamentos</li><li>Suporte de TI: até 5 atendimentos</li><li>Resumo toda sexta e grupo no WhatsApp</li></ul>
+            <p class="tg-porque"><b>Por que vale a pena:</b> Por menos do que custa um funcionário, você ganha três áreas funcionando: nota, caixa e computador. É o básico que todo negócio precisa e quase nenhum pequeno tem.</p>
+            <p class="tg-periodo">Mensal · valor que cabe no seu negócio, combinado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20do%20pacote%20Essencial." target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+          <article class="sv-card">
+            <h3>Pacote Loja online</h3>
+            <p class="sv-inclui"><b>Para quem:</b> Para quem vende pela internet e não dá conta de nota, sistema e cliente.</p>
+            <ul class="kit-lista"><li>Faturista: até 100 notas por mês</li><li>Sistemas e Bling: produtos, pedidos e estoque</li><li>Atendente de WhatsApp e marketplaces</li><li>Resumo toda sexta e grupo no WhatsApp</li></ul>
+            <p class="tg-porque"><b>Por que vale a pena:</b> Cada pedido sai com nota, estoque certo e cliente respondido. Você para de perder venda por demora e de levar bronca do marketplace.</p>
+            <p class="tg-periodo">Mensal · valor que cabe no seu negócio, combinado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20do%20pacote%20Loja%20online." target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+          <article class="sv-card">
+            <h3>Pacote Prestador de serviço</h3>
+            <p class="sv-inclui"><b>Para quem:</b> Para quem vende serviço e se perde entre nota, cobrança e computador.</p>
+            <ul class="kit-lista"><li>Emissão de NFS-e: até 40 notas por mês</li><li>Contas a receber e cobrança</li><li>Suporte de TI: até 4 atendimentos</li><li>Resumo toda sexta e grupo no WhatsApp</li></ul>
+            <p class="tg-porque"><b>Por que vale a pena:</b> Você presta o serviço e a gente garante que a nota sai e o dinheiro entra, sem você correr atrás.</p>
+            <p class="tg-periodo">Mensal · valor que cabe no seu negócio, combinado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20do%20pacote%20Prestador%20de%20servi%C3%A7o." target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao-compacta" id="funcoes">
+      <div class="container">
+        <h2 class="sv-titulo">Funções que a gente cobre</h2>
+        <p class="sv-sub">Contrate só o que precisa: por semana, para picos, férias de funcionário e temporadas, ou por mês, para a rotina. O valor é fechado com você antes de começar, conforme o volume do seu negócio.</p>
+        <div class="sv-atalhos"><a href="#fiscal">Fiscal</a><a href="#financeiro">Financeiro</a><a href="#ti">TI e sistemas</a><a href="#atendimento">Atendimento e vendas online</a><a href="#marketing">Marketing</a><a href="#administrativo">Administrativo</a></div>
+      </div>
+    </section>
+    <section id="fiscal" class="secao-compacta tg-depto">
+      <div class="container">
+        <h3 class="tg-depto-titulo">Fiscal</h3>
+        <p class="sv-sub">Notas certas, impostos em dia e nenhuma surpresa com a SEFAZ.</p>
+        <div class="sv-grade">
+          <article class="sv-card tg-card">
+            <h3>Faturista</h3>
+            <p class="sv-inclui">Emite e confere as notas dos pedidos, resolve rejeições no mesmo dia e manda um resumo no fim da semana.</p>
+            <p class="tg-porque"><b>Por que é bom para o seu negócio:</b> A nota sai certa e no dia, e você não precisa parar de vender para mexer no emissor.</p>
+            <p class="tg-periodo">Por semana ou por mês · valor fechado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20para%20a%20fun%C3%A7%C3%A3o%20Faturista.%20Prefiro%20%28por%20semana%20/%20por%20m%C3%AAs%29%3A" target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+          <article class="sv-card tg-card">
+            <h3>Assistente fiscal</h3>
+            <p class="sv-inclui">Lança as notas de entrada, confere a tributação dos produtos (NCM, CFOP, ST) e deixa a apuração pronta para o contador.</p>
+            <p class="tg-porque"><b>Por que é bom para o seu negócio:</b> Evita pagar imposto a mais, multa e retrabalho no fim do mês.</p>
+            <p class="tg-periodo">Por semana ou por mês · valor fechado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20para%20a%20fun%C3%A7%C3%A3o%20Assistente%20fiscal.%20Prefiro%20%28por%20semana%20/%20por%20m%C3%AAs%29%3A" target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="financeiro" class="secao-compacta tg-depto">
+      <div class="container">
+        <h3 class="tg-depto-titulo">Financeiro</h3>
+        <p class="sv-sub">Saber quanto entrou, quanto sai e quanto sobra, sem planilha bagunçada.</p>
+        <div class="sv-grade">
+          <article class="sv-card tg-card">
+            <h3>Assistente financeiro</h3>
+            <p class="sv-inclui">Lança contas a pagar e a receber, dá baixa nos pagamentos e confere com o extrato do banco.</p>
+            <p class="tg-porque"><b>Por que é bom para o seu negócio:</b> Você enxerga o caixa de verdade e para de descobrir conta atrasada pelo juros.</p>
+            <p class="tg-periodo">Por semana ou por mês · valor fechado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20para%20a%20fun%C3%A7%C3%A3o%20Assistente%20financeiro.%20Prefiro%20%28por%20semana%20/%20por%20m%C3%AAs%29%3A" target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+          <article class="sv-card tg-card">
+            <h3>Cobrança</h3>
+            <p class="sv-inclui">Acompanha quem está devendo, manda lembretes educados por WhatsApp e e-mail e envia o Pix ou boleto de novo.</p>
+            <p class="tg-porque"><b>Por que é bom para o seu negócio:</b> Dinheiro parado volta para o caixa, sem você ter o desgaste de cobrar.</p>
+            <p class="tg-periodo">Por semana ou por mês · valor fechado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20para%20a%20fun%C3%A7%C3%A3o%20Cobran%C3%A7a.%20Prefiro%20%28por%20semana%20/%20por%20m%C3%AAs%29%3A" target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="ti" class="secao-compacta tg-depto">
+      <div class="container">
+        <h3 class="tg-depto-titulo">TI e sistemas</h3>
+        <p class="sv-sub">Computador, impressora, e-mail e sistema funcionando, com alguém para chamar.</p>
+        <div class="sv-grade">
+          <article class="sv-card tg-card">
+            <h3>Suporte de TI</h3>
+            <p class="sv-inclui">Atendimento remoto para computadores, impressoras, e-mail, Wi-Fi e programas, em horário comercial.</p>
+            <p class="tg-porque"><b>Por que é bom para o seu negócio:</b> Problema de computador deixa de parar o seu dia, e você tem para quem ligar.</p>
+            <p class="tg-periodo">Por semana ou por mês · valor fechado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20para%20a%20fun%C3%A7%C3%A3o%20Suporte%20de%20TI.%20Prefiro%20%28por%20semana%20/%20por%20m%C3%AAs%29%3A" target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+          <article class="sv-card tg-card">
+            <h3>Sistemas e Bling</h3>
+            <p class="sv-inclui">Cadastra e corrige produtos, acompanha pedidos e estoque, e cuida das integrações com loja e marketplaces.</p>
+            <p class="tg-porque"><b>Por que é bom para o seu negócio:</b> O sistema passa a trabalhar por você, em vez de você trabalhar para o sistema.</p>
+            <p class="tg-periodo">Por semana ou por mês · valor fechado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20para%20a%20fun%C3%A7%C3%A3o%20Sistemas%20e%20Bling.%20Prefiro%20%28por%20semana%20/%20por%20m%C3%AAs%29%3A" target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="atendimento" class="secao-compacta tg-depto">
+      <div class="container">
+        <h3 class="tg-depto-titulo">Atendimento e vendas online</h3>
+        <p class="sv-sub">Cliente respondido rápido, venda que não se perde.</p>
+        <div class="sv-grade">
+          <article class="sv-card tg-card">
+            <h3>Atendente de WhatsApp e marketplaces</h3>
+            <p class="sv-inclui">Responde clientes no WhatsApp, Mercado Livre, Shopee e e-mail em horário comercial, com o jeito da sua empresa.</p>
+            <p class="tg-porque"><b>Por que é bom para o seu negócio:</b> Ninguém fica sem resposta, e a nota da sua loja no marketplace sobe.</p>
+            <p class="tg-periodo">Por semana ou por mês · valor fechado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20para%20a%20fun%C3%A7%C3%A3o%20Atendente%20de%20WhatsApp%20e%20marketplaces.%20Prefiro%20%28por%20semana%20/%20por%20m%C3%AAs%29%3A" target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+          <article class="sv-card tg-card">
+            <h3>Assistente de loja online</h3>
+            <p class="sv-inclui">Cria e ajusta anúncios, organiza fotos e descrições, acompanha pedidos e devoluções.</p>
+            <p class="tg-porque"><b>Por que é bom para o seu negócio:</b> Anúncio bem feito vende mais, e você ganha tempo para cuidar do produto.</p>
+            <p class="tg-periodo">Por semana ou por mês · valor fechado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20para%20a%20fun%C3%A7%C3%A3o%20Assistente%20de%20loja%20online.%20Prefiro%20%28por%20semana%20/%20por%20m%C3%AAs%29%3A" target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="marketing" class="secao-compacta tg-depto">
+      <div class="container">
+        <h3 class="tg-depto-titulo">Marketing</h3>
+        <p class="sv-sub">Sua empresa aparecendo com constância.</p>
+        <div class="sv-grade">
+          <article class="sv-card tg-card">
+            <h3>Social media</h3>
+            <p class="sv-inclui">Planeja, cria e publica posts e stories no Instagram e no Facebook da sua empresa.</p>
+            <p class="tg-porque"><b>Por que é bom para o seu negócio:</b> Perfil ativo passa confiança e lembra o cliente de comprar de você.</p>
+            <p class="tg-periodo">Por semana ou por mês · valor fechado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20para%20a%20fun%C3%A7%C3%A3o%20Social%20media.%20Prefiro%20%28por%20semana%20/%20por%20m%C3%AAs%29%3A" target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="administrativo" class="secao-compacta tg-depto">
+      <div class="container">
+        <h3 class="tg-depto-titulo">Administrativo</h3>
+        <p class="sv-sub">A parte chata do escritório resolvida.</p>
+        <div class="sv-grade">
+          <article class="sv-card tg-card">
+            <h3>Auxiliar administrativo remoto</h3>
+            <p class="sv-inclui">Organiza planilhas, documentos e e-mails, faz cadastros, agenda compromissos e cuida de pequenas rotinas.</p>
+            <p class="tg-porque"><b>Por que é bom para o seu negócio:</b> Você para de apagar incêndio e volta a cuidar do que faz o negócio crescer.</p>
+            <p class="tg-periodo">Por semana ou por mês · valor fechado na conversa</p>
+            <a class="sv-botao" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20quero%20uma%20proposta%20para%20a%20fun%C3%A7%C3%A3o%20Auxiliar%20administrativo%20remoto.%20Prefiro%20%28por%20semana%20/%20por%20m%C3%AAs%29%3A" target="_blank" rel="noopener">Pedir proposta</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao-compacta" id="presencial">
+      <div class="container">
+        <div class="sv-avulsos">
+          <div>
+            <h2 class="sv-titulo" style="margin-top:0">Precisa de alguém aí na empresa?</h2>
+            <p class="sv-sub" style="margin-bottom:0">Para o que não dá para resolver de longe: instalar computador e impressora, arrumar a rede, treinar a equipe no sistema, organizar documentos ou cobrir um pico no escritório. Atendimento presencial só na cidade de São Paulo, cobrado por hora.</p>
+          </div>
+          <div>
+            <ul class="sv-lista"><li>Cobrado por hora, com mínimo de 2 horas</li><li>Transporte cobrado à parte, conforme a distância</li><li>Valor e horário combinados antes da visita</li><li>Pode ser combinado com uma função remota</li></ul>
+            <a class="sv-botao" style="margin-top:16px" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site%20e%20preciso%20de%20atendimento%20presencial.%20Endere%C3%A7o%20%28bairro/cidade%29%20e%20o%20que%20precisa%3A" target="_blank" rel="noopener">Pedir atendimento presencial</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao-compacta">
+      <div class="container">
+        <h2 class="sv-titulo">Por que isso é bom para o seu negócio</h2>
+        <p class="sv-sub">Um funcionário custa bem mais que o salário: tem encargos, férias, 13º, vale-transporte, computador, treinamento e o setor para quando ele falta. Com o Time Grovan você paga pela função funcionando.</p>
+        <div class="tg-rolagem"><table class="tg-tabela">
+          <thead><tr><th></th><th>Contratar um funcionário</th><th>Terceirizada tradicional</th><th class="tg-nos">Time Grovan</th></tr></thead>
+          <tbody>
+            <tr><td><b>Custo</b></td><td>Salário + encargos, férias, 13º e benefícios</td><td>Contrato fechado, muitas vezes com reajuste e multa</td><td class="tg-nos">Preço fechado por semana ou por mês</td></tr>
+            <tr><td><b>Compromisso</b></td><td>Registro em carteira e custo para desligar</td><td>Contratos longos, com fidelidade</td><td class="tg-nos">Sem fidelidade: renova, pausa ou troca</td></tr>
+            <tr><td><b>Quem atende</b></td><td>Uma pessoa, que sabe o que sabe</td><td>Cada vez alguém diferente, por chamado</td><td class="tg-nos">Uma pessoa de referência e especialistas por área</td></tr>
+            <tr><td><b>Conhece seu negócio</b></td><td>Depois de semanas de treinamento</td><td>Raramente</td><td class="tg-nos">Ficha do seu negócio desde o primeiro dia</td></tr>
+            <tr><td><b>Quando falta ou sai de férias</b></td><td>O setor para</td><td>Depende do contrato</td><td class="tg-nos">O time cobre, o serviço continua</td></tr>
+            <tr><td><b>Como você acompanha</b></td><td>Pergunta no dia a dia</td><td>Relatórios técnicos e chamados</td><td class="tg-nos">Grupo no WhatsApp e resumo simples toda sexta</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <section class="secao-compacta">
+      <div class="container">
+        <div class="sv-banner">
+          <div><h2>Não sabe por onde começar?</h2><p>Conte em uma mensagem o que mais toma o seu tempo hoje. A gente indica a função ou o pacote certo, sem compromisso.</p></div>
+          <div class="sv-banner-acoes"><a class="sv-cta" href="https://wa.me/5511945426510?text=Ol%C3%A1%21%20Vi%20o%20Time%20Grovan%20no%20site.%20O%20que%20mais%20toma%20o%20meu%20tempo%20hoje%20%C3%A9%3A" target="_blank" rel="noopener">Falar no WhatsApp</a><a class="sv-cta sv-cta-sec" href="../checkup/">Fazer o check-up grátis</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao-compacta">
+      <div class="container">
+        <h2 class="sv-titulo">Perguntas frequentes</h2>
+        <details class="sv-faq-item"><summary>Quem faz o trabalho?</summary><p>A equipe de especialistas da Grovan, coordenada por uma pessoa de referência que fica com a sua empresa. Você fala sempre com o mesmo contato, e cada função é feita por quem entende do assunto.</p></details>
+        <details class="sv-faq-item"><summary>Preciso assinar contrato longo?</summary><p>Não. Por semana, você contrata o período que quiser. Por mês, a função renova todo mês e, para encerrar, é só avisar com 15 dias de antecedência.</p></details>
+        <details class="sv-faq-item"><summary>Como ficam os meus dados e acessos?</summary><p>Cada pessoa usa um login próprio, só nos sistemas da função contratada, e assina termo de sigilo. Você pode tirar o acesso quando quiser. Nunca pedimos a sua senha pessoal.</p></details>
+        <details class="sv-faq-item"><summary>Vocês substituem o meu contador?</summary><p>Não. A gente cuida das rotinas do dia a dia (notas, lançamentos, conferências) e deixa tudo organizado para o seu contador, que continua responsável pela contabilidade e pelas declarações.</p></details>
+        <details class="sv-faq-item"><summary>Qual é o horário de atendimento?</summary><p>Segunda a sexta, das 9h às 17h, com resposta no mesmo dia. Funções de rotina, como cadastros e conferências, podem ser adiantadas fora desse horário.</p></details>
+        <details class="sv-faq-item"><summary>Vocês atendem presencialmente?</summary><p>Sim, só na cidade de São Paulo, por hora (mínimo de 2 horas), com o transporte cobrado à parte conforme a distância. O valor total é combinado antes da visita.</p></details>
+        <details class="sv-faq-item"><summary>Como é o pagamento?</summary><p>Por Pix ou cartão. Contratos por semana são pagos antes de começar; os mensais, no início de cada mês.</p></details>
+        <details class="sv-faq-item"><summary>E se eu precisar de mais do que o limite da função?</summary><p>Avisamos antes de passar do limite e você decide: aumentar o pacote no mês, ou deixar o excedente para o período seguinte. Nada é cobrado sem você aprovar.</p></details>
+        <p class="sv-nota">O valor de cada função e pacote é combinado com você antes de começar, conforme o tamanho e o volume do seu negócio. Funções remotas para todo o Brasil; atendimento presencial só na cidade de São Paulo, com transporte à parte.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Rodapé (igual em todas as páginas) ===== -->
+  <footer class="rodape-fino">
+    <div class="container">
+      <img src="../img/grovan-logo-claro.png" alt="Grovan">
+      <nav aria-label="Links do rodapé">
+        <a href="../servicos/">Serviços</a>
+        <a href="../portfolio/">Portfólio</a>
+        <a href="../calculadoras/">Ferramentas grátis</a>
+        <a href="../indique/">Indique e ganhe</a>
+        <a href="../contadores/">Para contadores</a>
+        <a href="../contato/">Contato</a>
+      </nav>
+      <span>© 2026 Grovan · <a href="../privacidade/">Privacidade</a></span>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5511945426510?text=Ol%C3%A1%2C%20vim%20pelas%20calculadoras%20da%20Grovan!" target="_blank" rel="noopener" class="botao-whatsapp" aria-label="Fale com a Grovan no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path class="whats-fone" d="M9.2 7.8c.3 0 .5 0 .7.5l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.1.2-.2.3 0 .6.5.9 1.3 1.7 2.2 2.2.3.2.5.1.6 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .9-.7 1.7-1.6 1.8-1 .1-2.4-.3-4-1.7-1.5-1.3-2.3-2.8-2.4-3.9-.1-1 .5-2 1.2-2.9z"/></svg>
+    <span class="botao-whatsapp-texto">Fale no WhatsApp</span>
+  </a>
+  <a href="../atendimento/" class="botao-orcamento" aria-label="Pedir orçamento">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11l2 2 4-4M9 17h6"/></svg>
+    <span class="botao-orcamento-texto">Pedir orçamento</span>
+  </a>
+
+  <script src="../js/tema.js"></script>
+  <script src="../js/notificacoes.js"></script>
+  </body>
+</html>

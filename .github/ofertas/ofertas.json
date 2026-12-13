@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-12 01:13",
+ "geradoEm": "2026-12-12 23:56",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -80,10 +80,11 @@
    "precoAtual": 20.49,
    "conferencia": {
     "status": "subiu",
-    "preco": 33.59,
-    "precoAntigo": null,
+    "preco": 29.89,
+    "precoAntigo": 43.19,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
-    "revisar": true
+    "aplicado": true,
+    "precoAnterior": 20.49
    },
    "alternativas": []
   },
@@ -91,14 +92,10 @@
    "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
    "link": "https://s.shopee.com.br/80EWj2fWSp",
    "loja": "Shopee",
-   "precoAtual": 69.97,
+   "precoAtual": 69.98,
    "conferencia": {
-    "status": "subiu",
-    "preco": 69.98,
-    "precoAntigo": 124.96,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
-    "aplicado": true,
-    "precoAnterior": 69.97
+    "status": "igual",
+    "preco": 69.98
    },
    "alternativas": []
   }
@@ -106,9 +103,9 @@
  "avisos": [],
  "precosAtualizados": [
   {
-   "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
-   "de": 69.97,
-   "para": 69.98
+   "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
+   "de": 20.49,
+   "para": 29.89
   }
  ],
  "trocasAutomaticas": []

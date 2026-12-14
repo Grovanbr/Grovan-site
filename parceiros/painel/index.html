@@ -118,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <form id="f" novalidate>
               <h2>Entrar</h2>
               <div class="calc-campos">
-                <div class="calc-campo inteiro"><label for="codigo">Seu código</label><div class="calc-entrada"><input id="codigo" type="text" autocomplete="username" placeholder="Ex.: MARIA-SP01" style="text-transform:uppercase"></div></div>
+                <div class="calc-campo inteiro"><label for="codigo">Seu código</label><div class="calc-entrada"><input id="codigo" type="text" autocomplete="username" placeholder="Ex.: GRV-7K3P9" style="text-transform:uppercase"></div></div>
                 <div class="calc-campo inteiro"><label for="pin">PIN (6 números)</label><div class="calc-entrada"><input id="pin" type="password" inputmode="numeric" maxlength="6" autocomplete="current-password"></div></div>
                 <label class="calc-check inteiro"><input type="checkbox" id="lembrar" checked> <span>Lembrar o meu código neste aparelho</span></label>
                 <p class="calc-erro inteiro" id="erro" hidden></p>
@@ -158,7 +158,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
             <aside class="calc-caixa">
               <h2 style="margin-top:0">Seu link de indicação</h2>
-              <p>Envie para quem precisa de site, loja, sistema ou ajuda com nota fiscal. A pessoa chega no nosso WhatsApp citando o seu código.</p>
+              <p>Quem abre o seu link vê que foi indicado por você e fala com a Grovan já com o seu código. Se deixar o contato no site, também fica no seu nome.</p>
               <div class="pp-link"><code id="l-link"></code></div>
               <div class="calc-campos" style="margin-top:12px">
                 <div class="inteiro"><button class="calc-botao" type="button" id="l-copiar">Copiar link</button></div>
@@ -166,6 +166,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </div>
               <p class="calc-fonte" style="margin-top:12px">Seu código: <b id="l-codigo"></b></p>
             </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="secao-compacta">
+        <div class="container">
+          <div class="calc-caixa calc-texto" style="max-width:none">
+            <h2 style="margin-top:0">Mensagens prontas para o WhatsApp</h2>
+            <p>Escolha uma, copie e cole no WhatsApp, no status ou num grupo. O seu código e o seu link já vão junto.</p>
+            <div id="pp-msgs" class="i-grade" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))"></div>
           </div>
         </div>
       </section>
@@ -256,7 +266,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     function mostrar(d){
       ULT=d;const p=d.parceiro,n=d.nivel||{},b=d.bonus,t=d.totais||{};
       const wa=p.whatsapp_grovan||"5511945426510";
-      const link="https://wa.me/"+wa+"?text="+encodeURIComponent("Olá! Fui indicado pelo parceiro "+p.codigo+" e quero saber mais sobre os serviços da Grovan.");
+      const link=p.link||("https://grovan.com.br/indicacao/?c="+p.codigo);
       $("pp-titulo").textContent="Olá, "+String(p.nome||"").split(" ")[0]+"!";
       $("pp-sub").textContent="Aqui está tudo sobre as suas indicações"+(p.escritorio?" do "+p.escritorio:"")+". Os valores são atualizados assim que o cliente paga.";
       $("pp-entrar").hidden=true;$("pp-painel").hidden=false;
@@ -281,7 +291,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         $("b-primeira").textContent=b.primeira_recebida?"Bônus da primeira indicação: já conquistado.":("Bônus da primeira indicação: "+brl(b.primeira_valor)+" quando o primeiro cliente pagar um serviço a partir de "+brl(b.primeira_minimo)+".");
       }else{$("b-box").hidden=true}
       $("l-link").textContent=link;$("l-codigo").textContent=p.codigo;
-      $("l-enviar").href="https://wa.me/?text="+encodeURIComponent("Conhece a Grovan? Eles fazem site, loja online, sistema e resolvem nota fiscal para pequenos negócios. Chama eles por este link: "+link);
+      const MSGS=[
+        ["Para qualquer pessoa","Conhece a Grovan? Eles fazem site, loja online, sistema e resolvem nota fiscal para pequenos negócios, tudo pelo WhatsApp. Fala com eles por este link: "+link+"\nSe preferir, chame no (11) 94542-6510 e diga que foi indicação do código "+p.codigo+"."],
+        ["Para quem tem loja ou negócio","Oi! Se você quer vender mais pela internet, ter um site ou loja online, ou organizar as notas fiscais, recomendo a Grovan. Atendimento humano e preço que cabe para pequeno negócio. Chama por aqui: "+link+" (meu código de indicação: "+p.codigo+")"],
+        ["Para quem está com nota rejeitada","Nota fiscal rejeitada? A Grovan resolve no mesmo dia e você só paga se a nota for autorizada. Manda o print do erro por este link: "+link+" (código "+p.codigo+")"],
+        ["Para status e grupos","Precisa de site, loja online ou ajuda com nota fiscal? Indico a Grovan 👉 "+link+" (código "+p.codigo+")"]
+      ];
+      $("pp-msgs").innerHTML=MSGS.map((m,i)=>'<article class="i-cartao"><h3>'+esc(m[0])+'</h3><p style="white-space:pre-wrap">'+esc(m[1])+'</p><div class="calc-campos"><div><button class="calc-botao" type="button" data-copiar="'+i+'">Copiar</button></div><div><a class="calc-botao" style="display:block;text-align:center;text-decoration:none;background:var(--broto);color:#1F3A0E" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(m[1])+'">Enviar</a></div></div></article>').join("");
+      document.querySelectorAll("[data-copiar]").forEach(b=>b.addEventListener("click",()=>{copiarTexto(MSGS[+b.dataset.copiar][1]);b.textContent="Copiada!";setTimeout(()=>b.textContent="Copiar",2000)}));
+      $("l-enviar").href="https://wa.me/?text="+encodeURIComponent(MSGS[0][1]);
       $("duvida").href="https://wa.me/"+wa+"?text="+encodeURIComponent("Olá! Sou o parceiro "+p.codigo+" e tenho uma dúvida sobre as minhas comissões.");
       const linha=(c,data)=>"<tr><td>"+esc(c.descricao)+(c.tipo==="comissao"&&c.taxa?" <span class=\"pp-selo\">"+Number(c.taxa)+"%</span>":c.tipo!=="comissao"?" <span class=\"pp-selo ok\">bônus</span>":"")+"</td><td>"+dt(data)+"</td><td><b>"+brl(c.valor)+"</b></td></tr>";
       $("c-pend").innerHTML=pend.map(c=>linha(c,c.vencimento)).join("");$("c-pend-vazio").hidden=pend.length>0;
@@ -292,7 +310,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       $("cl-vazio").hidden=cl.length>0;
       window.scrollTo({top:0,behavior:"smooth"});
     }
-    $("l-copiar").addEventListener("click",async()=>{const t=$("l-link").textContent;try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove()}$("l-copiar").textContent="Link copiado!";setTimeout(()=>$("l-copiar").textContent="Copiar link",2000)});
+    async function copiarTexto(t){try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove()}}
+    $("l-copiar").addEventListener("click",async()=>{await copiarTexto($("l-link").textContent);$("l-copiar").textContent="Link copiado!";setTimeout(()=>$("l-copiar").textContent="Copiar link",2000)});
     $("sair").addEventListener("click",e=>{e.preventDefault();ULT=null;$("pp-painel").hidden=true;$("pp-entrar").hidden=false;$("pp-titulo").textContent="Painel do parceiro";$("pp-sub").textContent="Entre com o seu código e o seu PIN para ver as suas indicações, quanto vai receber e quando.";});
     window.__ppMostrar=mostrar;
   })();

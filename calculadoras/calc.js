@@ -38,12 +38,18 @@ window.Calc = (function () {
   }
   const SB = { url: "https://gemsxocgwkpkgapgflkt.supabase.co", key: "sb_publishable_CIgMVDHTDKmTEfzttKyCqA_WktHZV13" };
   function telefone(v) { let d = String(v || "").replace(/\D/g, ""); if (d.length === 10 || d.length === 11) d = "55" + d; return /^55\d{10,11}$/.test(d) ? d : null; }
+  function indicadoPor() {
+    try { const o = JSON.parse(localStorage.getItem("grovan-indicado-por") || "null"); if (o && o.c && Date.now() - o.t < 90 * 864e5) return o.c; } catch (e) {}
+    return null;
+  }
   async function salvarContato(dados) {
     try {
+      const ind = indicadoPor();
+      if (ind && !/Indicado por:|Quer ser parceiro/.test(dados.detalhe || "")) dados = { ...dados, detalhe: ("Indicado por: " + ind + (dados.detalhe ? " | " + dados.detalhe : "")).slice(0, 300) };
       const r = await fetch(SB.url + "/rest/v1/contatos_site", { method: "POST", headers: { "content-type": "application/json", apikey: SB.key, prefer: "return=minimal" }, body: JSON.stringify(dados) });
       if (r.ok) { try { (window.dataLayer = window.dataLayer || []).push({ event: "grovan_lead", origem: dados.origem || "site", detalhe: dados.detalhe || "" }); if (typeof window.gtag === "function") window.gtag("event", "conversion", { send_to: "AW-18571419958/SXeTCPrlzscdELbCxZdF" }); } catch (e) {} }
       return r.ok;
     } catch (e) { return false; }
   }
-  return { num, val, brl, pct, set, linhas, aviso, whats, ligar, telefone, salvarContato, WHATS };
+  return { num, val, brl, pct, set, linhas, aviso, whats, ligar, telefone, salvarContato, indicadoPor, WHATS };
 })();

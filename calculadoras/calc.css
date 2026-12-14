@@ -70,3 +70,20 @@
 .calc-lista-check li::before{content:"✓";position:absolute;left:0;top:0;color:var(--broto-escuro);font-weight:800}
 .calc-link{display:flex;gap:8px;flex-wrap:wrap}
 .calc-link input{flex:1;min-width:0;font:inherit;font-size:14px;padding:10px 12px;border:1.5px solid var(--borda);border-radius:12px;background:var(--areia);color:var(--grafite)}
+
+/* ===== Guias de rejeição: blocos de conversão (14/12/2026), no padrão das calculadoras ===== */
+.g-promo{background:var(--verde);color:var(--sobre-verde);border-radius:16px;padding:20px;margin:0 0 8px;line-height:1.55}
+.g-promo strong{display:block;font-family:var(--fonte-titulo);font-size:18px;margin-bottom:4px;color:var(--sobre-verde)}
+.g-promo b{color:var(--broto)}
+.g-promo a{display:flex;justify-content:center;align-items:center;margin-top:14px;padding:12px 16px;border-radius:12px;font-weight:700;text-decoration:none;background:var(--broto);color:#1F3A0E}
+.g-analise{background:var(--superficie);border:1px solid var(--borda);border-left:4px solid var(--broto);border-radius:16px;padding:20px;margin:24px 0}
+.g-analise strong{display:block;font-family:var(--fonte-titulo);font-size:18px;color:var(--verde-texto)}
+.g-analise p{margin:8px 0 14px}
+.g-analise a{display:inline-flex;justify-content:center;align-items:center;padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none;background:var(--verde);color:var(--sobre-verde)}
+.g-aviso{background:var(--areia);border-left:4px solid var(--broto-escuro);border-radius:12px;padding:12px 16px;margin:18px 0}
+.g-cartao{background:var(--areia);border-radius:12px;padding:14px 18px}
+.g-promo a:hover,.g-analise a:hover{filter:brightness(1.08)}
+[data-tema="escuro"] .g-promo{background:var(--verde-medio)}
+[data-tema="escuro"] .g-analise strong{color:var(--broto)}
+[data-tema="escuro"] .g-analise a{background:var(--broto);color:#1F3A0E}
+[data-tema="escuro"] .g-aviso,[data-tema="escuro"] .g-cartao{background:rgba(255,255,255,.05)}

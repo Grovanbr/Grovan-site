@@ -20,7 +20,6 @@
   <url><loc>https://grovan.com.br/guias/rejeicao-894-gtin-inexistente/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://grovan.com.br/guias/rejeicao-em-branco-certificado/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://grovan.com.br/planilha-gratis/</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://grovan.com.br/indique/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://grovan.com.br/contadores/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://grovan.com.br/calculadoras/economia-automacao/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://grovan.com.br/calculadoras/ponto-de-equilibrio/</loc><lastmod>2026-11-19</lastmod></url>
@@ -46,4 +45,7 @@
   <url><loc>https://grovan.com.br/invoice-maker/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://grovan.com.br/invoice-maker-pro/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://grovan.com.br/time/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://grovan.com.br/parceiros/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grovan.com.br/guias/rejeicao-207-cnpj-emitente-invalido/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://grovan.com.br/guias/rejeicao-215-falha-schema-xml/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

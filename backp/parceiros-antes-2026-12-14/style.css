@@ -1,0 +1,1898 @@
+/* ===== Cores e fontes da marca ===== */
+:root {
+  --verde: #0F3D2E;        /* Verde Grovan */
+  --verde-medio: #1B5A43;  /* Verde para cards no fundo escuro */
+  --broto: #B8E35A;        /* Verde-limão de destaque */
+  --broto-escuro: #4E7A1C; /* Destaque legível sobre fundo claro */
+  --areia: #F6F5F0;        /* Fundo claro */
+  --areia-escura: #ECEBE4; /* Fundo alternativo */
+  --grafite: #14171A;      /* Texto principal */
+  --cinza: #4A524D;        /* Texto secundário */
+  --borda: #E2E2DA;        /* Bordas suaves */
+  --superficie: #FFFFFF;   /* Fundo dos cards */
+  --verde-texto: #0F3D2E;  /* Títulos e textos em verde */
+  --sobre-verde: #F6F5F0;  /* Texto em cima de fundo verde */
+  --texto-claro: #CFE0D6;  /* Texto suave em cima de fundo verde */
+
+  --fonte-titulo: 'Sora', sans-serif;
+  --fonte-texto: 'Inter', sans-serif;
+}
+
+/* ===== Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;   /* Rolagem suave ao clicar no menu */
+  scroll-padding-top: 80px;  /* Não esconde o título atrás do menu fixo */
+}
+
+body {
+  font-family: var(--fonte-texto);
+  color: var(--grafite);
+  background: var(--areia);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--fonte-titulo);
+  color: var(--verde-texto);
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Largura máxima do conteúdo */
+.container {
+  width: min(1100px, 100% - 40px);
+  margin-inline: auto;
+}
+
+/* ===== Cabeçalho ===== */
+.cabecalho {
+  position: sticky;   /* Fica fixo no topo ao rolar */
+  top: 0;
+  background: var(--areia);
+  border-bottom: 1px solid var(--borda);
+  z-index: 10;
+}
+
+.cabecalho-conteudo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding-block: 16px;
+}
+
+.logo {
+  height: 36px;
+  width: auto;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+.menu a {
+  font-weight: 500;
+  color: var(--cinza);
+  transition: color 0.2s;
+}
+
+.menu a:hover {
+  color: var(--verde-texto);
+}
+
+/* ===== Início ===== */
+.inicio {
+  padding-block: 104px;
+}
+
+.etiqueta {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--broto-escuro);
+  margin-bottom: 16px;
+}
+
+.inicio h1 {
+  font-size: clamp(38px, 6vw, 68px); /* Diminui sozinho no celular */
+  max-width: 820px;
+  margin-bottom: 20px;
+}
+
+.inicio-texto {
+  font-size: 19px;
+  color: var(--cinza);
+  max-width: 640px;
+  margin-bottom: 32px;
+}
+
+/* ===== Botões ===== */
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.botao {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.botao:hover {
+  transform: translateY(-2px);
+}
+
+.botao-principal {
+  background: var(--verde);
+  color: var(--sobre-verde);
+}
+
+.botao-secundario {
+  border: 2px solid var(--verde-texto);
+  color: var(--verde-texto);
+}
+
+/* ===== Seções (padrão) ===== */
+.secao {
+  padding-block: 88px;
+}
+
+.secao h2 {
+  font-size: clamp(30px, 4vw, 44px);
+  margin-bottom: 12px;
+}
+
+.secao-texto {
+  font-size: 18px;
+  color: var(--cinza);
+  max-width: 620px;
+  margin-bottom: 40px;
+}
+
+/* Seção com fundo verde */
+.secao-escura {
+  background: var(--verde);
+}
+
+.secao-escura h2 {
+  color: var(--sobre-verde);
+}
+
+.secao-escura .secao-texto {
+  color: var(--texto-claro);
+}
+
+.etiqueta-clara {
+  color: var(--broto);
+}
+
+/* Seção com fundo areia mais escuro */
+.secao-clara {
+  background: var(--areia-escura);
+}
+
+/* ===== Cards ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); /* Se ajusta sozinho ao tamanho da tela */
+  gap: 20px;
+}
+
+.card {
+  display: block;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 20px;
+  padding: 28px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(15, 61, 46, 0.08);
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: var(--cinza);
+}
+
+.card-icone {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--verde);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.card-icone svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: var(--broto);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Card na seção verde */
+.card-escuro {
+  background: var(--verde-medio);
+  border-color: transparent;
+}
+
+.card-escuro h3 {
+  color: var(--sobre-verde);
+}
+
+.card-escuro p {
+  color: var(--texto-claro);
+}
+
+.card-escuro .link-seta {
+  color: var(--broto);
+}
+
+/* Link "Ver mais →" dentro dos cards */
+.link-seta {
+  display: inline-block;
+  margin-top: 16px;
+  font-weight: 600;
+  color: var(--verde-texto);
+}
+
+.card-link:hover .link-seta {
+  text-decoration: underline;
+}
+
+/* Aviso de afiliado */
+.aviso {
+  margin-top: 28px;
+  font-size: 14px;
+  color: var(--cinza);
+}
+
+/* ===== Sobre ===== */
+.sobre {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px 64px;
+}
+
+.sobre-texto p {
+  font-size: 18px;
+  color: var(--cinza);
+  margin-bottom: 16px;
+}
+
+.valores {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.valores li {
+  padding: 14px 20px;
+  background: var(--superficie);
+  border-radius: 14px;
+  border-left: 4px solid var(--broto);
+}
+
+.valores strong {
+  color: var(--verde-texto);
+}
+
+/* ===== Contato ===== */
+.contato-opcoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.contato-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 24px;
+  border-radius: 20px;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  color: var(--cinza);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.contato-item:hover {
+  border-color: var(--verde-texto);
+  transform: translateY(-2px);
+}
+
+.contato-titulo {
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--verde-texto);
+}
+
+/* ===== Rodapé ===== */
+.rodape {
+  background: var(--verde);
+  color: var(--texto-claro);
+  padding-block: 48px;
+}
+
+.rodape-conteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.rodape .logo {
+  filter: brightness(0) invert(1); /* Deixa o logo branco no fundo verde */
+  margin-bottom: 8px;
+}
+
+.rodape-copy {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* ===== Link do menu da página atual ===== */
+.menu a.ativo {
+  color: var(--verde-texto);
+  font-weight: 600;
+}
+
+/* ===== Página inicial: Como funciona ===== */
+.passos {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.passo {
+  background: var(--superficie);
+  border-radius: 20px;
+  padding: 28px;
+}
+
+.passo-numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--broto);
+  color: var(--verde-texto);
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.passo h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.passo p {
+  color: var(--cinza);
+}
+
+/* ===== Página inicial: Diferenciais ===== */
+.diferenciais {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px;
+  margin-top: 32px;
+}
+
+.diferencial {
+  border-top: 3px solid var(--broto);
+  padding-top: 16px;
+}
+
+.diferencial h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.diferencial p {
+  color: var(--cinza);
+}
+
+/* ===== Página inicial: chamadas para Planilhas e Achados ===== */
+.destaques {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.destaque {
+  display: block;
+  background: var(--verde-medio);
+  border-radius: 24px;
+  padding: 36px;
+  transition: transform 0.2s;
+}
+
+.destaque:hover {
+  transform: translateY(-4px);
+}
+
+.destaque h2 {
+  color: var(--sobre-verde);
+  font-size: clamp(24px, 3vw, 32px);
+  margin-bottom: 10px;
+}
+
+.destaque p {
+  color: var(--texto-claro);
+}
+
+.destaque .link-seta {
+  color: var(--broto);
+}
+
+/* ===== Topo das páginas internas ===== */
+.pagina-topo {
+  padding-block: 72px 24px;
+}
+
+.pagina-topo h1 {
+  font-size: clamp(34px, 5vw, 56px);
+  max-width: 800px;
+  margin-bottom: 16px;
+}
+
+/* Botões de categoria (Casa, Cozinha, Tecnologia) */
+.categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.categoria {
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 2px solid var(--verde-texto);
+  color: var(--verde-texto);
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+}
+
+.categoria:hover {
+  background: var(--verde);
+  color: var(--sobre-verde);
+}
+
+/* ===== Página Achados: produtos ===== */
+.categoria-secao h2 {
+  margin-bottom: 28px;
+}
+
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.produto {
+  display: flex;
+  flex-direction: column;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 20px;
+  padding: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.produto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(15, 61, 46, 0.08);
+}
+
+.produto-imagem {
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  background: var(--areia-escura);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.produto-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.produto-imagem svg {
+  width: 48px;
+  height: 48px;
+  fill: none;
+  stroke: var(--verde);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.5;
+}
+
+.produto-loja {
+  align-self: flex-start;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--broto-escuro);
+  margin-bottom: 6px;
+}
+
+.produto h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.produto p {
+  color: var(--cinza);
+  font-size: 15px;
+  flex-grow: 1; /* Empurra o botão para o fim do card */
+}
+
+.produto-botao {
+  margin-top: 16px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--verde);
+  color: var(--sobre-verde);
+  font-weight: 600;
+  text-align: center;
+}
+
+.secao-aviso {
+  padding-bottom: 64px;
+}
+
+/* ===== Página Planilhas ===== */
+.planos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.plano {
+  display: flex;
+  flex-direction: column;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 24px;
+  padding: 32px;
+}
+
+.plano h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.plano > p {
+  color: var(--cinza);
+}
+
+.plano-itens {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  margin: 20px 0;
+  flex-grow: 1;
+}
+
+.plano-itens li::before {
+  content: "✓ ";
+  color: var(--broto-escuro);
+  font-weight: 700;
+}
+
+.plano-preco {
+  font-family: var(--fonte-titulo);
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--verde-texto) !important;
+  margin-bottom: 16px;
+}
+
+.plano .botao {
+  text-align: center;
+}
+
+/* Bloco da consultoria */
+.consultoria {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.consultoria .secao-texto {
+  margin-bottom: 0;
+}
+
+.botao-claro {
+  background: var(--broto);
+  color: var(--verde-texto);
+}
+
+/* Perguntas frequentes */
+.faq {
+  display: grid;
+  gap: 12px;
+  margin-top: 28px;
+  max-width: 800px;
+}
+
+.faq details {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  padding: 18px 22px;
+}
+
+.faq summary {
+  font-weight: 600;
+  color: var(--verde-texto);
+  cursor: pointer;
+}
+
+.faq details p {
+  margin-top: 10px;
+  color: var(--cinza);
+}
+
+/* ===== Links do rodapé ===== */
+.rodape-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 20px;
+  margin-block: 8px;
+}
+
+.rodape-links a:hover {
+  color: var(--broto);
+}
+
+/* ===================================================== */
+/* ===== Página Achados (catálogo) ===================== */
+/* ===================================================== */
+
+/* Texto só para leitores de tela */
+.visualmente-oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Barra de busca e categorias (fica no cabeçalho) */
+.barra-achados {
+  border-top: 1px solid var(--borda);
+  padding-block: 12px;
+}
+
+.busca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  padding: 10px 18px;
+  margin-bottom: 10px;
+}
+
+.busca:focus-within {
+  border-color: var(--verde-texto);
+}
+
+.busca svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--cinza);
+  stroke-width: 2;
+  stroke-linecap: round;
+  flex-shrink: 0;
+}
+
+.busca input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font: inherit;
+  width: 100%;
+  color: var(--grafite);
+}
+
+.pilulas {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto; /* No celular, rola para o lado */
+  scrollbar-width: none;
+}
+
+.pilula {
+  flex-shrink: 0;
+  font: inherit;
+  font-weight: 500;
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--borda);
+  background: var(--superficie);
+  color: var(--cinza);
+  cursor: pointer;
+}
+
+.pilula[aria-pressed="true"] {
+  background: var(--verde);
+  border-color: var(--verde-texto);
+  color: var(--sobre-verde);
+}
+
+/* Topo da página */
+.achados-topo {
+  padding-block: 56px 32px;
+}
+
+.achados-topo-conteudo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.achados-topo h1 {
+  font-size: clamp(34px, 5vw, 56px);
+  max-width: 700px;
+  margin-bottom: 16px;
+}
+
+.destaque-texto {
+  color: var(--broto-escuro);
+}
+
+.numeros {
+  display: flex;
+  gap: 16px;
+}
+
+.numeros div {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 18px;
+  padding: 16px 24px;
+  min-width: 140px;
+}
+
+.numeros dt {
+  font-size: 14px;
+  color: var(--cinza);
+}
+
+.numeros dd {
+  font-family: var(--fonte-titulo);
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--verde-texto);
+}
+
+/* Seções mais curtas do catálogo */
+.secao-compacta {
+  padding-block: 32px;
+}
+
+.titulo-bloco {
+  font-size: clamp(24px, 3vw, 32px);
+  margin-bottom: 20px;
+}
+
+/* Blocos de categoria */
+.blocos-categoria {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.bloco-categoria {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 20px 12px;
+  border-radius: 18px;
+  border: 1px solid var(--borda);
+  background: var(--superficie);
+  font: inherit;
+  font-weight: 600;
+  color: var(--verde-texto);
+  cursor: pointer;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.bloco-categoria:hover {
+  transform: translateY(-3px);
+  border-color: var(--verde-texto);
+}
+
+.bloco-categoria small {
+  font-weight: 400;
+  color: var(--cinza);
+}
+
+.bloco-icone {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--verde);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bloco-icone svg {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: var(--broto);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Grade de ofertas */
+.grade-ofertas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.oferta {
+  display: flex;
+  flex-direction: column;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.oferta:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(15, 61, 46, 0.08);
+}
+
+.oferta-imagem {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  min-height: 0;          /* não deixa uma foto alta esticar o card */
+  overflow: hidden;
+  background: #FFFFFF;    /* as fotos das lojas têm fundo branco */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Todas as fotos do mesmo tamanho: a foto inteira, centralizada, sem cortar */
+.oferta-imagem img {
+  position: absolute;
+  inset: 12px;
+  width: calc(100% - 24px);
+  height: calc(100% - 24px);
+  object-fit: contain;
+}
+
+.oferta-imagem:has(> svg) {
+  background: var(--areia-escura);
+}
+
+.oferta-imagem > svg {
+  width: 56px;
+  height: 56px;
+  fill: none;
+  stroke: var(--verde);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.45;
+}
+
+.oferta-desconto {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--verde);
+  color: var(--broto);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.oferta-loja {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: var(--superficie);
+  color: var(--verde-texto);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--borda);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.oferta-favorito {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: var(--superficie);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.oferta-favorito svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--verde);
+  stroke-width: 2;
+}
+
+.oferta-favorito[aria-pressed="true"] svg {
+  fill: var(--broto-escuro);
+  stroke: var(--broto-escuro);
+}
+
+.oferta-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  flex-grow: 1;
+}
+
+.oferta-categoria {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--broto-escuro);
+}
+
+.oferta-nome {
+  font-family: var(--fonte-texto);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--grafite);
+  line-height: 1.4;
+  flex-grow: 1;
+  /* Corta nomes muito longos em 2 linhas */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.oferta-precos {
+  display: flex;
+  flex-direction: column;
+}
+
+.oferta-preco-antigo {
+  font-size: 13px;
+  color: var(--cinza);
+}
+
+.oferta-preco {
+  font-family: var(--fonte-titulo);
+  font-size: 22px;
+  color: var(--verde-texto);
+}
+
+.oferta-botao {
+  margin-top: 6px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--verde);
+  color: var(--sobre-verde);
+  font-weight: 600;
+  text-align: center;
+  transition: background 0.2s;
+}
+
+.oferta-botao:hover {
+  background: var(--verde-medio);
+}
+
+/* Catálogo com filtros na lateral */
+.catalogo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.filtros {
+  flex: 1 1 200px;
+  max-width: 240px;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 18px;
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+}
+
+.filtros fieldset {
+  border: none;
+  display: grid;
+  gap: 8px;
+}
+
+.filtros legend {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--verde-texto);
+  margin-bottom: 8px;
+}
+
+.filtro-opcao {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--cinza);
+  cursor: pointer;
+}
+
+.filtro-opcao input {
+  accent-color: var(--verde-texto);
+}
+
+.limpar {
+  font: inherit;
+  font-weight: 600;
+  color: var(--verde-texto);
+  background: none;
+  border: 2px solid var(--verde-texto);
+  border-radius: 999px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.catalogo-lista {
+  flex: 999 1 560px;
+  min-width: 0;
+}
+
+.catalogo-barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.contador {
+  color: var(--cinza);
+}
+
+.catalogo-acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.botao-favoritos,
+#ordem {
+  font: inherit;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--borda);
+  background: var(--superficie);
+  color: var(--verde-texto);
+  cursor: pointer;
+}
+
+.botao-favoritos[aria-pressed="true"] {
+  background: var(--verde);
+  color: var(--sobre-verde);
+}
+
+.sem-resultado {
+  padding: 40px;
+  text-align: center;
+  color: var(--cinza);
+  background: var(--superficie);
+  border-radius: 18px;
+}
+
+/* No celular, os filtros ocupam a largura toda */
+@media (max-width: 860px) {
+  .filtros {
+    max-width: none;
+    flex-basis: 100%;
+  }
+
+  .filtros fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+
+  .filtros legend {
+    width: 100%;
+  }
+}
+
+/* ===== Celular ===== */
+@media (max-width: 600px) {
+  .cabecalho-conteudo {
+    justify-content: center;
+  }
+
+  .menu {
+    justify-content: center;
+    gap: 6px 16px;
+    font-size: 15px;
+  }
+
+  .inicio {
+    padding-block: 64px;
+  }
+
+  .secao {
+    padding-block: 64px;
+  }
+}
+
+/* ===================================================== */
+/* ===== Tema escuro ==================================== */
+/* ===================================================== */
+/* O site troca as cores só mudando as variáveis.
+   O atributo data-tema="escuro" é colocado no <html> pelo botão de tema. */
+:root[data-tema="escuro"] {
+  --areia: #0F1613;          /* Fundo da página */
+  --areia-escura: #141E1A;   /* Fundo alternativo */
+  --superficie: #19251F;     /* Cards */
+  --borda: #2A3832;
+  --grafite: #E6ECE8;        /* Texto principal */
+  --cinza: #A9B7AF;          /* Texto secundário */
+  --verde-texto: #E3EFE6;    /* Títulos ficam claros */
+  --broto-escuro: #B8E35A;   /* Destaques ficam verde-limão */
+  --verde: #12442F;          /* Fundos verdes um pouco mais vivos */
+  --verde-medio: #1E5B42;
+  color-scheme: dark;
+}
+
+/* Botão principal: verde-limão no escuro, para continuar se destacando */
+:root[data-tema="escuro"] .botao-principal,
+:root[data-tema="escuro"] .produto-botao,
+:root[data-tema="escuro"] .oferta-botao {
+  background: var(--broto);
+  color: #0F3D2E;
+}
+
+:root[data-tema="escuro"] .oferta-botao:hover {
+  background: #C9EE77;
+}
+
+/* Sombras mais fortes no escuro */
+:root[data-tema="escuro"] .card:hover,
+:root[data-tema="escuro"] .produto:hover,
+:root[data-tema="escuro"] .oferta:hover {
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== Logo: versão para cada tema ===== */
+.logo-tema-escuro { display: none; }
+:root[data-tema="escuro"] .logo-tema-claro { display: none; }
+:root[data-tema="escuro"] .logo-tema-escuro { display: block; }
+
+/* ===== Botão de trocar o tema ===== */
+.cabecalho-direita {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.botao-tema {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--borda);
+  background: var(--superficie);
+  color: var(--verde-texto);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+
+.botao-tema:hover {
+  transform: rotate(15deg);
+}
+
+.botao-tema svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Mostra a lua no tema claro e o sol no tema escuro */
+.icone-sol { display: none; }
+:root[data-tema="escuro"] .icone-sol { display: block; }
+:root[data-tema="escuro"] .icone-lua { display: none; }
+
+/* Transição suave na troca de tema */
+body, .cabecalho, .card, .produto, .oferta, .contato-item, .filtros, .plano, .passo {
+  transition: background-color 0.25s, color 0.25s, border-color 0.25s;
+}
+
+/* Ícones desenhados com linha verde ficam claros no tema escuro */
+:root[data-tema="escuro"] .oferta-imagem > svg,
+:root[data-tema="escuro"] .produto-imagem svg,
+:root[data-tema="escuro"] .oferta-favorito svg {
+  stroke: var(--verde-texto);
+}
+
+:root[data-tema="escuro"] .oferta-favorito[aria-pressed="true"] svg {
+  fill: var(--broto);
+  stroke: var(--broto);
+}
+
+/* ===================================================== */
+/* ===== Botão do WhatsApp (fixo no canto) ============== */
+/* ===================================================== */
+.botao-whatsapp {
+  position: fixed;
+  right: 24px;
+  bottom: 28px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  height: 46px;
+  min-width: 46px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: #25D366;         /* Verde do WhatsApp: a pessoa reconhece na hora */
+  color: #06301B;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.botao-whatsapp:hover,
+.botao-whatsapp:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.26);
+}
+
+.botao-whatsapp svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+}
+
+.botao-whatsapp .whats-fone {
+  fill: currentColor;
+  stroke: none;
+}
+
+/* Igual ao botão de orçamento: fica só o ícone; o texto aparece ao passar o mouse */
+.botao-whatsapp-texto {
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-width 0.3s ease, opacity 0.2s, margin 0.3s;
+}
+
+.botao-whatsapp:hover .botao-whatsapp-texto,
+.botao-whatsapp:focus-visible .botao-whatsapp-texto {
+  max-width: 160px;
+  opacity: 1;
+  margin-left: 8px;
+}
+
+@media (max-width: 600px) {
+  .botao-whatsapp {
+    right: 26px;
+    bottom: 30px;
+    width: 46px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .botao-whatsapp:hover .botao-whatsapp-texto {
+    max-width: 0;
+    margin: 0;
+  }
+}
+
+/* ===================================================== */
+/* ===== Botão de orçamento (fixo, acima do WhatsApp) === */
+/* ===================================================== */
+.botao-orcamento {
+  position: fixed;
+  right: 24px;
+  bottom: 86px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  height: 46px;
+  min-width: 46px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--broto);
+  color: #1F3A0E;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.botao-orcamento:hover,
+.botao-orcamento:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.26);
+}
+
+.botao-orcamento svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Fica só o ícone; o texto aparece ao passar o mouse */
+.botao-orcamento-texto {
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-width 0.3s ease, opacity 0.2s, margin 0.3s;
+}
+
+.botao-orcamento:hover .botao-orcamento-texto,
+.botao-orcamento:focus-visible .botao-orcamento-texto {
+  max-width: 160px;
+  opacity: 1;
+  margin-left: 8px;
+}
+
+@media (max-width: 600px) {
+  .botao-orcamento {
+    right: 26px;
+    bottom: 90px;
+    height: 46px;
+    width: 46px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .botao-orcamento:hover .botao-orcamento-texto {
+    max-width: 0;
+    margin: 0;
+  }
+}
+
+/* ===================================================== */
+/* ===== Banner rotativo (página Achados) =============== */
+/* ===================================================== */
+/* Tamanho: 1100 x 380 no computador (proporção perto de 3:1),
+   e no celular a foto fica em cima e o texto embaixo. */
+.banner-area {
+  padding-top: 24px;
+}
+
+.banner {
+  position: relative;
+  border-radius: 28px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 78% 50%, rgba(184, 227, 90, 0.28), transparent 55%),
+    var(--verde);
+  color: var(--sobre-verde);
+}
+
+.banner-janela {
+  overflow: hidden;
+}
+
+.banner-trilho {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+.banner-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  aspect-ratio: 3 / 1;   /* Mesmo formato da arte de 1200 x 400. Se o texto não couber, cresce sozinho */
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 32px;
+  padding: 36px 80px 60px;
+}
+
+.banner-selo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--texto-claro);
+  margin-bottom: 12px;
+}
+
+.banner-pct {
+  background: var(--broto);
+  color: #0F3D2E;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+}
+
+.banner-nome {
+  color: var(--sobre-verde);
+  font-size: clamp(24px, 3.2vw, 36px);
+  margin-bottom: 12px;
+  /* No máximo 3 linhas; o resto vira "..." */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.banner-precos {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.banner-precos s {
+  color: var(--texto-claro);
+  opacity: 0.85;
+}
+
+.banner-precos strong {
+  font-family: var(--fonte-titulo);
+  font-size: clamp(28px, 3.4vw, 40px);
+  color: var(--broto);
+}
+
+.banner-botao {
+  background: var(--broto);
+  color: #0F3D2E;
+}
+
+.banner-botao:hover {
+  background: #C9EE77;
+}
+
+/* Foto do produto num quadro branco (as fotos das lojas têm fundo branco) */
+.banner-foto {
+  justify-self: center;
+  width: min(100%, 260px, 22vw);
+  aspect-ratio: 1;
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 16px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  transform: rotate(-2deg);
+}
+
+.banner-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.banner-foto svg {
+  width: 45%;
+  fill: none;
+  stroke: #0F3D2E;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Setas */
+.banner-seta {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.banner-seta:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.banner-anterior { left: 18px; }
+.banner-proximo { right: 18px; }
+
+.banner-seta svg,
+.banner-pausa svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Bolinhas e pausa */
+.banner-controles {
+  position: absolute;
+  right: 24px;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.banner-pontos {
+  display: flex;
+  gap: 8px;
+}
+
+.banner-ponto {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 0;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  transition: width 0.3s, background 0.3s;
+}
+
+.banner-ponto[aria-current="true"] {
+  width: 28px;
+  background: var(--broto);
+}
+
+.banner-pausa {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.banner-pausa svg { width: 14px; height: 14px; }
+.banner-pausa .icone-play { display: none; fill: currentColor; }
+.banner-pausa[aria-pressed="true"] .icone-play { display: block; }
+.banner-pausa[aria-pressed="true"] .icone-pausa { display: none; }
+
+.banner-unico .banner-seta,
+.banner-unico .banner-controles {
+  display: none;
+}
+
+.banner :focus-visible {
+  outline: 3px solid var(--broto);
+  outline-offset: 2px;
+}
+
+:root[data-tema="escuro"] .banner {
+  border: 1px solid var(--borda);
+}
+
+/* Celular: foto em cima, texto embaixo, sem setas (arrasta com o dedo) */
+@media (max-width: 700px) {
+  .banner { border-radius: 22px; }
+
+  /* No celular, todos os banners em pé (4:5), igual à arte de 1080 x 1350 */
+  .banner-slide {
+    grid-template-columns: 1fr;
+    aspect-ratio: 4 / 5;
+    align-content: start;
+    gap: 12px;
+    padding: 18px 22px 66px;
+  }
+
+  .banner-foto {
+    order: -1;
+    width: 128px;
+  }
+
+  .banner-selo {
+    margin-bottom: 8px;
+  }
+
+  .banner-nome {
+    font-size: 22px;
+    -webkit-line-clamp: 2;
+    margin-bottom: 8px;
+  }
+
+  .banner-precos {
+    margin-bottom: 12px;
+  }
+
+  .banner-precos strong {
+    font-size: 26px;
+  }
+
+  .banner-botao {
+    padding: 11px 22px;
+  }
+
+  .banner-seta { display: none; }
+
+  .banner-controles {
+    right: auto;
+    left: 16px;
+    bottom: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banner-trilho { transition: none; }
+}
+
+/* Banner com arte própria: a imagem ocupa o banner inteiro */
+.banner-slide-arte {
+  position: relative;
+  padding: 0;
+  display: block;
+  background: var(--verde);
+}
+
+.banner-slide-arte picture,
+.banner-slide-arte img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.banner-slide-arte img {
+  object-fit: cover;
+}
+
+/* Bolinhas legíveis em cima de qualquer imagem */
+.banner-controles {
+  background: rgba(0, 0, 0, 0.28);
+  padding: 6px 8px 6px 12px;
+  border-radius: 999px;
+}
+
+@media (max-width: 700px) {
+  /* Sem imagem de celular: mostra a do computador inteira */
+  .banner-slide-arte.sem-celular img {
+    object-fit: contain;
+  }
+}
+
+/* ===================================================== */
+/* ===== Página Contato ================================= */
+/* ===================================================== */
+.contato-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.contato-canais {
+  display: grid;
+  gap: 16px;
+}
+
+.contato-icone {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--areia-escura);
+  display: grid;
+  place-items: center;
+  margin-bottom: 8px;
+}
+
+.contato-icone svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: var(--verde-texto);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.contato-item-whats .contato-icone {
+  background: #25D366;
+}
+
+.contato-item-whats .contato-icone svg {
+  stroke: #06301B;
+}
+
+.contato-detalhe {
+  font-size: 14px;
+}
+
+.form-contato {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 24px;
+  padding: 32px;
+  display: grid;
+  gap: 16px;
+}
+
+.form-contato h2 {
+  font-size: 26px;
+}
+
+.ajuda-form {
+  color: var(--cinza);
+  margin-top: -8px;
+}
+
+.campo-form {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--verde-texto);
+}
+
+.campo-form input,
+.campo-form select,
+.campo-form textarea {
+  font: inherit;
+  font-weight: 400;
+  color: var(--grafite);
+  background: var(--areia);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 12px 14px;
+  width: 100%;
+}
+
+.campo-form textarea {
+  resize: vertical;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+  outline: 2px solid var(--broto-escuro);
+  outline-offset: 1px;
+}
+
+.form-contato .botao {
+  font: inherit;
+  font-weight: 600;
+  border: 0;
+  cursor: pointer;
+  justify-self: start;
+}
+
+/* ===== Página Sobre: chamada final ===== */
+.chamada {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.chamada .secao-texto {
+  margin-bottom: 0;
+}
+
+/* Espaço no fim da página para o botão do WhatsApp não cobrir o rodapé */
+.rodape {
+  padding-bottom: 96px;
+}
+
+/* Menu com 5 itens cabe numa linha no celular */
+@media (max-width: 420px) {
+  .menu {
+    gap: 6px 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  .menu {
+    gap: 6px 10px;
+    font-size: 13px;
+  }
+}

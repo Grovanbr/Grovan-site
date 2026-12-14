@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-12 01:13",
+ "geradoEm": "2026-12-13 23:30",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -10,24 +10,7 @@
     "status": "igual",
     "preco": 129.9
    },
-   "alternativas": [
-    {
-     "loja": "Shopee",
-     "shopee": "1921359156.58273023052",
-     "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
-     "preco": 123.4,
-     "precoAntigo": 129.89,
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mvhuiit9cutc03",
-     "link": "https://s.shopee.com.br/60TqYyankv",
-     "linkProduto": "https://shopee.com.br/product/1921359156/58273023052",
-     "afiliado": true,
-     "vendedor": "BRUDORA...",
-     "comissao": 3.0,
-     "vendas": 17,
-     "semelhanca": 100,
-     "economia": 6.5
-    }
-   ]
+   "alternativas": []
   },
   {
    "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
@@ -35,8 +18,12 @@
    "loja": "Mercado Livre",
    "precoAtual": 27.84,
    "conferencia": {
-    "status": "igual",
-    "preco": 27.84
+    "status": "subiu",
+    "preco": 42.84,
+    "precoAntigo": null,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_683755-MLB112552959736_062026-F.webp",
+    "aplicado": true,
+    "precoAnterior": 27.84
    },
    "alternativas": []
   },
@@ -57,8 +44,8 @@
    "loja": "Shopee",
    "precoAtual": 77.33,
    "conferencia": {
-    "status": "igual",
-    "preco": 77.33
+    "status": "erro",
+    "texto": "A Shopee não achou esse produto no programa de afiliados (pode estar sem comissão ou fora do ar)."
    },
    "alternativas": []
   },
@@ -77,13 +64,14 @@
    "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
    "link": "https://meli.la/2Mg6D1e",
    "loja": "Mercado Livre",
-   "precoAtual": 20.49,
+   "precoAtual": 29.89,
    "conferencia": {
     "status": "subiu",
-    "preco": 33.59,
-    "precoAntigo": null,
+    "preco": 32.29,
+    "precoAntigo": 49.99,
     "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
-    "revisar": true
+    "aplicado": true,
+    "precoAnterior": 29.89
    },
    "alternativas": []
   },
@@ -91,24 +79,27 @@
    "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
    "link": "https://s.shopee.com.br/80EWj2fWSp",
    "loja": "Shopee",
-   "precoAtual": 69.97,
+   "precoAtual": 69.98,
    "conferencia": {
-    "status": "subiu",
-    "preco": 69.98,
-    "precoAntigo": 124.96,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
-    "aplicado": true,
-    "precoAnterior": 69.97
+    "status": "igual",
+    "preco": 69.98
    },
    "alternativas": []
   }
  ],
- "avisos": [],
+ "avisos": [
+  "A Shopee não respondeu na busca de 1 de 7 produtos (NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca). Esses produtos são procurados de novo na próxima procura. Motivo: A API da Shopee está instável agora. Tente de novo em alguns minutos. Detalhe da Shopee: System Error"
+ ],
  "precosAtualizados": [
   {
-   "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
-   "de": 69.97,
-   "para": 69.98
+   "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
+   "de": 27.84,
+   "para": 42.84
+  },
+  {
+   "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
+   "de": 29.89,
+   "para": 32.29
   }
  ],
  "trocasAutomaticas": []

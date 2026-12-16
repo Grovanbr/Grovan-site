@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-16 02:02",
+ "geradoEm": "2026-12-16 17:19",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -7,8 +7,8 @@
    "loja": "Shopee",
    "precoAtual": 129.9,
    "conferencia": {
-    "status": "igual",
-    "preco": 129.9
+    "status": "erro",
+    "texto": "A Shopee não achou esse produto no programa de afiliados (pode estar sem comissão ou fora do ar)."
    },
    "alternativas": []
   },
@@ -16,14 +16,10 @@
    "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
    "link": "https://meli.la/1uWXStd",
    "loja": "Mercado Livre",
-   "precoAtual": 42.84,
+   "precoAtual": 28.7,
    "conferencia": {
-    "status": "baixou",
-    "preco": 28.7,
-    "precoAntigo": 42.84,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_683755-MLB112552959736_062026-F.webp",
-    "aplicado": true,
-    "precoAnterior": 42.84
+    "status": "igual",
+    "preco": 28.7
    },
    "alternativas": [
     {
@@ -40,7 +36,7 @@
      "comissao": 3.0,
      "vendas": 0,
      "semelhanca": 89,
-     "economia": 15.39
+     "economia": 1.25
     }
    ]
   },
@@ -61,8 +57,8 @@
    "loja": "Shopee",
    "precoAtual": 77.33,
    "conferencia": {
-    "status": "erro",
-    "texto": "A Shopee não achou esse produto no programa de afiliados (pode estar sem comissão ou fora do ar)."
+    "status": "igual",
+    "preco": 77.33
    },
    "alternativas": []
   },
@@ -83,27 +79,14 @@
    "loja": "Mercado Livre",
    "precoAtual": 32.29,
    "conferencia": {
-    "status": "igual",
-    "preco": 32.29
+    "status": "baixou",
+    "preco": 18.04,
+    "precoAntigo": 26.99,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
+    "aplicado": true,
+    "precoAnterior": 32.29
    },
-   "alternativas": [
-    {
-     "loja": "Shopee",
-     "shopee": "1765202114.58209345122",
-     "nome": "Loção Deo-hidratante Pele Seca Nivea Soft Milk 400ml",
-     "preco": 24.58,
-     "precoAntigo": null,
-     "imagem": "https://cf.shopee.com.br/file/sg-11134201-820nt-mnd5s0vphfyg95",
-     "link": "https://s.shopee.com.br/907YnceLi8",
-     "linkProduto": "https://shopee.com.br/product/1765202114/58209345122",
-     "afiliado": true,
-     "vendedor": "Drogaria Catarinense",
-     "comissao": 3.0,
-     "vendas": 1,
-     "semelhanca": 59,
-     "economia": 7.71
-    }
-   ]
+   "alternativas": []
   },
   {
    "nome": "Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração",
@@ -120,9 +103,9 @@
  "avisos": [],
  "precosAtualizados": [
   {
-   "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
-   "de": 42.84,
-   "para": 28.7
+   "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
+   "de": 32.29,
+   "para": 18.04
   }
  ],
  "trocasAutomaticas": []

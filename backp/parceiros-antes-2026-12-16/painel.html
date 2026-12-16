@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PMVZFKLL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
+<script>/* Eventos de conversão para o GTM: clique no WhatsApp e no botão de compra */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';var ev=/wa\.me|api\.whatsapp\.com/.test(h)?'grovan_whatsapp':/payhip\.com/.test(h)?'grovan_compra':null;if(ev){(window.dataLayer=window.dataLayer||[]).push({event:ev,link:h,pagina:location.pathname});if(ev==='grovan_whatsapp'&&typeof gtag==='function'){gtag('event','conversion',{send_to:'AW-18571419958/01YzCPflzscdELbCxZdF'});}}},true);</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Painel do parceiro | Grovan</title>
+  <meta name="description" content="Acompanhe as suas indicações, comissões e pagamentos do Programa de Parceiros Grovan.">
+  <meta name="author" content="Cristian Araujo | Grovan">
+  <link rel="canonical" href="https://grovan.com.br/parceiros/painel/">
+  <meta property="og:site_name" content="Grovan">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://grovan.com.br/img/og/indique.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Painel do parceiro | Grovan">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:title" content="Painel do parceiro | Grovan">
+  <meta property="og:description" content="Acompanhe as suas indicações, comissões e pagamentos do Programa de Parceiros Grovan.">
+  <meta property="og:url" content="https://grovan.com.br/parceiros/painel/">
+  <meta property="og:type" content="website">
+  <script>
+    try {
+      var tema = localStorage.getItem("grovan-tema");
+      if (!tema) tema = matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro";
+      document.documentElement.dataset.tema = tema;
+    } catch (e) {}
+  </script>
+  <link rel="icon" href="../../img/grovan-perfil-icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/inicio.css">
+  <link rel="stylesheet" href="../../calculadoras/calc.css">
+    <style>
+    .i-cartao .pp-num,.pp-num{font-family:var(--fonte-titulo);font-size:28px;font-weight:800;color:var(--verde-texto);margin:4px 0 0}
+    .pp-barra{height:12px;border-radius:999px;background:var(--areia-escura);overflow:hidden;margin:10px 0 6px}
+    .pp-barra span{display:block;height:100%;background:var(--broto);border-radius:999px}
+    .pp-tabela{width:100%;border-collapse:collapse;font-size:14.5px}
+    .pp-tabela th{text-align:left;font-weight:600;color:var(--cinza);padding:8px 6px;border-bottom:1px solid var(--borda)}
+    .pp-tabela td{padding:10px 6px;border-bottom:1px solid var(--borda);vertical-align:top}
+    .pp-tabela td.v,.pp-tabela th.v{text-align:right;white-space:nowrap}
+    .pp-selo{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--areia-escura);color:var(--verde-texto);white-space:nowrap}
+    .pp-selo.ok{background:var(--broto);color:#1F3A0E}
+    .pp-selo.espera{background:#FBEFD9;color:#8A5300}
+    .pp-link code{display:block;overflow-wrap:anywhere;background:var(--areia);border:1px solid var(--borda);border-radius:12px;padding:10px 12px;font-size:13px}
+    .pp-vazio{color:var(--cinza);font-size:14.5px;margin:6px 0 0}
+    .pp-rolar{overflow-x:auto}
+    .pp-aviso{background:#FBEFD9;color:#6B4400;border-radius:14px;padding:14px 16px;line-height:1.55}
+    .pp-imgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+    .pp-img{display:grid;gap:10px}
+    .pp-img canvas{width:100%;height:auto;border-radius:14px;border:1px solid var(--borda);display:block}
+    .pp-chave{font-family:ui-monospace,Consolas,monospace;font-size:16px;font-weight:700;letter-spacing:.04em;background:var(--areia);border:1px solid var(--borda);border-radius:12px;padding:12px 14px;overflow-wrap:anywhere}
+    .pp-clientes{display:grid;gap:14px}
+    .pp-filtros{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end;margin:6px 0 10px}
+    .pp-filtros label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--cinza)}
+    .pp-filtros select,.pp-filtros input{font:inherit;font-size:14px;padding:8px 10px;border:1.5px solid var(--borda);border-radius:10px;background:var(--areia);color:var(--grafite);min-width:130px}
+    .pp-resumo{margin:0 0 8px;font-size:14px}
+    .pp-formula{background:var(--areia);border-radius:12px;padding:12px 14px;line-height:1.6}
+    .pp-cliente{border:1px solid var(--borda);border-radius:16px;padding:16px 18px;background:var(--areia)}
+    .pp-cliente-topo{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin-bottom:8px}
+    .pp-cliente-topo h3{margin:0;font-family:var(--fonte-titulo);font-size:18px;color:var(--verde-texto)}
+    .pp-comp{border:0;background:none;padding:0;color:var(--verde-texto);font:inherit;font-size:13.5px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+    #comp-janela::backdrop{background:rgba(12,20,17,.55)}
+    [data-tema="escuro"] .pp-cliente{background:rgba(255,255,255,.04)}
+    [data-tema="escuro"] .pp-cliente-topo h3,[data-tema="escuro"] .pp-comp{color:var(--broto)}
+    [data-tema="escuro"] .i-cartao .pp-num,[data-tema="escuro"] .pp-num{color:var(--broto)}
+    [data-tema="escuro"] .pp-aviso,[data-tema="escuro"] .pp-selo.espera{background:rgba(240,183,90,.15);color:#F0B75A}
+  </style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PMVZFKLL"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+  <!-- ===== Cabeçalho (igual em todas as páginas) ===== -->
+  <div class="barra-parceiros"><div class="container"><span>Ganhe dinheiro indicando a Grovan</span><a class="cab-btn cab-btn-lima ativo" href="../../parceiros/">Indique e ganhe 10%</a><a class="cab-btn" href="../../contadores/">Para contadores</a></div></div>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a href="../../">
+        <img src="../../img/grovan-logo.png" alt="Grovan" class="logo logo-tema-claro">
+        <img src="../../img/grovan-logo-claro.png" alt="Grovan" class="logo logo-tema-escuro">
+      </a>
+      <div class="cabecalho-direita">
+        <nav class="menu" aria-label="Menu principal">
+          <a href="../../">Início</a>
+          <a href="../../servicos/">Serviços</a>
+        <a href="../../portfolio/">Portfólio</a>
+          <a href="../../calculadoras/">Ferramentas grátis</a>
+          <a href="../../sobre/">Sobre</a>
+          <a href="../../contato/">Contato</a>
+        </nav>
+        <button type="button" class="botao-tema" aria-label="Mudar para o tema escuro" aria-pressed="false">
+          <svg class="icone-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <svg class="icone-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagina-topo">
+      <div class="container">
+        <span class="etiqueta">Programa de Parceiros</span>
+        <h1 id="pp-titulo">Painel do parceiro</h1>
+        <p class="inicio-texto" id="pp-sub">Entre com o seu código e o seu PIN para ver as suas indicações, quanto vai receber, quando cai e o que já foi pago.</p>
+      </div>
+    </section>
+
+    <section class="secao-compacta" id="pp-entrar">
+      <div class="container">
+        <div class="calc">
+          <div class="calc-caixa calc-texto" style="max-width:none">
+            <h2 style="margin-top:0">O que você vê aqui</h2>
+            <ul class="calc-lista-check">
+              <li>Os clientes que você indicou e se já fecharam</li>
+              <li>Cada comissão, com a data em que cai no seu Pix e quando foi paga</li>
+              <li>A sua % (50% na campanha, depois 10% e 20%) e quanto falta para subir</li>
+              <li>O kit para divulgar: mensagens e imagens com o seu código</li>
+              <li>Os seus dados: chave Pix, contato e PIN</li>
+            </ul>
+            <p class="calc-fonte">Ainda não é parceiro? <a href="../#cadastro">Cadastre-se aqui</a> (é contabilidade? <a href="../../contadores/#cadastro">cadastro do escritório</a>). Esqueceu o PIN? <a id="pp-ajuda" target="_blank" rel="noopener">Peça ajuda à Grovan</a>.</p>
+          </div>
+          <aside class="calc-caixa">
+            <form id="f" novalidate>
+              <h2>Entrar</h2>
+              <div class="calc-campos">
+                <div class="calc-campo inteiro"><label for="codigo">Seu código</label><div class="calc-entrada"><input id="codigo" type="text" autocomplete="username" placeholder="Ex.: GRV-7K3P9" style="text-transform:uppercase"></div></div>
+                <div class="calc-campo inteiro"><label for="pin">PIN (6 números)</label><div class="calc-entrada"><input id="pin" type="password" inputmode="numeric" maxlength="6" autocomplete="current-password"></div></div>
+                <label class="calc-check inteiro"><input type="checkbox" id="lembrar" checked> <span>Lembrar o meu código neste aparelho</span></label>
+                <p class="calc-erro inteiro" id="erro" hidden></p>
+                <div class="inteiro"><button class="calc-botao" type="submit" id="enviar">Ver meu painel</button></div>
+              </div>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div id="pp-painel" hidden>
+      <section class="secao-compacta" id="pp-pendente" hidden>
+        <div class="container"><p class="pp-aviso"><b>Seu cadastro está em análise.</b> Você já pode ver o seu código e o kit. O link de indicação passa a funcionar assim que a Grovan aprovar.</p></div>
+      </section>
+
+      <section class="secao-compacta">
+        <div class="container">
+          <div class="i-grade" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+            <article class="i-cartao"><h3>A receber</h3><p class="pp-num" id="t-receber">R$ 0,00</p><p id="t-proximo">Sem pagamentos agendados.</p></article>
+            <article class="i-cartao"><h3>Já pago no seu Pix</h3><p class="pp-num" id="t-recebido">R$ 0,00</p><p id="t-ultimo">Nenhum pagamento ainda.</p></article>
+            <article class="i-cartao"><h3>Ganhos no ano</h3><p class="pp-num" id="t-ano">R$ 0,00</p><p>Comissões e bônus de janeiro até hoje.</p></article>
+          </div>
+          <p class="pp-aviso" id="pp-sem-pix" style="margin-top:14px" hidden><b>Cadastre a sua chave Pix</b> em "Meus dados", lá embaixo, para receber as comissões.</p>
+        </div>
+      </section>
+
+      <section class="secao-compacta" id="como">
+        <div class="container">
+          <div class="calc-caixa calc-texto" style="max-width:none">
+            <h2 style="margin-top:0">Como a sua comissão é calculada</h2>
+            <p>Você só traz o cliente: atendimento, dúvidas, projeto e cobrança são todos com a Grovan. Quando o cliente paga, a comissão é calculada sobre o que a Grovan recebeu de verdade:</p>
+            <p class="pp-formula"><b>Valor pago pelo cliente</b> − <b>taxa do cartão</b> (se houver) = <b>base</b> → <b>base × sua %</b> = <b>sua comissão</b></p>
+            <div class="i-grade" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:6px">
+              <article class="i-cartao"><h3>Pagou no Pix</h3><p>Site de R$ 830 pago no Pix. Pix não tem taxa: base R$ 830.<br><b>10% = R$ 83,00</b></p></article>
+              <article class="i-cartao"><h3>Pagou no cartão</h3><p>Site de R$ 830 no cartão, com taxa de R$ 41,50 (exemplo; a taxa real aparece na sua lista): base R$ 788,50.<br><b>10% = R$ 78,85</b></p></article>
+              <article class="i-cartao" id="como-camp"><h3>Campanha de lançamento</h3><p>Nos seus <b>10 primeiros clientes</b>, a primeira compra de cada um rende <b>50%</b>. Site de R$ 830 no Pix:<br><b>50% = R$ 415,00</b></p></article>
+              <article class="i-cartao"><h3>Plano mensal</h3><p>Cliente fechou um plano de R$ 400 por mês: você ganha <b>metade da sua %</b>, <b>todo mês</b>, enquanto ele pagar. Se for um dos seus 10 primeiros: 50% ÷ 2 = 25%.<br><b>25% = R$ 100,00 por mês</b></p></article>
+            </div>
+            <p class="pp-aviso" id="camp-status" style="margin-top:14px" hidden></p>
+            <ul class="calc-lista-check" style="margin-top:14px">
+              <li><b>Planos mensais:</b> metade da sua % em cada mês pago, todo mês, enquanto o cliente continuar. Na campanha, 25%; com 10%, 5%; com 20%, 10%.</li>
+              <li><b>Depois da campanha:</b> 10% em cada compra. A partir do seu <b>11º cliente</b>, a comissão sobe para <b>20%</b>. E a Grovan aumenta a sua % conforme o seu desempenho. Compras novas de um cliente seu também geram comissão.</li>
+              <li><b>Bônus:</b> R$ 20 na primeira indicação paga (serviço a partir de R$ 200) e R$ 50 no mês em que você fechar 3 indicações pagas.</li>
+              <li><b>Quando cai:</b> em até 2 dias úteis depois que o cliente paga, na sua chave Pix. Aqui aparece a data prevista e, depois, "Pago em" com o comprovante.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="secao-compacta" id="clientes">
+        <div class="container">
+          <div class="calc-caixa calc-texto" style="max-width:none">
+            <h2 style="margin-top:0">Seus clientes e as compras deles</h2>
+            <p class="calc-fonte" style="margin-top:-4px">Cada compra de um cliente que veio por você aparece aqui: o serviço, o valor, quando o cliente pagou e a sua comissão. Se ele comprar de novo, a nova compra entra na lista.</p>
+            <div id="cl" class="pp-clientes"></div>
+            <p class="pp-vazio" id="cl-vazio" hidden>Ainda não chegou ninguém pelo seu link. Que tal mandar uma mensagem do kit para três pessoas hoje?</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="secao-compacta">
+        <div class="container">
+          <div class="calc-caixa calc-texto" style="max-width:none">
+            <h2 style="margin-top:0">Suas comissões</h2>
+            <div class="pp-filtros" role="group" aria-label="Filtrar comissões">
+              <label>Situação<select id="fc-sit"><option value="">Todas</option><option value="pendente">A receber</option><option value="paga">Pagas</option></select></label>
+              <label>Tipo<select id="fc-tipo"><option value="">Todos</option><option value="campanha">Campanha de lançamento</option><option value="nivel">Comissão normal</option><option value="bonus">Bônus</option></select></label>
+              <label>Cliente<select id="fc-cli"><option value="">Todos</option></select></label>
+              <label>De<input type="date" id="fc-de"></label>
+              <label>Até<input type="date" id="fc-ate"></label>
+              <button type="button" class="pp-comp" id="fc-limpar">Limpar filtros</button>
+            </div>
+            <p class="pp-resumo" id="fc-resumo"></p>
+            <div class="pp-rolar"><table class="pp-tabela"><thead><tr><th>Data</th><th>Cliente e serviço</th><th>Como o cliente pagou</th><th class="v">Base</th><th class="v">%</th><th class="v">Comissão</th><th>Situação</th></tr></thead><tbody id="c-lista"></tbody></table></div>
+            <p class="pp-vazio" id="c-vazio" hidden>Ainda não há comissões. Quando um cliente indicado pagar, a comissão aparece aqui com a data em que cai no seu Pix.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="secao-compacta">
+        <div class="container">
+          <div class="calc">
+            <div class="calc-caixa calc-texto" style="max-width:none">
+              <h2 style="margin-top:0">Seu nível</h2>
+              <p id="n-texto"></p>
+              <div class="pp-barra" aria-hidden="true"><span id="n-barra" style="width:0"></span></div>
+              <p class="calc-fonte" id="n-nota"></p>
+              <div id="b-box">
+                <h2>Bônus do mês</h2>
+                <p id="b-texto"></p>
+                <div class="pp-barra" aria-hidden="true"><span id="b-barra" style="width:0"></span></div>
+                <p class="calc-fonte" id="b-primeira"></p>
+              </div>
+            </div>
+            <aside class="calc-caixa">
+              <h2 style="margin-top:0">Seu código e seu link</h2>
+              <p style="margin:0 0 8px;font-family:var(--fonte-titulo);font-size:28px;font-weight:800;letter-spacing:.04em;color:var(--verde-texto)" id="l-codigo"></p>
+              <div class="pp-link"><code id="l-link"></code></div>
+              <div class="calc-campos" style="margin-top:12px">
+                <div class="inteiro"><button class="calc-botao" type="button" id="l-copiar">Copiar link</button></div>
+              </div>
+              <p class="calc-fonte" style="margin-top:12px">Quem abre o seu link vê que foi indicado por você e pode fazer o check-up grátis do negócio. Se deixar o contato no site, fica no seu nome.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="secao-compacta" id="pp-raiox" hidden>
+        <div class="container">
+          <div class="calc-caixa calc-texto" style="max-width:none">
+            <h2 style="margin-top:0">Raio-X Fiscal completo do escritório</h2>
+            <div id="rx-corpo"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="secao-compacta" id="kit">
+        <div class="container">
+          <div class="calc-caixa calc-texto" style="max-width:none">
+            <h2 style="margin-top:0">Kit para divulgar</h2>
+            <p>Tudo já com o seu código. Escolha, copie ou baixe e mande.</p>
+            <h2>1. Mensagens prontas para o WhatsApp</h2>
+            <div id="pp-msgs" class="i-grade" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))"></div>
+            <h2>2. Imagens para o status</h2>
+            <p>Baixe e poste no status do WhatsApp ou do Instagram. Na legenda, cole a mensagem "Para status e grupos", que leva o seu link.</p>
+            <div class="pp-imgs" id="pp-imgs"></div>
+            <h2>3. Quem procurar</h2>
+            <ul class="calc-lista-check" id="pp-quem"></ul>
+            <h2>4. Como puxar o assunto</h2>
+            <ul class="calc-lista-check">
+              <li><b>Comece pela dor, não pela Grovan.</b> "Você ainda emite nota na mão?", "Sua loja já vende pela internet?", "Teve nota rejeitada esse mês?"</li>
+              <li><b>Ofereça o check-up grátis.</b> É um presente: 2 minutos e a pessoa recebe uma nota do negócio e os próximos passos. Ninguém perde nada.</li>
+              <li><b>Mande o link, não o número.</b> Pelo link a indicação fica no seu nome automaticamente.</li>
+              <li><b>Uma pessoa por vez.</b> Mensagem individual converte muito mais do que disparo em grupo.</li>
+              <li><b>Sem promessas.</b> Preço e prazo quem passa é a Grovan, depois de entender o caso.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="secao-compacta" id="dados">
+        <div class="container">
+          <div class="calc">
+            <div class="calc-caixa calc-texto" style="max-width:none">
+              <h2 style="margin-top:0">Meus dados</h2>
+              <p>A comissão é paga na chave Pix cadastrada aqui. Para trocar o PIN, preencha os dois campos de PIN novo.</p>
+              <p class="calc-fonte">Dúvida sobre algum valor ou precisa de ajuda? <a id="duvida" target="_blank" rel="noopener">Fale com a Grovan no WhatsApp</a>. · <a href="#" id="sair">Sair do painel</a></p>
+            </div>
+            <aside class="calc-caixa">
+              <form id="fd" novalidate>
+                <div class="calc-campos">
+                  <div class="calc-campo inteiro"><label for="d-pix">Chave Pix</label><div class="calc-entrada"><input id="d-pix" type="text" autocomplete="off"></div></div>
+                  <div class="calc-campo inteiro"><label for="d-wa">WhatsApp</label><div class="calc-entrada"><input id="d-wa" type="text" inputmode="tel" autocomplete="off"></div></div>
+                  <div class="calc-campo inteiro"><label for="d-email">E-mail</label><div class="calc-entrada"><input id="d-email" type="email" autocomplete="off"></div></div>
+                  <div class="calc-campo"><label for="d-cidade">Cidade</label><div class="calc-entrada"><input id="d-cidade" type="text" autocomplete="off"></div></div>
+                  <div class="calc-campo"><label for="d-uf">Estado</label><div class="calc-entrada"><select id="d-uf"><option value="">UF</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option></select></div></div>
+                  <div class="calc-campo"><label for="d-pin">PIN novo (opcional)</label><div class="calc-entrada"><input id="d-pin" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"></div></div>
+                  <div class="calc-campo"><label for="d-pin2">Repita o PIN novo</label><div class="calc-entrada"><input id="d-pin2" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"></div></div>
+                  <p class="calc-erro inteiro" id="d-erro" hidden></p>
+                  <p class="calc-fonte inteiro" id="d-ok" hidden style="color:var(--broto-escuro);font-weight:600">Dados salvos.</p>
+                  <div class="inteiro"><button class="calc-botao" type="submit" id="d-salvar">Salvar meus dados</button></div>
+                </div>
+              </form>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </div>
+    <dialog id="comp-janela" aria-labelledby="comp-titulo" style="border:0;border-radius:20px;padding:0;width:min(720px,94vw);max-height:92vh;background:var(--superficie);color:var(--grafite)">
+      <div style="display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--borda)"><h2 id="comp-titulo" style="margin:0;flex:1;font-family:var(--fonte-titulo);font-size:18px">Comprovante do Pix</h2><button type="button" class="calc-botao" id="comp-fechar" style="width:auto;padding:8px 14px">Fechar</button></div>
+      <div id="comp-corpo" style="padding:16px 18px;overflow:auto;max-height:calc(92vh - 140px)"></div>
+      <div style="padding:12px 18px;border-top:1px solid var(--borda)"><a class="calc-botao" id="comp-baixar" style="display:inline-block;width:auto;text-decoration:none;text-align:center" download>Baixar comprovante</a></div>
+    </dialog>
+  </main>
+
+  <!-- ===== Rodapé (igual em todas as páginas) ===== -->
+  <footer class="rodape-fino">
+    <div class="container">
+      <img src="../../img/grovan-logo-claro.png" alt="Grovan">
+      <nav aria-label="Links do rodapé">
+        <a href="../../servicos/">Serviços</a>
+        <a href="../../portfolio/">Portfólio</a>
+        <a href="../../calculadoras/">Ferramentas grátis</a>
+        <a href="../../parceiros/">Indique e ganhe 10%</a>
+        <a href="../../contadores/">Para contadores</a>
+        <a href="../../contato/">Contato</a>
+      </nav>
+      <span>© 2026 Grovan · <a href="../../privacidade/">Privacidade</a></span>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5511945426510?text=Ol%C3%A1%2C%20vim%20pelas%20calculadoras%20da%20Grovan!" target="_blank" rel="noopener" class="botao-whatsapp" aria-label="Fale com a Grovan no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path class="whats-fone" d="M9.2 7.8c.3 0 .5 0 .7.5l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.1.2-.2.3 0 .6.5.9 1.3 1.7 2.2 2.2.3.2.5.1.6 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .9-.7 1.7-1.6 1.8-1 .1-2.4-.3-4-1.7-1.5-1.3-2.3-2.8-2.4-3.9-.1-1 .5-2 1.2-2.9z"/></svg>
+    <span class="botao-whatsapp-texto">Fale no WhatsApp</span>
+  </a>
+  <a href="../../atendimento/" class="botao-orcamento" aria-label="Pedir orçamento">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11l2 2 4-4M9 17h6"/></svg>
+    <span class="botao-orcamento-texto">Pedir orçamento</span>
+  </a>
+
+  <script src="../../js/tema.js"></script>
+  <script src="../../js/notificacoes.js"></script>
+  <script src="../../calculadoras/calc.js"></script>
+  <script>
+  (function(){
+    const URL_SB="https://gemsxocgwkpkgapgflkt.supabase.co",KEY="sb_publishable_CIgMVDHTDKmTEfzttKyCqA_WktHZV13",WA="5511945426510";
+    const $=id=>document.getElementById(id);
+    const brl=v=>Number(v||0).toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+    const dt=d=>{if(!d)return"";const [a,m,di]=String(d).slice(0,10).split("-");return di+"/"+m+"/"+a};
+    const esc=t=>String(t??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+    const hoje=()=>{const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)};
+    const ETAPA={lead:"Conversando com a Grovan",negociando:"Em negociação",cliente:"Cliente, ainda não pagou",perdido:"Não fechou"};
+    const QUEM={afiliado:["Lojistas do seu bairro e da sua cidade: roupa, calçado, mercado, pet shop, farmácia, ótica, autopeças","Quem vende pelo Instagram ou WhatsApp e ainda não tem site ou loja online","MEIs e prestadores de serviço: salão, oficina, clínica, restaurante, delivery","Quem reclama de nota fiscal, de sistema ou de perder tempo digitando pedido","Grupos de comerciantes, associação comercial, feiras e eventos de empreendedores"],
+                contabilidade:["Clientes do Simples que vendem bebidas, cosméticos, remédios, autopeças ou material de construção (rode o Raio-X antes)","Clientes que vivem com nota rejeitada ou cadastro fiscal errado","Clientes que mandam XML e relatório atrasados todo mês","Clientes que ainda não têm site, loja online ou sistema de gestão","Clientes novos, na abertura da empresa: já começam organizados"]};
+    const ajuda=m=>"https://wa.me/"+WA+"?text="+encodeURIComponent(m);
+    $("pp-ajuda").href=ajuda("Olá! Sou parceiro da Grovan e preciso de ajuda com o meu PIN do painel.");
+    try{const c=localStorage.getItem("grovan-parceiro-codigo");if(c)$("codigo").value=c}catch(e){}
+    let SESS=null,ULT=null;
+    async function rpc(nome,corpo){
+      const r=await fetch(URL_SB+"/rest/v1/rpc/"+nome,{method:"POST",headers:{"content-type":"application/json",apikey:KEY,authorization:"Bearer "+KEY},body:JSON.stringify(corpo)});
+      if(!r.ok)throw new Error("Não foi possível falar com o servidor agora. Tente de novo em instantes.");
+      return r.json();
+    }
+    async function entrar(cod,pin,lembrar){
+      const d=await rpc("parceiro_portal",{p_codigo:cod,p_pin:pin});
+      if(!d||d.erro)throw new Error((d&&d.erro)||"Código ou PIN incorretos.");
+      SESS={c:cod,p:pin};
+      try{if(lembrar)localStorage.setItem("grovan-parceiro-codigo",cod);else localStorage.removeItem("grovan-parceiro-codigo")}catch(e){}
+      mostrar(d);
+    }
+    $("f").addEventListener("submit",async e=>{
+      e.preventDefault();$("erro").hidden=true;
+      const cod=$("codigo").value.trim().toUpperCase(),pin=$("pin").value.trim();
+      if(cod.length<4){$("erro").textContent="Digite o seu código.";$("erro").hidden=false;return}
+      if(!/^\d{6}$/.test(pin)){$("erro").textContent="O PIN tem 6 números.";$("erro").hidden=false;return}
+      $("enviar").disabled=true;$("enviar").textContent="Entrando...";
+      try{await entrar(cod,pin,$("lembrar").checked)}catch(err){$("erro").textContent=err.message;$("erro").hidden=false}
+      finally{$("enviar").disabled=false;$("enviar").textContent="Ver meu painel";$("pin").value=""}
+    });
+    // acabou de se cadastrar: entra direto
+    try{const s=JSON.parse(sessionStorage.getItem("grovan-parceiro-entrar")||"null");sessionStorage.removeItem("grovan-parceiro-entrar");if(s&&s.c&&s.p)entrar(s.c,s.p,true).catch(err=>{$("erro").textContent=err.message;$("erro").hidden=false})}catch(e){}
+
+    function mostrar(d){
+      ULT=d;const p=d.parceiro,n=d.nivel||{},b=d.bonus,t=d.totais||{},dd=p.dados||{};
+      const link=p.link||("https://grovan.com.br/indicacao/?c="+p.codigo);
+      const curto="grovan.com.br/i?c="+p.codigo;
+      $("pp-titulo").textContent="Olá, "+String(p.nome||"").split(" ")[0]+"!";
+      $("pp-sub").textContent=(p.escritorio?p.escritorio+" · ":"")+"Aqui está tudo sobre as suas indicações. Os valores são atualizados assim que o cliente paga e quando a Grovan faz o Pix.";
+      $("pp-entrar").hidden=true;$("pp-painel").hidden=false;$("pp-pendente").hidden=p.status!=="pendente";
+      $("t-receber").textContent=brl(t.a_receber);$("t-recebido").textContent=brl(t.recebido);$("t-ano").textContent=brl(t.ano);
+      const cs=d.comissoes||[];
+      const pend=cs.filter(c=>c.status==="pendente").sort((a,b2)=>String(a.vencimento).localeCompare(String(b2.vencimento)));
+      const pagas=cs.filter(c=>c.status==="paga").sort((a,b2)=>String(b2.pago_em).localeCompare(String(a.pago_em)));
+      $("t-proximo").textContent=pend.length?("Próximo Pix: "+brl(pend[0].valor)+" até "+dt(pend[0].vencimento)+"."):"Sem pagamentos agendados.";
+      $("t-ultimo").textContent=pagas.length?("Último: "+brl(pagas[0].valor)+" em "+dt(pagas[0].pago_em)+"."):"Nenhum pagamento ainda.";
+      $("pp-sem-pix").hidden=!!dd.pix;
+      // pagamentos
+      const sit=c=>{if(c.status==="paga")return'<span class="pp-selo ok">Pago em '+dt(c.pago_em)+'</span>'+(c.arquivo?'<br><button type="button" class="pp-comp" data-arquivo="'+esc(c.arquivo)+'">Ver comprovante</button>':"")+(c.comprovante?'<br><span class="calc-fonte">ID do Pix: '+esc(c.comprovante)+'</span>':"");
+        const atrasado=c.vencimento&&c.vencimento<hoje();return'<span class="pp-selo espera">'+(atrasado?"Sendo pago (previsto "+dt(c.vencimento)+")":"Vai cair até "+dt(c.vencimento))+'</span>'};
+      COMS=cs;SIT=sit;
+      const clis=[...new Map(cs.filter(c=>c.cliente_id).map(c=>[c.cliente_id,String(c.descricao).split(" · ")[0]])).entries()];
+      $("fc-cli").innerHTML='<option value="">Todos</option>'+clis.map(([id,n])=>'<option value="'+esc(id)+'">'+esc(n)+'</option>').join("");
+      filtrarComissoes();
+      // campanha de lançamento
+      const cp=d.campanha;
+      if(cp){$("como-camp").hidden=false;$("camp-status").hidden=false;const u=Math.min(cp.usados||0,cp.clientes),r=cp.clientes-u;
+        $("camp-status").innerHTML=r>0?("<b>Campanha de lançamento:</b> você já usou "+u+" de "+cp.clientes+". Ainda faltam <b>"+r+(r===1?" cliente":" clientes")+"</b> com "+Number(cp.taxa)+"% na primeira compra."):("<b>Campanha de lançamento:</b> os seus "+cp.clientes+" clientes com "+Number(cp.taxa)+"% já foram usados. Agora valem os níveis normais.")}
+      else{$("como-camp").hidden=true;$("camp-status").hidden=true}
+      // nível e bônus
+      const ind=n.indicacoes_pagas_ano||0,pal=ind===1?"cliente que já pagou":"clientes que já pagaram",anoTxt=n.contagem==="ano"?" este ano":"";
+      const tx=Number(n.taxa_proxima),txm=Math.round(tx*Number(n.mensal_fator||1)*100)/100;
+      if(n.personalizada!=null&&Number(n.personalizada)>=tx){$("n-texto").innerHTML="Você tem <b>"+ind+"</b> "+pal+anoTxt+". Pelo seu desempenho, a Grovan aumentou a sua comissão para <b>"+tx+"%</b> em cada nova compra ("+txm+"% por mês nos planos mensais).";$("n-barra").style.width="100%"}
+      else if(n.proximo){$("n-texto").innerHTML="Você tem <b>"+ind+"</b> "+pal+anoTxt+". Fora da campanha, cada compra rende <b>"+tx+"%</b> ("+txm+"% por mês nos planos mensais). Faltam <b>"+n.proximo.faltam+(n.proximo.faltam===1?" cliente":" clientes")+"</b> para subir para <b>"+n.proximo.taxa+"%</b>.";$("n-barra").style.width=Math.min(100,Math.round(ind/Math.max(ind+n.proximo.faltam,1)*100))+"%"}
+      else{$("n-texto").innerHTML="Você tem <b>"+ind+"</b> "+pal+anoTxt+" e já está no nível de <b>"+tx+"%</b> em cada nova compra ("+txm+"% por mês nos planos mensais).";$("n-barra").style.width="100%"}
+      $("n-nota").textContent=(n.contagem==="ano"?"O nível conta os clientes que pagaram de janeiro a dezembro. ":"O nível conta todos os seus clientes que já pagaram. ")+"A Grovan também aumenta a sua % conforme o seu desempenho.";
+      if(b){$("b-box").hidden=false;const q=b.mes_qtd||0,m=b.mes_meta||3;
+        $("b-texto").innerHTML=q>=m?("Parabéns! Você bateu a meta deste mês e ganhou <b>"+brl(b.mes_valor)+"</b> de bônus."):("Este mês: <b>"+q+" de "+m+"</b> indicações pagas. Faltam <b>"+(m-q)+"</b> para ganhar <b>"+brl(b.mes_valor)+"</b> extras.");
+        $("b-barra").style.width=Math.min(100,Math.round(q/m*100))+"%";
+        $("b-primeira").textContent=b.primeira_recebida?"Bônus da primeira indicação: já conquistado.":("Bônus da primeira indicação: "+brl(b.primeira_valor)+" quando o primeiro cliente pagar um serviço a partir de "+brl(b.primeira_minimo)+".");
+      }else $("b-box").hidden=true;
+      // código e link
+      $("l-codigo").textContent=p.codigo;$("l-link").textContent=link;
+      $("duvida").href=ajuda("Olá! Sou o parceiro "+p.codigo+" e tenho uma dúvida.");
+      // Raio-X (contabilidades)
+      if(p.raiox){$("pp-raiox").hidden=false;const r=p.raiox;
+        $("rx-corpo").innerHTML=r.chave?('<p>A sua licença completa está liberada. No Raio-X, abra a opção de liberar a versão completa e cole esta chave:</p><div class="pp-chave" id="rx-chave">'+esc(r.chave)+'</div><div class="calc-campos" style="margin-top:12px"><div><button class="calc-botao" type="button" id="rx-copiar">Copiar a chave</button></div><div><a class="calc-botao" style="display:block;text-align:center;text-decoration:none;background:var(--broto);color:#1F3A0E" href="../../raio-x/#baixar">Baixar o Raio-X</a></div></div><p class="calc-fonte">Uso exclusivo do escritório. Os XMLs ficam no seu computador.</p>')
+          :r.pedido_em?('<p>Sua chave da licença completa está sendo preparada e aparece aqui em até 1 dia útil (pedido em '+dt(r.pedido_em)+'). Enquanto isso, você já pode <a href="../../raio-x/#baixar">baixar o Raio-X</a> e testar com até 300 notas.</p>')
+          :('<p>Escritório parceiro tem a licença completa grátis.</p><button class="calc-botao" type="button" id="rx-pedir" style="width:auto">Quero a minha chave</button>');
+        $("rx-copiar")?.addEventListener("click",async e=>{await copiar(r.chave);e.target.textContent="Chave copiada!"});
+        $("rx-pedir")?.addEventListener("click",async()=>{try{const x=await rpc("parceiro_atualizar",{p_codigo:SESS.c,p_pin:SESS.p,p_dados:{pedir_raiox:true}});if(x.erro)throw new Error(x.erro);await recarregar()}catch(e){alert(e.message)}});
+      }else $("pp-raiox").hidden=true;
+      // kit
+      const MSGS=[
+        ["Para qualquer pessoa","Conhece a Grovan? Eles fazem site, loja online, sistema e resolvem nota fiscal para pequenos negócios, tudo pelo WhatsApp. Dá para fazer um check-up grátis do negócio em 2 minutos. É por este link: "+link],
+        ["Para quem tem loja ou negócio","Oi! Se você quer vender mais pela internet, ter um site ou loja online, ou organizar as notas fiscais, recomendo a Grovan. Atendimento humano e preço que cabe para pequeno negócio. Faz o check-up grátis por aqui: "+link],
+        ["Para quem está com nota rejeitada","Nota fiscal rejeitada? A Grovan resolve no mesmo dia e você só paga se a nota for autorizada. Manda o print do erro por este link: "+link],
+        ["Para status e grupos","Precisa de site, loja online ou ajuda com nota fiscal? Indico a Grovan 👉 "+link+" (código "+p.codigo+")"]
+      ];
+      if(p.tipo==="contabilidade")MSGS.splice(1,1,["Para os clientes do escritório","Olá! Aqui é do escritório "+(p.escritorio||"")+". Para a parte de sistema, Bling, notas e loja online, trabalhamos com a Grovan, que cuida disso para os nossos clientes. Pelo nosso link você tem 10% de desconto no primeiro serviço: "+link]);
+      $("pp-msgs").innerHTML=MSGS.map((m,i)=>'<article class="i-cartao"><h3>'+esc(m[0])+'</h3><p style="white-space:pre-wrap">'+esc(m[1])+'</p><div class="calc-campos"><div><button class="calc-botao" type="button" data-copiar="'+i+'">Copiar</button></div><div><a class="calc-botao" style="display:block;text-align:center;text-decoration:none;background:var(--broto);color:#1F3A0E" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(m[1])+'">Enviar</a></div></div></article>').join("");
+      document.querySelectorAll("[data-copiar]").forEach(bt=>bt.addEventListener("click",async()=>{await copiar(MSGS[+bt.dataset.copiar][1]);bt.textContent="Copiada!";setTimeout(()=>bt.textContent="Copiar",2000)}));
+      $("pp-quem").innerHTML=(QUEM[p.tipo]||QUEM.afiliado).map(x=>"<li>"+esc(x)+"</li>").join("");
+      desenharImagens(p.codigo,curto);
+      // clientes
+      const cl=d.clientes||[];
+      const pagCli=v=>{const pg=v.pagamentos||[],ult=pg.length?pg[pg.length-1].data:null,rec=Number(v.recebido||0),val=Number(v.valor||0);
+        if(v.status==="cancelada")return'<span class="pp-selo">Cancelada</span>';
+        if(v.tipo==="mensal")return pg.length?'<span class="pp-selo ok">'+pg.length+(pg.length===1?" mensalidade paga":" mensalidades pagas")+'</span><br><span class="calc-fonte">última em '+dt(ult)+'</span>':'<span class="pp-selo espera">Aguardando o 1º pagamento</span>';
+        if(!pg.length)return'<span class="pp-selo espera">Aguardando pagamento</span>';
+        const formas=[...new Set(pg.map(x=>FORMA[x.forma]||x.forma))].join(" e "),tx=pg.reduce((a,x)=>a+Number(x.taxa||0),0);
+        const det='<br><span class="calc-fonte">'+esc(formas)+(tx>0?" · taxa do cartão −"+brl(tx):"")+'</span>';
+        if(rec>=val-0.005)return'<span class="pp-selo ok">Pago em '+dt(ult)+'</span>'+det+(pg.length>1?'<br><span class="calc-fonte">em '+pg.length+' pagamentos</span>':"");
+        return'<span class="pp-selo espera">Pago '+brl(rec)+' de '+brl(val)+'</span><br><span class="calc-fonte">último em '+dt(ult)+'</span>'};
+      const comVenda=v=>{if(!v.gera_comissao)return'<span class="calc-fonte">Sem comissão</span>';
+        const cs2=(d.comissoes||[]).filter(c=>c.venda_id===v.id&&c.tipo==="comissao");
+        if(!cs2.length)return'<span class="calc-fonte">Sai quando o cliente pagar</span>';
+        const tot=cs2.reduce((a,c)=>a+Number(c.valor),0),pend=cs2.filter(c=>c.status==="pendente"),pg=cs2.filter(c=>c.status==="paga");
+        const tx=[...new Set(cs2.map(c=>Number(c.taxa)).filter(Boolean))];
+        let h=(tx.length?'<span class="pp-selo">'+tx.join("% / ")+'%</span> ':'')+'<b>'+brl(tot)+'</b>';
+        if(pend.length)h+='<br><span class="pp-selo espera">'+brl(pend.reduce((a,c)=>a+Number(c.valor),0))+' cai até '+dt(pend.map(c=>c.vencimento).sort()[0])+'</span>';
+        if(pg.length){h+='<br><span class="pp-selo ok">'+(pend.length?brl(pg.reduce((a,c)=>a+Number(c.valor),0))+" pago em ":"Paga em ")+dt(pg.map(c=>c.pago_em).sort().pop())+'</span>';
+          const arqs=[...new Set(pg.map(c=>c.arquivo).filter(Boolean))];arqs.forEach((a,i)=>{h+='<br><button type="button" class="pp-comp" data-arquivo="'+esc(a)+'">Ver comprovante'+(arqs.length>1?" "+(i+1):"")+'</button>'})}
+        return h};
+      $("cl").innerHTML=cl.map(c=>{const vs=c.vendas||[];return'<article class="pp-cliente"><div class="pp-cliente-topo"><h3>'+esc(c.nome)+'</h3><span><span class="pp-selo'+(c.pagou?" ok":"")+'">'+(c.pagou?(vs.length>1?vs.length+" compras":"Cliente"):esc(ETAPA[c.etapa]||"Conversando com a Grovan"))+'</span> <span class="calc-fonte">desde '+dt(c.desde)+'</span></span></div>'+
+        (vs.length?'<div class="pp-rolar"><table class="pp-tabela"><thead><tr><th>Serviço contratado</th><th>Valor</th><th>Pagamento do cliente</th><th class="v">Sua comissão (%)</th></tr></thead><tbody>'+vs.map(v=>'<tr><td>'+esc(v.descricao)+'<br><span class="calc-fonte">fechado em '+dt(v.data)+'</span></td><td style="white-space:nowrap">'+brl(v.valor)+(v.tipo==="mensal"?"/mês":"")+'</td><td>'+pagCli(v)+'</td><td class="v">'+comVenda(v)+'</td></tr>').join("")+'</tbody></table></div>'
+        :'<p class="pp-vazio" style="margin:0">Ainda sem compra. A Grovan está conversando com este cliente; quando ele fechar, o serviço e o valor aparecem aqui.</p>')+'</article>'}).join("");
+      document.querySelectorAll("[data-arquivo]").forEach(b=>b.addEventListener("click",()=>verComprovante(b.dataset.arquivo)));
+      $("cl-vazio").hidden=cl.length>0;
+      // meus dados
+      $("d-pix").value=dd.pix||"";$("d-wa").value=dd.whatsapp?String(dd.whatsapp).replace(/^55/,""):"";$("d-email").value=dd.email||"";$("d-cidade").value=dd.cidade||"";$("d-uf").value=dd.uf||"";
+      window.scrollTo({top:0,behavior:"smooth"});
+    }
+    let COMS=[],SIT=null;
+    const FORMA={pix:"Pix",infinitepay:"InfinitePay",cartao:"Cartão",boleto:"Boleto",dinheiro:"Dinheiro",outro:"Outro"};
+    const REGRA={campanha:"Campanha de lançamento",nivel:"Comissão normal",fixa:"Comissão combinada"};
+    function filtrarComissoes(){
+      const sit=$("fc-sit").value,tipo=$("fc-tipo").value,cli=$("fc-cli").value,de=$("fc-de").value,ate=$("fc-ate").value;
+      const l=COMS.filter(c=>(!sit||c.status===sit)&&(!tipo||(tipo==="bonus"?c.tipo!=="comissao":c.tipo==="comissao"&&(c.regra||"nivel")===tipo))&&(!cli||c.cliente_id===cli)&&(!de||String(c.data)>=de)&&(!ate||String(c.data)<=ate))
+        .sort((a,b)=>String(b.data).localeCompare(String(a.data)));
+      const tot=l.reduce((a,c)=>a+Number(c.valor),0),pe=l.filter(c=>c.status==="pendente").reduce((a,c)=>a+Number(c.valor),0);
+      $("fc-resumo").innerHTML=l.length?("<b>"+l.length+"</b> "+(l.length===1?"comissão":"comissões")+" · total <b>"+brl(tot)+"</b> · a receber <b>"+brl(pe)+"</b> · já pago <b>"+brl(tot-pe)+"</b>"):"";
+      $("c-lista").innerHTML=l.map(c=>{const ehBonus=c.tipo!=="comissao";const partes=String(c.descricao).split(" · ");
+        const comoPagou=ehBonus?'<span class="calc-fonte">—</span>':(c.forma?'<b>'+esc(FORMA[c.forma]||c.forma)+'</b> · '+brl(c.pago_cliente)+(Number(c.taxa_cartao)>0?'<br><span class="calc-fonte">taxa do cartão: −'+brl(c.taxa_cartao)+'</span>':'<br><span class="calc-fonte">sem taxa</span>'):"");
+        return'<tr><td style="white-space:nowrap">'+dt(c.data)+'</td><td>'+(ehBonus?'<b>'+esc(c.descricao)+'</b> <span class="pp-selo ok">bônus</span>':'<b>'+esc(partes[0])+'</b><br><span class="calc-fonte">'+esc(partes.slice(1).join(" · "))+'</span>'+(c.regra==="campanha"?'<br><span class="pp-selo ok">'+REGRA.campanha+'</span>':""))+'</td><td>'+comoPagou+'</td><td class="v">'+(c.base!=null?brl(c.base):"—")+'</td><td class="v">'+(c.taxa!=null?Number(c.taxa)+"%":"—")+'</td><td class="v"><b>'+brl(c.valor)+'</b></td><td>'+SIT(c)+'</td></tr>'}).join("");
+      $("c-vazio").hidden=l.length>0;$("c-vazio").textContent=COMS.length?"Nenhuma comissão com esses filtros.":"Ainda não há comissões. Quando um cliente indicado pagar, a comissão aparece aqui com a data em que cai no seu Pix.";
+      document.querySelectorAll("#c-lista [data-arquivo]").forEach(b=>b.addEventListener("click",()=>verComprovante(b.dataset.arquivo)));
+    }
+    ["fc-sit","fc-tipo","fc-cli","fc-de","fc-ate"].forEach(id=>$(id).addEventListener("change",filtrarComissoes));
+    $("fc-limpar").addEventListener("click",()=>{["fc-sit","fc-tipo","fc-cli","fc-de","fc-ate"].forEach(id=>$(id).value="");filtrarComissoes()});
+    async function verComprovante(id){
+      const corpo=$("comp-corpo");corpo.innerHTML='<p class="pp-vazio">Abrindo o comprovante...</p>';
+      if(!$("comp-janela").open)$("comp-janela").showModal();
+      try{const r=await rpc("parceiro_comprovante",{p_codigo:SESS.c,p_pin:SESS.p,p_arquivo:id});if(!r||r.erro)throw new Error((r&&r.erro)||"Não foi possível abrir.");
+        const bin=atob(r.dados),bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+        const url=URL.createObjectURL(new Blob([bytes],{type:r.tipo}));
+        $("comp-baixar").href=url;$("comp-baixar").download=r.nome||"comprovante";
+        corpo.innerHTML=r.tipo==="application/pdf"?'<p>O comprovante está em PDF. Clique em "Baixar comprovante" para abrir.</p>':'<img alt="Comprovante do Pix" style="display:block;max-width:100%;height:auto;margin:0 auto;border-radius:10px" src="'+url+'">';
+      }catch(e){corpo.innerHTML='<p class="calc-erro">'+esc(e.message)+'</p>'}
+    }
+    $("comp-fechar").addEventListener("click",()=>$("comp-janela").close());
+    async function recarregar(){if(!SESS)return;const d=await rpc("parceiro_portal",{p_codigo:SESS.c,p_pin:SESS.p});if(d&&!d.erro)mostrar(d)}
+    $("fd").addEventListener("submit",async e=>{
+      e.preventDefault();$("d-erro").hidden=true;$("d-ok").hidden=true;
+      const np=$("d-pin").value.trim(),np2=$("d-pin2").value.trim();
+      if(np||np2){if(!/^\d{6}$/.test(np)){$("d-erro").textContent="O PIN novo precisa ter 6 números.";$("d-erro").hidden=false;return}if(np!==np2){$("d-erro").textContent="Os dois PINs novos estão diferentes.";$("d-erro").hidden=false;return}}
+      const dados={pix:$("d-pix").value.trim(),whatsapp:$("d-wa").value.trim(),email:$("d-email").value.trim(),cidade:$("d-cidade").value.trim(),uf:$("d-uf").value};
+      if(np)dados.novo_pin=np;
+      $("d-salvar").disabled=true;
+      try{const x=await rpc("parceiro_atualizar",{p_codigo:SESS.c,p_pin:SESS.p,p_dados:dados});if(x.erro)throw new Error(x.erro);
+        if(np)SESS.p=np;$("d-pin").value="";$("d-pin2").value="";await recarregar();$("d-ok").hidden=false;$("dados").scrollIntoView({block:"start"})}
+      catch(err){$("d-erro").textContent=err.message;$("d-erro").hidden=false}
+      finally{$("d-salvar").disabled=false}
+    });
+    async function copiar(t){try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove()}}
+    $("l-copiar").addEventListener("click",async()=>{await copiar($("l-link").textContent);$("l-copiar").textContent="Link copiado!";setTimeout(()=>$("l-copiar").textContent="Copiar link",2000)});
+    $("sair").addEventListener("click",e=>{e.preventDefault();SESS=null;ULT=null;$("pp-painel").hidden=true;$("pp-entrar").hidden=false;$("pp-titulo").textContent="Painel do parceiro";$("pp-sub").textContent="Entre com o seu código e o seu PIN.";window.scrollTo({top:0})});
+
+    // ---------- imagens para status (1080 x 1920), geradas no próprio navegador com o código do parceiro
+    const ARTES=[
+      {etq:"SITE E LOJA ONLINE",tit:["Seu negócio","vendendo","na internet"],txt:["Site profissional e loja online","prontos para vender, com","atendimento humano."],fundo:"#0F3D2E",cor:"#F6F5F0",destaque:"#B8E35A"},
+      {etq:"NOTA FISCAL",tit:["Nota","rejeitada?","Resolvida hoje."],txt:["Você manda o print do erro","e só paga se a nota","for autorizada."],fundo:"#B8E35A",cor:"#0F3D2E",destaque:"#0F3D2E"},
+      {etq:"CHECK-UP GRÁTIS",tit:["Como está","o seu","negócio?"],txt:["6 perguntas, 2 minutos:","nota em 4 áreas e os","3 primeiros passos, grátis."],fundo:"#F6F5F0",cor:"#0F3D2E",destaque:"#0F3D2E"}
+    ];
+    function quebra(ctx,texto,max){const ps=texto.split(" ");const ls=[];let l="";for(const p of ps){const t=l?l+" "+p:p;if(ctx.measureText(t).width>max&&l){ls.push(l);l=p}else l=t}if(l)ls.push(l);return ls}
+    async function desenharImagens(cod,curto){
+      try{await document.fonts.ready}catch(e){}
+      const corpo="500 50px Inter, 'Segoe UI', sans-serif";
+      $("pp-imgs").innerHTML=ARTES.map((a,i)=>'<div class="pp-img"><canvas width="1080" height="1920" id="art'+i+'" aria-label="Imagem para status: '+esc(a.tit.join(" "))+'"></canvas><button class="calc-botao" type="button" data-baixar="'+i+'">Baixar imagem</button></div>').join("");
+      ARTES.forEach((a,i)=>{
+        const cv=$("art"+i),x=cv.getContext("2d"),W=1080,H=1920,M=96;
+        x.fillStyle=a.fundo;x.fillRect(0,0,W,H);
+        x.globalAlpha=.16;x.fillStyle=a.fundo==="#B8E35A"?"#0F3D2E":"#B8E35A";x.beginPath();x.arc(W-60,170,330,0,Math.PI*2);x.fill();x.beginPath();x.arc(40,H-520,220,0,Math.PI*2);x.fill();x.globalAlpha=1;
+        x.fillStyle=a.cor;x.font="800 64px Sora, 'Segoe UI', sans-serif";x.textBaseline="alphabetic";x.fillText("Grovan",M,200);
+        x.fillStyle=a.destaque;x.font="700 38px Inter, 'Segoe UI', sans-serif";x.fillText(a.etq,M,430);
+        let tam=132;x.font="800 "+tam+"px Sora, 'Segoe UI', sans-serif";while(tam>80&&Math.max(...a.tit.map(l=>x.measureText(l).width))>W-2*M){tam-=4;x.font="800 "+tam+"px Sora, 'Segoe UI', sans-serif"}x.fillStyle=a.cor;a.tit.forEach((l,k)=>x.fillText(l,M,590+k*Math.round(tam*1.14)));
+        x.font=corpo;x.globalAlpha=.9;a.txt.forEach((l,k)=>x.fillText(l,M,1080+k*72));x.globalAlpha=1;
+        // caixa do código
+        const by=1380,bh=360;x.fillStyle=a.fundo==="#0F3D2E"?"#F6F5F0":"#0F3D2E";
+        x.beginPath();x.roundRect?x.roundRect(M,by,W-2*M,bh,40):x.rect(M,by,W-2*M,bh);x.fill();
+        const tc=a.fundo==="#0F3D2E"?"#0F3D2E":"#F6F5F0";
+        x.fillStyle=tc;x.font="600 40px Inter, 'Segoe UI', sans-serif";x.fillText("Use o meu código de indicação",M+56,by+92);
+        x.fillStyle=a.fundo==="#0F3D2E"?"#0F3D2E":"#B8E35A";x.font="800 104px Sora, 'Segoe UI', sans-serif";x.fillText(cod,M+56,by+210);
+        x.fillStyle=tc;x.font="500 38px Inter, 'Segoe UI', sans-serif";x.fillText(curto,M+56,by+296);
+        x.fillStyle=a.cor;x.font="500 36px Inter, 'Segoe UI', sans-serif";x.globalAlpha=.8;x.fillText("Atendimento humano pelo WhatsApp · grovan.com.br",M,H-110);x.globalAlpha=1;
+      });
+      document.querySelectorAll("[data-baixar]").forEach(bt=>bt.addEventListener("click",()=>{const i=+bt.dataset.baixar;const a=document.createElement("a");a.download="grovan-indicacao-"+cod+"-"+(i+1)+".png";a.href=$("art"+i).toDataURL("image/png");document.body.appendChild(a);a.click();a.remove()}));
+    }
+  })();
+  </script>
+</body>
+</html>

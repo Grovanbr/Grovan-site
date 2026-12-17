@@ -41,8 +41,8 @@ const produtos = [
     categoria: "Beleza",
     link: "https://meli.la/1uWXStd",
     imagem: "https://http2.mlstatic.com/D_NQ_NP_683755-MLB112552959736_062026-F.webp",
-    preco: 42.84,
-    precoAntigo: 0.00,
+    preco: 28.70,
+    precoAntigo: 42.84,
     destaque: true
   },
   {
@@ -83,8 +83,8 @@ const produtos = [
     categoria: "Beleza",
     link: "https://meli.la/2Mg6D1e",
     imagem: "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
-    preco: 32.29,
-    precoAntigo: 49.99,
+    preco: 18.04,
+    precoAntigo: 26.99,
     destaque: false
   },
   {

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PMVZFKLL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
+<script>/* Eventos de conversão para o GTM: clique no WhatsApp e no botão de compra */
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';var ev=/wa\.me|api\.whatsapp\.com/.test(h)?'grovan_whatsapp':/payhip\.com/.test(h)?'grovan_compra':null;if(ev){(window.dataLayer=window.dataLayer||[]).push({event:ev,link:h,pagina:location.pathname});if(ev==='grovan_whatsapp'&&typeof gtag==='function'){gtag('event','conversion',{send_to:'AW-18571419958/01YzCPflzscdELbCxZdF'});}}},true);</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consultor fiscal do produto: NCM, ST, CFOP e impostos | Grovan</title>
+  <meta name="description" content="Pesquise o produto e veja NCM, se tem substituição tributária (CEST), CFOP, CST/CSOSN, ICMS e PIS/COFINS no Simples, Presumido e Real.">
+  <meta name="author" content="Cristian Araujo | Grovan">
+  <link rel="canonical" href="https://grovan.com.br/calculadoras/consultor-fiscal/">
+  <meta property="og:site_name" content="Grovan">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://grovan.com.br/img/og/consultor-fiscal.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Consultor fiscal do produto: NCM, ST, CFOP e impostos | Grovan">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Consultor fiscal do produto: NCM, ST, CFOP e impostos", "description": "Pesquise o produto e veja NCM, se tem substituição tributária (CEST), CFOP, CST/CSOSN, ICMS e PIS/COFINS no Simples, Presumido e Real.", "url": "https://grovan.com.br/calculadoras/consultor-fiscal/", "applicationCategory": "BusinessApplication", "operatingSystem": "Navegador", "inLanguage": "pt-BR", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "provider": {"@type": "Organization", "name": "Grovan", "url": "https://grovan.com.br/"}}</script>
+  <meta property="og:title" content="Consultor fiscal do produto: NCM, ST, CFOP e impostos | Grovan">
+  <meta property="og:description" content="Pesquise o produto e veja NCM, se tem substituição tributária (CEST), CFOP, CST/CSOSN, ICMS e PIS/COFINS no Simples, Presumido e Real.">
+  <meta property="og:url" content="https://grovan.com.br/calculadoras/consultor-fiscal/">
+  <meta property="og:type" content="website">
+  <script>
+    try {
+      var tema = localStorage.getItem("grovan-tema");
+      if (!tema) tema = matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro";
+      document.documentElement.dataset.tema = tema;
+    } catch (e) {}
+  </script>
+  <link rel="icon" href="../../img/grovan-perfil-icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/inicio.css">
+  <link rel="stylesheet" href="../../calculadoras/calc.css">
+<style>
+  .consultor{display:block}
+  .consultor #f .calc-campos{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;align-items:start}
+  .consultor #f .calc-campo,.consultor #f .calc-campo label{text-align:left}
+  .consultor #sug{grid-column:1/-1;margin:0}
+  @media (max-width:760px){.consultor #f .calc-campos{grid-template-columns:1fr}}
+  .consultor .calc-res{margin-top:18px}
+  .consultor #r-linhas{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;border:0}
+  .consultor #r-linhas li{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;gap:4px;padding:14px 16px;border-radius:14px;background:rgba(246,245,240,.07);border:1px solid rgba(184,227,90,.18)}
+  .consultor #r-linhas li span{font-size:12px;letter-spacing:.6px;text-transform:uppercase;opacity:.8}
+  .consultor #r-linhas li b{font-size:16px;text-align:left;white-space:normal}
+  .consultor #r-linhas li.total{border-color:#B8E35A;background:rgba(184,227,90,.12)}
+  .consultor .calc-cta{flex-direction:row;flex-wrap:wrap;gap:10px}
+  .consultor .calc-cta a{flex:1 1 220px;min-height:0}
+  .consultor .calc-res.vazio #r-linhas,.consultor .calc-res.vazio .calc-cta,.consultor .calc-res.vazio #r-destaque{display:none}
+  .consultor .calc-res.vazio{padding-block:18px}
+  .consultor select{min-width:0;width:100%}
+  .sv-calc .calc-campos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:600px){.sv-calc .calc-campos{grid-template-columns:1fr}}
+  .sv-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#B8E35A;color:#1F3A0E;font-weight:700;padding:13px 22px;border-radius:999px;text-decoration:none;margin-top:6px}
+  .sv-cta:hover{filter:brightness(1.06)}
+  .consultor-nota{font-size:11.5px;opacity:.65;margin:12px 0 0;line-height:1.4}
+  .consultor .calc-res.vazio .consultor-nota{display:none}
+  .sv-titulo{font-family:var(--fonte-titulo);color:var(--verde-texto);font-size:clamp(20px,2.4vw,26px);margin-bottom:6px}
+  .sv-sub{color:var(--cinza);margin-bottom:14px}
+  </style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PMVZFKLL"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+  <!-- ===== Cabeçalho (igual em todas as páginas) ===== -->
+  <div class="barra-parceiros"><div class="container"><span>Ganhe dinheiro indicando a Grovan</span><a class="cab-btn cab-btn-lima" href="../../parceiros/">Indique e ganhe 10%</a><a class="cab-btn" href="../../contadores/">Para contadores</a></div></div>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a href="../../">
+        <img src="../../img/grovan-logo.png" alt="Grovan" class="logo logo-tema-claro">
+        <img src="../../img/grovan-logo-claro.png" alt="Grovan" class="logo logo-tema-escuro">
+      </a>
+      <div class="cabecalho-direita">
+        <nav class="menu" aria-label="Menu principal">
+          <a href="../../">Início</a>
+          <a href="../../servicos/">Serviços</a>
+        <a href="../../portfolio/">Portfólio</a>
+          <a href="../../calculadoras/" class="ativo" aria-current="page">Ferramentas grátis</a>
+          <a href="../../sobre/">Sobre</a>
+          <a href="../../contato/">Contato</a>
+        </nav>
+        <button type="button" class="botao-tema" aria-label="Mudar para o tema escuro" aria-pressed="false">
+          <svg class="icone-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <svg class="icone-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagina-topo">
+      <div class="container">
+        <span class="etiqueta">Consulta grátis</span>
+        <h1>Como o seu produto é tributado?</h1>
+        <p class="inicio-texto">Pesquise pelo nome ou NCM. Veja se tem ST, o CFOP certo, o CST ou CSOSN e os impostos no Simples Nacional, Lucro Presumido e Lucro Real.</p>
+      </div>
+    </section>
+    <section class="secao-compacta">
+      <div class="container">
+        <div class="calc consultor">
+          <form class="calc-caixa" id="f" onsubmit="return false">
+            <div class="calc-campos">
+              <div class="calc-campo inteiro"><label for="q">Produto ou NCM</label><div class="calc-entrada"><input id="q" type="search" placeholder="Ex.: pneu, cimento, 3926.30.00" autocomplete="off"></div><small>Digite pelo menos 3 letras ou o NCM e escolha o item da lista.</small></div>
+              <ul id="sug" class="calc-linhas" style="max-height:240px;overflow:auto"></ul>
+              <div class="calc-campo"><label for="uf">Seu estado</label><div class="calc-entrada"><select id="uf" style="width:100%;border:0;background:transparent;font:inherit;padding:10px"><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option selected>SP</option><option>SE</option><option>TO</option></select></div></div>
+              <div class="calc-campo"><label for="reg">Regime tributário</label><div class="calc-entrada"><select id="reg" style="width:100%;border:0;background:transparent;font:inherit;padding:10px"><option value="sn">Simples Nacional</option><option value="lp">Lucro Presumido</option><option value="lr">Lucro Real</option></select></div></div>
+            </div>
+          </form>
+          <aside class="calc-caixa calc-res vazio" id="res" aria-live="polite">
+            <p class="calc-destaque-rotulo" id="r-ncm">Digite o produto ou o NCM e escolha na lista</p>
+            <p class="calc-destaque" id="r-destaque" style="font-size:22px">—</p>
+            <ul class="calc-linhas" id="r-linhas"></ul>
+            <div class="calc-cta">
+              <a id="r-whats" href="https://wa.me/5511945426510" target="_blank" rel="noopener">Quero uma conferência tributária</a>
+              <a class="sec" href="../../calculadoras/cfop/">Consultar CFOP</a>
+            </div>
+            <p class="consultor-nota">* Estimativa pela regra geral. Benefícios do estado e exceções do produto podem mudar o resultado. Confirme com o seu contador.</p>
+          </aside>
+        </div>
+
+        <div class="sv-calc" style="margin-top:22px">
+          <h2 class="sv-titulo">Quer a conferência de todos os seus produtos?</h2>
+          <p class="sv-sub">A gente confere NCM, CEST, CFOP e CST de todo o seu cadastro e corrige no seu sistema. Você recebe o orçamento pelo WhatsApp.</p>
+          <div class="calc-campos" style="max-width:640px">
+            <div class="calc-campo"><label for="qtd-prod">Quantos produtos você tem?</label><div class="calc-entrada"><input id="qtd-prod" type="text" inputmode="numeric" value="200"></div></div>
+            <div class="calc-campo"><label for="sist">Qual sistema usa?</label><div class="calc-entrada"><select id="sist" style="width:100%;border:0;background:transparent;font:inherit;padding:10px"><option>Bling</option><option>Tiny/Olist</option><option>Omie</option><option>Outro sistema</option><option>Planilha</option></select></div></div>
+          </div>
+          <p class="sv-calc-total">Estimativa: <strong id="conf-valor">—</strong></p>
+          <a id="conf-zap" class="sv-cta" href="https://wa.me/5511945426510" target="_blank" rel="noopener">Quero a conferência dos meus produtos</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao-compacta calc-mais">
+      <div class="container">
+        <p style="text-align:center"><a class="sv-cta" href="../../calculadoras/">Ver todas as ferramentas grátis</a></p>
+      </div>
+    </section>
+    <section class="secao-compacta">
+      <div class="container">
+        <div class="fim-cta">
+          <div><span class="fim-cta-etq">Quer que a gente faça isso por você?</span>
+          <h2>Conferimos a tributação de todos os seus produtos</h2>
+          <p>NCM, CEST, CFOP e CST revisados no seu sistema, item por item, para parar de pagar imposto a mais ou correr risco de multa.</p></div>
+          <div class="fim-cta-acoes"><a class="sv-cta" href="https://wa.me/5511945426510?text=Ol%C3%A1%2C%20Grovan%21%20Usei%20a%20consultor%20fiscal%20no%20site%20e%20quero%20ajuda%20com%3A%20conferimos%20a%20tributa%C3%A7%C3%A3o%20de%20todos%20os%20seus%20produtos." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+          <a class="fim-cta-link" href="../../servicos/">Ver serviços e preços</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Rodapé (igual em todas as páginas) ===== -->
+  <footer class="rodape-fino">
+    <div class="container">
+      <img src="../../img/grovan-logo-claro.png" alt="Grovan">
+      <nav aria-label="Links do rodapé">
+        <a href="../../servicos/">Serviços</a>
+        <a href="../../portfolio/">Portfólio</a>
+        <a href="../../calculadoras/">Ferramentas grátis</a>
+        <a href="../../parceiros/">Indique e ganhe 10%</a>
+        <a href="../../contadores/">Para contadores</a>
+        <a href="../../contato/">Contato</a>
+      </nav>
+      <span>© 2026 Grovan · <a href="../../privacidade/">Privacidade</a></span>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5511945426510?text=Ol%C3%A1%2C%20vim%20pelas%20calculadoras%20da%20Grovan!" target="_blank" rel="noopener" class="botao-whatsapp" aria-label="Fale com a Grovan no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path class="whats-fone" d="M9.2 7.8c.3 0 .5 0 .7.5l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.1.2-.2.3 0 .6.5.9 1.3 1.7 2.2 2.2.3.2.5.1.6 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .9-.7 1.7-1.6 1.8-1 .1-2.4-.3-4-1.7-1.5-1.3-2.3-2.8-2.4-3.9-.1-1 .5-2 1.2-2.9z"/></svg>
+    <span class="botao-whatsapp-texto">Fale no WhatsApp</span>
+  </a>
+  <a href="../../atendimento/" class="botao-orcamento" aria-label="Pedir orçamento">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11l2 2 4-4M9 17h6"/></svg>
+    <span class="botao-orcamento-texto">Pedir orçamento</span>
+  </a>
+
+  <script src="../../js/tema.js"></script>
+  <script src="../../js/notificacoes.js"></script>
+  <script src="../../calculadoras/calc.js"></script>
+  <script>
+  (function(){
+  const UF={"AC": 19, "AL": 19, "AP": 18, "AM": 20, "BA": 20.5, "CE": 20, "DF": 20, "ES": 17, "GO": 19, "MA": 22, "MT": 17, "MS": 17, "MG": 18, "PA": 19, "PB": 20, "PR": 19.5, "PE": 20.5, "PI": 21, "RJ": 22, "RN": 20, "RS": 17, "RO": 19.5, "RR": 20, "SC": 17, "SP": 18, "SE": 19, "TO": 20};
+  const $=id=>document.getElementById(id);
+  const so=s=>String(s||"").replace(/\D/g,"");
+  let CEST=null, item=null, TEM_NCM=false;
+  fetch("../../calculadoras/consultor-fiscal/cest.json").then(r=>r.ok?r.json():null).then(d=>{CEST=Array.isArray(d)?d:((d&&d.dados)||[]);TEM_NCM=CEST.some(c=>c.ncm||c.NCM||c.ncms);}).catch(()=>{});
+  // capítulos/posições com PIS/COFINS monofásico (indicação geral, confirmar)
+  const MONO=[["2710","combustíveis"],["2207","álcool combustível"],["3001","medicamentos"],["3002","medicamentos"],["3003","medicamentos"],["3004","medicamentos"],["3303","perfumaria"],["3304","cosméticos"],["3305","produtos de cabelo"],["3307","higiene"],["3401","sabonetes"],["4011","pneus"],["4013","câmaras de ar"],["2201","águas"],["2202","refrigerantes"],["2203","cervejas"],["8708","autopeças"],["8483","autopeças"],["8511","autopeças"],["4016","autopeças"]];
+  const semAc=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+  function cestTexto(desc){ if(!CEST) return []; const ws=semAc(desc).replace(/<[^>]+>/g," ").split(/[^a-z]+/).filter(w=>w.length>4&&!/^(outros|outras|exceto|mesmo|partes|produtos|artigos|demais)$/.test(w)); if(!ws.length) return [];
+    return CEST.map(c=>{const t=" "+semAc(c.descricao).replace(/[^a-z]+/g," ")+" ",sg=semAc(c.segmento);let p=0;ws.forEach(w=>{const st=w.slice(0,Math.max(5,w.length-2));if(new RegExp(" "+st+"[a-z]{0,3} ").test(t))p+=2;if(sg.includes(st))p+=3;});return [p,c];}).filter(x=>x[0]>=2).sort((a,b)=>b[0]-a[0]).slice(0,3).map(x=>x[1].cest+" — "+x[1].descricao.slice(0,70)); }
+  function cestDe(ncm){ if(!CEST) return null; if(!TEM_NCM) return null; const n=so(ncm); return CEST.filter(c=>{const l=[].concat(c.ncm||c.NCM||c.ncms||[]).join(" "); return l.split(/[\s,;]+/).map(so).some(x=>x&&n.startsWith(x));}).map(c=>(c.cest||c.CEST)+" — "+(c.descricao||c.DESCRICAO||c.description||"")); }
+  function mono(ncm){ const n=so(ncm); const m=MONO.find(x=>n.startsWith(x[0])); return m?m[1]:null; }
+  function calc(){ if(!item) return; $("res").classList.remove("vazio");
+    const uf=$("uf").value, reg=$("reg").value, al=UF[uf];
+    const cs=cestDe(item.codigo), mo=mono(item.codigo), st=cs&&cs.length>0;
+    $("r-ncm").textContent="NCM "+item.codigo; $("r-destaque").textContent=item.descricao.slice(0,90);
+    const L=[];
+    if(CEST===null) L.push(["Substituição tributária (ST)","tabela CEST carregando…"]);
+    else if(!TEM_NCM){ const sug=cestTexto(item.descricao); L.push(["Substituição tributária (ST)", sug.length?"Possível ST — confira o CEST":"Não parece ter ST", sug.length>0]); sug.forEach(x=>L.push(["CEST possível",x])); }
+    else L.push(["Substituição tributária (ST)", st?"Sim — CEST "+cs[0]:"Não encontrada para este NCM", st]);
+    if(st){ L.push(["CFOP venda no estado","5405"],["CFOP venda para outro estado","6403 / 6404"],["ICMS na revenda","Já recolhido por ST (confirme o MVA do estado)"],["CST / CSOSN", reg==="sn"?"CSOSN 500":"CST 060"]); }
+    else { L.push(["CFOP venda no estado","5102 (revenda) / 5101 (fabricação)"],["CFOP venda para outro estado","6102 / 6101"],["ICMS interno "+uf, reg==="sn"?"incluso no DAS do Simples":al.toString().replace(".",",")+"% (alíquota geral)"],["ICMS interestadual","12% (7% para N, NE, CO e ES saindo do S/SE; 4% importados)"],["CST / CSOSN", reg==="sn"?"CSOSN 102 (ou 101 com crédito)":"CST 000"]); }
+    if(mo) L.push(["PIS/COFINS", "Possível monofásico ("+mo+"): revenda com alíquota zero, CST 04", true]);
+    else if(reg==="sn") L.push(["PIS/COFINS","Incluso no DAS do Simples"]);
+    else if(reg==="lp") L.push(["PIS/COFINS","0,65% + 3% (cumulativo, CST 01)"]);
+    else L.push(["PIS/COFINS","1,65% + 7,6% com créditos (não cumulativo, CST 01)"]);
+    if(reg==="sn") L.push(["Simples Nacional","Use o simulador para a alíquota efetiva"]);
+    Calc.linhas("r-linhas",L);
+    Calc.whats("r-whats","Olá! Consultei o NCM "+item.codigo+" ("+item.descricao.slice(0,60)+") no consultor fiscal da Grovan. Quero uma conferência tributária dos meus produtos.");
+  }
+  function usarCodigo(cod,desc){item={codigo:cod,descricao:desc||"Produto do NCM "+cod};$("sug").innerHTML="";calc();}
+  function porCodigo(t){const d=so(t).slice(0,8); if(d.length<8) return false;
+    const cod=d.slice(0,4)+"."+d.slice(4,6)+"."+d.slice(6,8);
+    fetch("https://brasilapi.com.br/api/ncm/v1/"+d).then(r=>r.ok?r.json():null).then(x=>usarCodigo(cod,x&&x.descricao)).catch(()=>usarCodigo(cod)); return true;}
+  $("q").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();porCodigo($("q").value);}});
+  $("q").addEventListener("change",()=>{if(!item||!$("q").value.startsWith(item.codigo))porCodigo($("q").value);});
+  let tmr; $("q").addEventListener("input",()=>{clearTimeout(tmr);item=null;const t=$("q").value.trim(); if(so(t).length>=8 && /^[\d.\s-]+/.test(t)){porCodigo(t);return;} if(t.length<3){$("sug").innerHTML="";return;}
+    tmr=setTimeout(()=>{fetch("https://brasilapi.com.br/api/ncm/v1?search="+encodeURIComponent(t)).then(r=>r.json()).then(d=>{const ul=$("sug");ul.innerHTML="";(d||[]).filter(x=>so(x.codigo).length===8).slice(0,25).forEach(x=>{const li=document.createElement("li");li.style.cursor="pointer";li.innerHTML="<span><strong>"+x.codigo+"</strong> — "+x.descricao+"</span>";li.onclick=()=>{item=x;ul.innerHTML="";$("q").value=x.codigo+" "+x.descricao.slice(0,40);calc();};ul.appendChild(li);}); if(!ul.children.length) ul.innerHTML="<li><span>Nada encontrado. Tente outra palavra ou o NCM.</span></li>";}).catch(()=>{$("sug").innerHTML="<li><span>Não foi possível consultar agora. Tente de novo.</span></li>";});},400);});
+  $("uf").addEventListener("change",calc); $("reg").addEventListener("change",calc);
+  })();
+  (function(){const q=document.getElementById("qtd-prod"),si=document.getElementById("sist"),v=document.getElementById("conf-valor"),z=document.getElementById("conf-zap");
+  function up(){const n=Math.max(1,parseInt(String(q.value).replace(/\D/g,""))||0),lotes=Math.ceil(n/100),a=lotes*300,b=lotes*360;
+  v.textContent=a.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0})+" a "+b.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0});
+  const uf=document.getElementById("uf").value,reg=document.getElementById("reg").selectedOptions[0].text;
+  z.href="https://wa.me/5511945426510?text="+encodeURIComponent("Olá! Usei o consultor fiscal da Grovan e quero a conferência tributária de todos os meus produtos.\n• Quantidade: "+n+" produtos\n• Sistema: "+si.value+"\n• Estado: "+uf+"\n• Regime: "+reg+"\n• Estimativa do site: "+v.textContent+"\nPodem me mandar o orçamento?");}
+  [q,si,document.getElementById("uf"),document.getElementById("reg")].forEach(e=>{e.addEventListener("input",up);e.addEventListener("change",up);});up();})();
+  </script>
+</body>
+</html>

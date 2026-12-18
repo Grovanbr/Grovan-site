@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-18 13:47",
+ "geradoEm": "2026-12-18 19:48",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -77,14 +77,10 @@
    "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
    "link": "https://meli.la/2Mg6D1e",
    "loja": "Mercado Livre",
-   "precoAtual": 18.04,
+   "precoAtual": 19.93,
    "conferencia": {
-    "status": "subiu",
-    "preco": 19.93,
-    "precoAntigo": 26.99,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
-    "aplicado": true,
-    "precoAnterior": 18.04
+    "status": "igual",
+    "preco": 19.93
    },
    "alternativas": []
   },
@@ -101,12 +97,6 @@
   }
  ],
  "avisos": [],
- "precosAtualizados": [
-  {
-   "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
-   "de": 18.04,
-   "para": 19.93
-  }
- ],
+ "precosAtualizados": [],
  "trocasAutomaticas": []
 }

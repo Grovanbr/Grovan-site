@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-18 23:12",
+ "geradoEm": "2026-12-19 12:55",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -57,8 +57,8 @@
    "loja": "Shopee",
    "precoAtual": 77.33,
    "conferencia": {
-    "status": "igual",
-    "preco": 77.33
+    "status": "erro",
+    "texto": "A Shopee não achou esse produto no programa de afiliados (pode estar sem comissão ou fora do ar)."
    },
    "alternativas": []
   },
@@ -79,8 +79,12 @@
    "loja": "Mercado Livre",
    "precoAtual": 19.93,
    "conferencia": {
-    "status": "igual",
-    "preco": 19.93
+    "status": "baixou",
+    "preco": 18.13,
+    "precoAntigo": 26.99,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
+    "aplicado": true,
+    "precoAnterior": 19.93
    },
    "alternativas": []
   },
@@ -97,6 +101,12 @@
   }
  ],
  "avisos": [],
- "precosAtualizados": [],
+ "precosAtualizados": [
+  {
+   "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
+   "de": 19.93,
+   "para": 18.13
+  }
+ ],
  "trocasAutomaticas": []
 }

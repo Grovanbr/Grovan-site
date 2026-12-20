@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-19 22:56",
+ "geradoEm": "2026-12-20 13:10",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -27,13 +27,13 @@
      "shopee": "406100691.58213173266",
      "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio",
      "preco": 27.45,
-     "precoAntigo": 42.89,
+     "precoAntigo": null,
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpvnkev3lloj1b",
      "link": "https://s.shopee.com.br/6L6rNiilrv",
      "linkProduto": "https://shopee.com.br/product/406100691/58213173266",
      "afiliado": true,
-     "vendedor": "WJ MULTSHOP",
-     "comissao": 3.0,
+     "vendedor": "",
+     "comissao": 0.0,
      "vendas": 0,
      "semelhanca": 89,
      "economia": 1.25
@@ -79,8 +79,12 @@
    "loja": "Mercado Livre",
    "precoAtual": 18.13,
    "conferencia": {
-    "status": "igual",
-    "preco": 18.13
+    "status": "baixou",
+    "preco": 16.11,
+    "precoAntigo": 26.99,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
+    "aplicado": true,
+    "precoAnterior": 18.13
    },
    "alternativas": []
   },
@@ -96,7 +100,15 @@
    "alternativas": []
   }
  ],
- "avisos": [],
- "precosAtualizados": [],
+ "avisos": [
+  "A Shopee não respondeu na busca de 1 de 7 produtos (Principia Kit Limpeza E Hidratação Ch-01 + Ol-01 + Gl-02 Todo Tipo De Pele Dia/noite). Esses produtos são procurados de novo na próxima procura. Motivo: A API da Shopee está instável agora. Tente de novo em alguns minutos. Detalhe da Shopee: System Error"
+ ],
+ "precosAtualizados": [
+  {
+   "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
+   "de": 18.13,
+   "para": 16.11
+  }
+ ],
  "trocasAutomaticas": []
 }

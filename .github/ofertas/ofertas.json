@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-20 13:10",
+ "geradoEm": "2026-12-20 19:25",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -29,7 +29,7 @@
      "preco": 27.45,
      "precoAntigo": null,
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpvnkev3lloj1b",
-     "link": "https://s.shopee.com.br/6L6rNiilrv",
+     "link": "https://s.shopee.com.br/2gDe90QNsb",
      "linkProduto": "https://shopee.com.br/product/406100691/58213173266",
      "afiliado": true,
      "vendedor": "",
@@ -77,14 +77,10 @@
    "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
    "link": "https://meli.la/2Mg6D1e",
    "loja": "Mercado Livre",
-   "precoAtual": 18.13,
+   "precoAtual": 16.11,
    "conferencia": {
-    "status": "baixou",
-    "preco": 16.11,
-    "precoAntigo": 26.99,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_756821-MLA86791313939_062025-F.webp",
-    "aplicado": true,
-    "precoAnterior": 18.13
+    "status": "igual",
+    "preco": 16.11
    },
    "alternativas": []
   },
@@ -100,15 +96,7 @@
    "alternativas": []
   }
  ],
- "avisos": [
-  "A Shopee não respondeu na busca de 1 de 7 produtos (Principia Kit Limpeza E Hidratação Ch-01 + Ol-01 + Gl-02 Todo Tipo De Pele Dia/noite). Esses produtos são procurados de novo na próxima procura. Motivo: A API da Shopee está instável agora. Tente de novo em alguns minutos. Detalhe da Shopee: System Error"
- ],
- "precosAtualizados": [
-  {
-   "nome": "NIVEA Loção Deo-Hidratante Soft Milk 400ml, Hidratação Profunda 72h, Hialurônico Puro, Corporal, Pele Seca",
-   "de": 18.13,
-   "para": 16.11
-  }
- ],
+ "avisos": [],
+ "precosAtualizados": [],
  "trocasAutomaticas": []
 }

@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-23 20:44",
+ "geradoEm": "2026-12-24 14:46",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -18,8 +18,12 @@
    "loja": "Mercado Livre",
    "precoAtual": 28.7,
    "conferencia": {
-    "status": "igual",
-    "preco": 28.7
+    "status": "subiu",
+    "preco": 42.84,
+    "precoAntigo": null,
+    "imagem": "https://http2.mlstatic.com/D_NQ_NP_683755-MLB112552959736_062026-F.webp",
+    "aplicado": true,
+    "precoAnterior": 28.7
    },
    "alternativas": []
   },
@@ -51,7 +55,7 @@
      "preco": 65.9,
      "precoAntigo": null,
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-msn53tgvj952b7",
-     "link": "https://s.shopee.com.br/5LETo3EV0D",
+     "link": "https://s.shopee.com.br/qm622zMkF",
      "linkProduto": "https://shopee.com.br/product/1475886431/57717240116",
      "afiliado": true,
      "vendedor": "",
@@ -97,6 +101,12 @@
   }
  ],
  "avisos": [],
- "precosAtualizados": [],
+ "precosAtualizados": [
+  {
+   "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
+   "de": 28.7,
+   "para": 42.84
+  }
+ ],
  "trocasAutomaticas": []
 }

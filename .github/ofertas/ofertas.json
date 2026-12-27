@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-26 23:35",
+ "geradoEm": "2026-12-27 14:24",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -21,7 +21,24 @@
     "status": "igual",
     "preco": 42.84
    },
-   "alternativas": []
+   "alternativas": [
+    {
+     "loja": "Shopee",
+     "shopee": "406100691.58213173266",
+     "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio",
+     "preco": 27.45,
+     "precoAntigo": null,
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpvnkev3lloj1b",
+     "link": "https://s.shopee.com.br/A00Pi2dMNb",
+     "linkProduto": "https://shopee.com.br/product/406100691/58213173266",
+     "afiliado": true,
+     "vendedor": "",
+     "comissao": 0.0,
+     "vendas": 0,
+     "semelhanca": 89,
+     "economia": 15.39
+    }
+   ]
   },
   {
    "nome": "Guarda Chuva Grande Reforçado Contra Vento Cabe Na Bolsa",
@@ -96,7 +113,9 @@
    "alternativas": []
   }
  ],
- "avisos": [],
+ "avisos": [
+  "A Shopee não respondeu na busca de 1 de 7 produtos (Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa). Esses produtos são procurados de novo na próxima procura. Motivo: A API da Shopee está instável agora. Tente de novo em alguns minutos. Detalhe da Shopee: System Error"
+ ],
  "precosAtualizados": [],
  "trocasAutomaticas": []
 }

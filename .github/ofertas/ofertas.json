@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-28 18:31",
+ "geradoEm": "2026-12-29 01:39",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
@@ -16,16 +16,29 @@
    "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
    "link": "https://meli.la/1uWXStd",
    "loja": "Mercado Livre",
-   "precoAtual": 42.84,
+   "precoAtual": 28.7,
    "conferencia": {
-    "status": "baixou",
-    "preco": 28.7,
-    "precoAntigo": 42.84,
-    "imagem": "https://http2.mlstatic.com/D_NQ_NP_683755-MLB112552959736_062026-F.webp",
-    "aplicado": true,
-    "precoAnterior": 42.84
+    "status": "igual",
+    "preco": 28.7
    },
-   "alternativas": []
+   "alternativas": [
+    {
+     "loja": "Shopee",
+     "shopee": "406100691.58213173266",
+     "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio",
+     "preco": 27.45,
+     "precoAntigo": 42.89,
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpvnkev3lloj1b",
+     "link": "https://s.shopee.com.br/A00Pi2dMNb",
+     "linkProduto": "https://shopee.com.br/product/406100691/58213173266",
+     "afiliado": true,
+     "vendedor": "WJ MULTSHOP",
+     "comissao": 3.0,
+     "vendas": 0,
+     "semelhanca": 89,
+     "economia": 1.25
+    }
+   ]
   },
   {
    "nome": "Guarda Chuva Grande Reforçado Contra Vento Cabe Na Bolsa",
@@ -83,15 +96,7 @@
    "alternativas": []
   }
  ],
- "avisos": [
-  "A Shopee não respondeu na busca de 2 de 7 produtos (Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida, Kit 50 ou 100 Bolas + Brinde Estrela Enfeite Árvore Natal Decoração). Esses produtos são procurados de novo na próxima procura. Motivo: A API da Shopee está instável agora. Tente de novo em alguns minutos. Detalhe da Shopee: System Error"
- ],
- "precosAtualizados": [
-  {
-   "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida",
-   "de": 42.84,
-   "para": 28.7
-  }
- ],
+ "avisos": [],
+ "precosAtualizados": [],
  "trocasAutomaticas": []
 }

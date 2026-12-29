@@ -30,7 +30,7 @@ const produtos = [
     categoria: "Beleza",
     link: "https://s.shopee.com.br/30pfarsSe3",
     imagem: "https://cf.shopee.com.br/file/br-11134207-820m4-mvhulg898dmr6c",
-    preco: 129.90,
+    preco: 133.90,
     precoAntigo: 0.00,
     destaque: true,
     shopee: "1281459644.58273036416"

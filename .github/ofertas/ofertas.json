@@ -1,18 +1,14 @@
 {
- "geradoEm": "2026-12-29 15:51",
+ "geradoEm": "2026-12-29 21:39",
  "itens": [
   {
    "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
    "link": "https://s.shopee.com.br/30pfarsSe3",
    "loja": "Shopee",
-   "precoAtual": 129.9,
+   "precoAtual": 133.9,
    "conferencia": {
-    "status": "subiu",
-    "preco": 133.9,
-    "precoAntigo": null,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mvhulg898dmr6c",
-    "aplicado": true,
-    "precoAnterior": 129.9
+    "status": "igual",
+    "preco": 133.9
    },
    "alternativas": []
   },
@@ -25,7 +21,24 @@
     "status": "igual",
     "preco": 28.7
    },
-   "alternativas": []
+   "alternativas": [
+    {
+     "loja": "Shopee",
+     "shopee": "406100691.58213173266",
+     "nome": "Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio",
+     "preco": 27.45,
+     "precoAntigo": 42.89,
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpvnkev3lloj1b",
+     "link": "https://s.shopee.com.br/A00Pi2dMNb",
+     "linkProduto": "https://shopee.com.br/product/406100691/58213173266",
+     "afiliado": true,
+     "vendedor": "WJ MULTSHOP",
+     "comissao": 3.0,
+     "vendas": 0,
+     "semelhanca": 89,
+     "economia": 1.25
+    }
+   ]
   },
   {
    "nome": "Guarda Chuva Grande Reforçado Contra Vento Cabe Na Bolsa",
@@ -83,15 +96,7 @@
    "alternativas": []
   }
  ],
- "avisos": [
-  "A Shopee não respondeu na busca de 1 de 7 produtos (Escovas Para Maquiagem Multicolor Kit 8 Peças Pincel Macio Sortida). Esses produtos são procurados de novo na próxima procura. Motivo: A API da Shopee está instável agora. Tente de novo em alguns minutos. Detalhe da Shopee: System Error"
- ],
- "precosAtualizados": [
-  {
-   "nome": "Secret Boom Box Metallic MBOOM Gloss Labial 5ml com Chaveiro Ursinho Colecionável Surpresa",
-   "de": 129.9,
-   "para": 133.9
-  }
- ],
+ "avisos": [],
+ "precosAtualizados": [],
  "trocasAutomaticas": []
 }
